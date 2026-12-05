@@ -1,0 +1,98 @@
+# The Hero Camp · DESIGN.md
+
+Punto de entrada de la marca de The Hero Camp. Sirve para cualquier pieza (web, slide, post, documento, email, vídeo). Si vas a crear algo con la marca, lee esta página entera; baja a `guia/` cuando necesites el detalle.
+
+**Antes de crear nada, mira las láminas de [`ejemplos/`](ejemplos/README.md)**: combinaciones por fondo, jerarquía tipográfica, sí y no, y una secuencia completa. Allí también está qué página del Figma mirar para cada tipo de pieza.
+
+Fuente de verdad: el Figma del rebranding "THC - Website" (copias en `referencias/`). Lo que esta guía decide por su cuenta está en `guia/decisiones-abiertas.md`.
+
+## Esencia
+
+**Mismo ADN, nueva energía.** Dominio técnico del producto + cercanía de quien se mancha las manos. Toda pieza tiene los dos polos: **estructura profesional** (DM Sans, retícula, blanco, verde oscuro) y **trazo humano** encima (manuscrito, garabatos, fotos reales). Manda la estructura. → [guia/01-concepto.md](guia/01-concepto.md)
+
+## Color
+
+| | Hex | Para |
+| --- | --- | --- |
+| Verde lima | `#98DA01` | Acción, realce, subrayado, separadores. Nunca como texto sobre claro |
+| Verde oscuro | `#003133` | Fondos de peso, titulares, logo |
+| Verde claro | `#EAFFBF` | Fondos de realce |
+| Rosa | `#E83B83` | Manuscrito sobre claro, detalles, foco |
+| Amarillo | `#FFDA23` | Pegatinas, manuscrito sobre oscuro, detalles |
+| Negro | `#1C2125` | Texto |
+| Gris oscuro | `#5C7069` | Texto de apoyo |
+| Gris medio / claro / sutil | `#9DAFA9` / `#C7D1CE` / `#F4F6F5` | Apoyo sobre oscuro / líneas / fondos de caja |
+| Blanco | `#FFFFFF` | Fondo principal |
+
+Proporción: blanco ≈ verde oscuro (30 % cada uno) > verde claro (23 %) > lima (8 %) > neutros > rosa y amarillo (2 %). **Cada fondo tiene un trabajo**: blanco para leer, gris sutil para agrupar, verde claro para la respuesta, verde oscuro para el peso, lima para cambiar de ritmo, rosa como excepción. **El fondo decide el color del texto**: sobre verde oscuro todo es blanco, gris medio, lima o amarillo; sobre claro, verde oscuro, negro y gris oscuro. → [guia/02-color.md](guia/02-color.md)
+
+## Tipografía
+
+- **DM Sans** para todo. Pesos 400, 600 y 700.
+- **Permanent Marker** solo para acentos y siempre en MAYÚSCULAS: ≤ 30 caracteres, ≤ 20 % de la superficie, una vez por bloque, siempre recto (ningún texto se gira).
+- Escala base (×2 en slides 1920, ×2,25 en redes 1080): H1 48/600 · H2 36/400 · H3 28/600 · H4 24/600 · H5 18/600 · H6 14/600 mayúsculas · Body 18/16/14/12 · Botón 18/16 en 700.
+- Titulares en minúscula normal, tracking −0.02em, una expresión destacada.
+→ [guia/03-tipografia.md](guia/03-tipografia.md)
+
+## Espacio y formatos
+
+Escala de 4 px (4, 8, 12, 16, 24, 32, 48, 64, 96, 128). Mucho blanco. Layouts: portada oscura, portada clara, apertura, separador, contenido, mensaje, cita, persona, cifras. → [guia/04-espaciado-y-reticula.md](guia/04-espaciado-y-reticula.md) · [guia/05-formatos-y-layouts.md](guia/05-formatos-y-layouts.md)
+
+## Elementos gráficos
+
+Dos registros que no se mezclan: **expresivo** (web, redes: bordes 2 px verde oscuro, sombras sólidas, esquinas rectas) y **editorial** (slides, documentos: sin bordes ni sombras). Subrayado de rotulador lima, trazo corto, pegatina, sticky, marco dibujado. Nunca sombras difuminadas, degradados ni efectos. → [guia/06-elementos-graficos.md](guia/06-elementos-graficos.md)
+
+## Logo, ilustraciones, fotos, iconos
+
+- **Logo** en `logos/` (apilado, horizontal, símbolo arriba, símbolo). Verde oscuro sobre claro, lima o blanco sobre oscuro. Nunca como texto. → [guia/07-logo.md](guia/07-logo.md)
+- **Garabatos** en `ilustraciones/` (93 + 12 de confeti, un color, `indice.json` para elegir por significado). Uno por pieza, en una esquina, que acompañe. → [guia/08-ilustraciones.md](guia/08-ilustraciones.md)
+- **Fotos**: documental, retratos con actitud, bodegones. Reales antes que stock. Seis patrones de composición (a sangre con velo verde oscuro, al lado del texto, retrato B/N con marco, bodegón intervenido, en tarjeta, retrato en círculo); una foto protagonista por pieza y el texto nunca encima sin velo. → [guia/09-fotografia.md](guia/09-fotografia.md), lámina `ejemplos/imagenes-en-composicion.png`
+- **Iconos**: Material Symbols outlined, peso 300. Función, no emoción. → [guia/10-iconografia.md](guia/10-iconografia.md)
+
+## Elementos web
+
+Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios (etiqueta encima, borde 2 px, foco con sombra lima, error en rosa), cabecera, pestañas, tarjetas, acordeón, chips, pegatina y avisos, todos del registro expresivo. CSS de referencia en `tokens/componentes-web.css`. → [guia/11-elementos-web.md](guia/11-elementos-web.md), lámina `ejemplos/elementos-web.png`
+
+## Comprobación antes de entregar
+
+- [ ] Solo colores de la paleta; ningún gris ni lima "a ojo".
+- [ ] El texto respeta la tabla de color por fondo (nada oscuro sobre verde oscuro, nada de lima como texto sobre claro).
+- [ ] DM Sans en todo salvo los acentos en Permanent Marker, cortos y uno por bloque.
+- [ ] Una idea por pieza o pantalla, mucho blanco, todo alineado a la retícula.
+- [ ] Logo desde `logos/`, con su zona libre y en el color que toca.
+- [ ] Como mucho un garabato por pieza, elegido por significado y sin tapar texto.
+- [ ] Fotos reales y con permiso; iconos solo Material outlined 300.
+- [ ] Un solo registro (expresivo o editorial).
+- [ ] Comparada con la lámina o la referencia del Figma que le toca (`ejemplos/README.md`).
+
+## Qué hay en esta carpeta
+
+```
+marca/
+  DESIGN.md                 este archivo
+  guia/                     la guía completa, por temas, y decisiones-abiertas.md
+  tokens/tokens.css|json    los valores para código y herramientas
+  tokens/componentes-web.css botones, formularios, navegación y contenido para web
+  logos/svg|png             todas las versiones del logo
+  fuentes/web|escritorio    DM Sans y Permanent Marker (woff2 y ttf) con sus licencias
+  ilustraciones/            librería de garabatos con indice.json
+  fotografia/               fotos de ejemplo para los patrones de imagen
+  ejemplos/                 láminas hechas con los tokens (qué va con qué) y su fuente
+  referencias/              páginas del Figma del rebranding
+  skills/thc-estilos/       skill para que Claude aplique esta guía a cualquier pieza
+  .claude-plugin/           esta carpeta es también el plugin "marca"
+```
+
+## Procedencia de los archivos
+
+| Carpeta | Viene de |
+| --- | --- |
+| `logos/svg/logo-apilado-*` | Skill `thc-marca` (este repo, `plugins/comunicacion`) |
+| `logos/svg/simbolo-*` | Web, `src/components/BrandMark.astro` |
+| `logos/png/` | Course-Builder, `compartido/marca/logo/` |
+| `ilustraciones/` | Course-Builder, `compartido/marca/ilustraciones/` (extraídas del Figma "Recursos visuales") |
+| `fuentes/web/` | Web, `public/assets/*.woff2` |
+| `fuentes/escritorio/` y licencias | Repositorio de Google Fonts |
+| `referencias/` | PDF "THC - Website" exportado del Figma |
+| `fotografia/` | Web, `public/assets/` (fotos y retratos del equipo) |
+| `tokens/componentes-web.css` | Web, `public/styles.css`, `interactions.css`, `refinements.css`, `forms-access.css`, pasados a los tokens |

@@ -1,0 +1,162 @@
+/* ==========================================================================
+   The Hero Camp · elementos web (registro expresivo)
+   Referencia de botones, formularios, navegación y contenido para webs,
+   landings y emails. Sale de la web en producción (the-hero-camp-website,
+   public/styles.css, interactions.css, refinements.css, forms-access.css),
+   pasada a los tokens de la marca. Reglas y cuándo usar cada uno:
+   guia/11-elementos-web.md. Lámina: ejemplos/elementos-web.png.
+
+   Necesita tokens.css (solo usa las variables --thc-* y --fuente-*).
+   Todas las clases empiezan por thc- para no chocar con nada.
+   ========================================================================== */
+
+.thc-web {
+  --cw-tinta: var(--thc-verde-oscuro, #003133);
+  --cw-borde: 2px solid var(--cw-tinta);
+  --cw-sombra: 4px 4px 0 var(--cw-tinta);
+  --cw-foco: var(--thc-rosa, #E83B83);
+  --cw-rapido: 180ms ease;
+  font-family: var(--fuente-principal, "DM Sans", system-ui, sans-serif);
+  color: var(--thc-negro, #1C2125);
+}
+
+/* Foco de teclado: sin contorno exterior. Lo marca la sombra sólida, que pasa a rosa
+   (o un subrayado rosa en lo que no tiene sombra). Cada elemento lo define abajo. */
+.thc-web :focus-visible { outline: none; }
+
+/* ---------- Botones ---------- */
+.thc-boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  min-height: 48px; padding: 12px 20px;
+  font: 700 16px/1.25 var(--fuente-principal, "DM Sans", sans-serif);
+  text-decoration: none; white-space: nowrap; cursor: pointer;
+  background: var(--thc-lima, #98DA01); color: var(--cw-tinta);
+  border: var(--cw-borde); border-radius: 0; box-shadow: var(--cw-sombra);
+  transition: transform var(--cw-rapido), box-shadow var(--cw-rapido), background-color var(--cw-rapido);
+}
+.thc-boton .thc-flecha { font-size: 22px; line-height: 1; transition: transform var(--cw-rapido); }
+.thc-boton:hover .thc-flecha { transform: translate(2px, -2px); }
+.thc-boton:active { transform: translate(3px, 3px); box-shadow: none; }
+.thc-boton:focus-visible { box-shadow: 4px 4px 0 var(--cw-foco); }
+.thc-boton--compacto { min-height: 40px; padding: 8px 16px; font-size: 15px; box-shadow: 3px 3px 0 var(--cw-tinta); }
+.thc-boton--compacto:focus-visible { box-shadow: 3px 3px 0 var(--cw-foco); }
+.thc-boton--l { min-height: 56px; padding: 14px 24px; font-size: 18px; }
+.thc-boton--oscuro { background: var(--cw-tinta); color: var(--thc-blanco, #fff); }
+.thc-boton--secundario { background: var(--thc-blanco, #fff); }
+.thc-boton--secundario:hover { background: var(--thc-verde-claro, #EAFFBF); }
+/* Sobre verde oscuro (pon .thc-sobre-oscuro en el contenedor): borde y sombra blancos */
+.thc-sobre-oscuro .thc-boton { border-color: var(--thc-blanco, #fff); box-shadow: 4px 4px 0 var(--thc-blanco, #fff); }
+.thc-sobre-oscuro .thc-boton--secundario { background: transparent; color: var(--thc-blanco, #fff); }
+.thc-sobre-oscuro .thc-boton:focus-visible { box-shadow: 4px 4px 0 var(--cw-foco); }
+.thc-boton:disabled, .thc-boton[aria-disabled="true"] {
+  background: var(--thc-gris-sutil, #F4F6F5); color: var(--thc-gris-oscuro, #5C7069);
+  border-color: var(--thc-gris-claro, #C7D1CE); box-shadow: none; cursor: not-allowed; transform: none;
+}
+
+.thc-enlace { color: var(--cw-tinta); font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.thc-enlace:hover { text-decoration-color: var(--thc-lima, #98DA01); }
+.thc-enlace:focus-visible { text-decoration-color: var(--cw-foco); text-decoration-thickness: 3px; }
+.thc-sobre-oscuro .thc-enlace { color: var(--thc-blanco, #fff); }
+
+/* ---------- Formularios ---------- */
+.thc-campo { display: grid; gap: 8px; align-content: start; }
+.thc-etiqueta { font-size: 14px; font-weight: 600; color: var(--thc-negro, #1C2125); }
+.thc-ayuda { font-size: 13px; color: var(--thc-gris-oscuro, #5C7069); }
+.thc-entrada, .thc-selector, .thc-area {
+  width: 100%; min-height: 48px; padding: 12px 16px;
+  font: 400 16px/1.4 var(--fuente-principal, "DM Sans", sans-serif); color: var(--thc-negro, #1C2125);
+  background: var(--thc-blanco, #fff); border: var(--cw-borde); border-radius: 0;
+  transition: box-shadow var(--cw-rapido);
+}
+.thc-entrada::placeholder, .thc-area::placeholder { color: var(--thc-gris-oscuro, #5C7069); }
+.thc-entrada:hover, .thc-selector:hover, .thc-area:hover { box-shadow: 3px 3px 0 var(--thc-gris-claro, #C7D1CE); }
+.thc-entrada:focus, .thc-selector:focus, .thc-area:focus { outline: none; box-shadow: 4px 4px 0 var(--thc-lima, #98DA01); }
+.thc-area { min-height: 120px; resize: vertical; }
+.thc-selector {
+  appearance: none; padding-right: 44px; cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: right 22px center, right 16px center; background-size: 6px 6px; background-repeat: no-repeat;
+}
+.thc-campo--error .thc-entrada { border-color: var(--thc-rosa, #E83B83); }
+.thc-error { font-size: 13px; color: var(--thc-negro, #1C2125); display: flex; gap: 6px; align-items: baseline; }
+.thc-error::before { content: "!"; font-weight: 700; color: var(--thc-blanco, #fff); background: var(--thc-rosa, #E83B83); width: 16px; height: 16px; display: inline-grid; place-items: center; font-size: 11px; flex: none; }
+.thc-entrada:disabled { background: var(--thc-gris-sutil, #F4F6F5); border-color: var(--thc-gris-claro, #C7D1CE); color: var(--thc-gris-oscuro, #5C7069); }
+
+/* Casillas y opciones */
+.thc-opcion { display: flex; align-items: flex-start; gap: 12px; font-size: 16px; line-height: 1.4; cursor: pointer; }
+.thc-opcion input:not(.thc-interruptor) {
+  appearance: none; flex: none; width: 20px; height: 20px; margin: 1px 0 0; cursor: pointer;
+  background: var(--thc-blanco, #fff); border: var(--cw-borde); display: grid; place-items: center;
+}
+.thc-opcion input[type="radio"] { border-radius: 50%; }
+.thc-opcion input:focus-visible { box-shadow: 3px 3px 0 var(--cw-foco); }
+.thc-opcion input:not(.thc-interruptor):checked { background: var(--thc-lima, #98DA01); }
+.thc-opcion input[type="checkbox"]:not(.thc-interruptor):checked::after { content: ""; width: 9px; height: 5px; border: solid var(--cw-tinta); border-width: 0 0 2.5px 2.5px; transform: translateY(-1px) rotate(-45deg); }
+.thc-opcion input[type="radio"]:checked::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--cw-tinta); }
+
+/* Interruptor */
+.thc-interruptor { appearance: none; width: 48px; height: 28px; border: var(--cw-borde); background: var(--thc-gris-sutil, #F4F6F5); position: relative; cursor: pointer; flex: none; margin: 0; }
+.thc-interruptor::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; background: var(--cw-tinta); transition: transform var(--cw-rapido); }
+.thc-interruptor:checked { background: var(--thc-lima, #98DA01); }
+.thc-interruptor:checked::after { transform: translateX(20px); }
+.thc-interruptor:focus-visible { box-shadow: 3px 3px 0 var(--cw-foco); }
+
+/* Campo con botón dentro (newsletter, buscador): el borde es de la fila
+   y el botón va dentro, compacto, con su borde y su sombra */
+.thc-fila { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 0; background: var(--thc-blanco, #fff); border: var(--cw-borde); transition: box-shadow var(--cw-rapido); }
+.thc-fila:focus-within { box-shadow: 4px 4px 0 var(--thc-lima, #98DA01); }
+.thc-fila .thc-entrada { border: 0; min-height: 40px; box-shadow: none; }
+.thc-fila .thc-boton { flex: none; margin-right: 4px; }
+
+/* ---------- Navegación ---------- */
+.thc-cabecera { display: flex; align-items: center; gap: 32px; min-height: 72px; padding-inline: 24px; background: var(--thc-blanco, #fff); border-bottom: var(--cw-borde); }
+.thc-cabecera nav { display: flex; align-items: center; gap: 28px; font-size: 16px; font-weight: 500; }
+.thc-cabecera nav a { color: var(--cw-tinta); text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; }
+.thc-cabecera nav a:hover, .thc-cabecera nav a[aria-current="page"] { border-bottom-color: var(--thc-lima, #98DA01); }
+.thc-cabecera nav a:focus-visible { border-bottom-color: var(--cw-foco); }
+.thc-cabecera > .thc-boton { margin-left: auto; }
+
+.thc-pestanas { display: inline-flex; }
+.thc-pestanas button { min-height: 48px; padding: 12px 24px; font: 700 16px/1 var(--fuente-principal, "DM Sans", sans-serif); background: var(--thc-blanco, #fff); color: var(--cw-tinta); border: var(--cw-borde); cursor: pointer; }
+.thc-pestanas button + button { border-left: 0; }
+.thc-pestanas button:hover { background: var(--thc-verde-claro, #EAFFBF); }
+.thc-pestanas button[aria-selected="true"] { background: var(--cw-tinta); color: var(--thc-blanco, #fff); box-shadow: inset 0 -5px 0 var(--thc-lima, #98DA01); }
+.thc-pestanas button:focus-visible { box-shadow: inset 0 -5px 0 var(--cw-foco); }
+
+/* ---------- Contenido ---------- */
+.thc-tarjeta { background: var(--thc-blanco, #fff); color: var(--thc-negro, #1C2125); border: var(--cw-borde); box-shadow: 5px 5px 0 var(--cw-tinta); display: flex; flex-direction: column; }
+.thc-tarjeta img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; border-bottom: var(--cw-borde); }
+.thc-tarjeta-cuerpo { padding: 24px; display: grid; gap: 12px; transition: background-color var(--cw-rapido); }
+.thc-tarjeta:hover .thc-tarjeta-cuerpo { background: var(--thc-verde-claro, #EAFFBF); }
+.thc-tarjeta:focus-within { box-shadow: 5px 5px 0 var(--cw-foco); }
+.thc-tarjeta h3 { font-size: 22px; font-weight: 600; line-height: 1.2; color: var(--cw-tinta); margin: 0; }
+.thc-tarjeta p { font-size: 16px; line-height: 1.6; margin: 0; }
+
+.thc-acordeon { display: grid; gap: 16px; }
+.thc-acordeon details { background: var(--thc-blanco, #fff); border: var(--cw-borde); padding: 20px 24px; transition: background-color 200ms ease, box-shadow 200ms ease; }
+.thc-acordeon details[open], .thc-acordeon details:hover { background: var(--thc-verde-claro, #EAFFBF); box-shadow: 3px 3px 0 var(--cw-tinta); }
+.thc-acordeon summary { list-style: none; display: flex; justify-content: space-between; gap: 20px; font-size: 18px; font-weight: 600; line-height: 1.4; color: var(--cw-tinta); cursor: pointer; }
+.thc-acordeon summary::-webkit-details-marker { display: none; }
+.thc-acordeon summary::after { content: "+"; font-size: 26px; line-height: 1; }
+.thc-acordeon details:has(summary:focus-visible) { box-shadow: 3px 3px 0 var(--cw-foco); }
+.thc-acordeon details[open] summary::after { content: "−"; }
+.thc-acordeon p { padding-top: 12px; font-size: 16px; line-height: 1.65; margin: 0; }
+
+/* Etiquetas. Ninguna se gira: los textos van siempre rectos. */
+.thc-novedad { display: inline-flex; align-items: center; gap: 10px; padding: 3px; font-size: 13px; background: var(--thc-blanco, #fff); color: var(--cw-tinta); border: 1px solid var(--cw-tinta); text-decoration: none; }
+.thc-novedad span:first-child { background: var(--cw-tinta); color: var(--thc-blanco, #fff); padding: 3px 6px; font-weight: 700; }
+.thc-novedad span:last-child { padding-right: 6px; }
+.thc-chip { display: inline-flex; align-items: center; min-height: 28px; padding: 4px 10px; font-size: 13px; font-weight: 600; background: var(--thc-gris-sutil, #F4F6F5); color: var(--cw-tinta); }
+.thc-chip--realce { background: var(--thc-verde-claro, #EAFFBF); }
+.thc-chip--oscuro { background: var(--cw-tinta); color: var(--thc-blanco, #fff); }
+.thc-pegatina { display: inline-block; padding: 6px 12px; font: 400 16px/1.1 var(--fuente-acento, "Permanent Marker", sans-serif); text-transform: uppercase; background: var(--thc-amarillo, #FFDA23); color: var(--cw-tinta); }
+
+/* Avisos */
+.thc-aviso { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; padding: 16px 20px; border: var(--cw-borde); background: var(--thc-blanco, #fff); font-size: 15px; line-height: 1.5; }
+.thc-aviso b { font-weight: 700; }
+.thc-aviso::before { content: ""; width: 6px; grid-row: 1 / span 2; background: var(--cw-tinta); }
+.thc-aviso--exito { background: var(--thc-verde-claro, #EAFFBF); }
+.thc-aviso--exito::before { background: var(--thc-lima, #98DA01); }
+.thc-aviso--atencion::before { background: var(--thc-amarillo, #FFDA23); }
+.thc-aviso--error { border-color: var(--thc-rosa, #E83B83); }
+.thc-aviso--error::before { background: var(--thc-rosa, #E83B83); }

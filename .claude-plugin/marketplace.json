@@ -1,7 +1,14 @@
 {
   "name": "the-hero-camp",
-  "owner": { "name": "The Hero Camp" },
+  "owner": {
+    "name": "The Hero Camp"
+  },
   "plugins": [
+    {
+      "name": "marca",
+      "source": "./marca",
+      "description": "Guía de estilos de The Hero Camp y la skill thc-estilos para aplicarla a cualquier pieza."
+    },
     {
       "name": "comunicacion",
       "source": "./plugins/comunicacion",
