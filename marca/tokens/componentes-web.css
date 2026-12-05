@@ -20,11 +20,9 @@
   color: var(--thc-negro, #1C2125);
 }
 
-/* Foco visible y común a todo lo que se puede usar con teclado */
-.thc-web :is(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
-  outline: 3px solid var(--cw-foco);
-  outline-offset: 4px;
-}
+/* Foco de teclado: sin contorno exterior. Lo marca la sombra sólida, que pasa a rosa
+   (o un subrayado rosa en lo que no tiene sombra). Cada elemento lo define abajo. */
+.thc-web :focus-visible { outline: none; }
 
 /* ---------- Botones ---------- */
 .thc-boton {
@@ -39,6 +37,9 @@
 .thc-boton .thc-flecha { font-size: 22px; line-height: 1; transition: transform var(--cw-rapido); }
 .thc-boton:hover .thc-flecha { transform: translate(2px, -2px); }
 .thc-boton:active { transform: translate(3px, 3px); box-shadow: none; }
+.thc-boton:focus-visible { box-shadow: 4px 4px 0 var(--cw-foco); }
+.thc-boton--compacto { min-height: 40px; padding: 8px 16px; font-size: 15px; box-shadow: 3px 3px 0 var(--cw-tinta); }
+.thc-boton--compacto:focus-visible { box-shadow: 3px 3px 0 var(--cw-foco); }
 .thc-boton--l { min-height: 56px; padding: 14px 24px; font-size: 18px; }
 .thc-boton--oscuro { background: var(--cw-tinta); color: var(--thc-blanco, #fff); }
 .thc-boton--secundario { background: var(--thc-blanco, #fff); }
@@ -46,6 +47,7 @@
 /* Sobre verde oscuro (pon .thc-sobre-oscuro en el contenedor): borde y sombra blancos */
 .thc-sobre-oscuro .thc-boton { border-color: var(--thc-blanco, #fff); box-shadow: 4px 4px 0 var(--thc-blanco, #fff); }
 .thc-sobre-oscuro .thc-boton--secundario { background: transparent; color: var(--thc-blanco, #fff); }
+.thc-sobre-oscuro .thc-boton:focus-visible { box-shadow: 4px 4px 0 var(--cw-foco); }
 .thc-boton:disabled, .thc-boton[aria-disabled="true"] {
   background: var(--thc-gris-sutil, #F4F6F5); color: var(--thc-gris-oscuro, #5C7069);
   border-color: var(--thc-gris-claro, #C7D1CE); box-shadow: none; cursor: not-allowed; transform: none;
@@ -53,6 +55,7 @@
 
 .thc-enlace { color: var(--cw-tinta); font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .thc-enlace:hover { text-decoration-color: var(--thc-lima, #98DA01); }
+.thc-enlace:focus-visible { text-decoration-color: var(--cw-foco); text-decoration-thickness: 3px; }
 .thc-sobre-oscuro .thc-enlace { color: var(--thc-blanco, #fff); }
 
 /* ---------- Formularios ---------- */
@@ -86,6 +89,7 @@
   background: var(--thc-blanco, #fff); border: var(--cw-borde); display: grid; place-items: center;
 }
 .thc-opcion input[type="radio"] { border-radius: 50%; }
+.thc-opcion input:focus-visible { box-shadow: 3px 3px 0 var(--cw-foco); }
 .thc-opcion input:not(.thc-interruptor):checked { background: var(--thc-lima, #98DA01); }
 .thc-opcion input[type="checkbox"]:not(.thc-interruptor):checked::after { content: ""; width: 9px; height: 5px; border: solid var(--cw-tinta); border-width: 0 0 2.5px 2.5px; transform: translateY(-1px) rotate(-45deg); }
 .thc-opcion input[type="radio"]:checked::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--cw-tinta); }
@@ -95,31 +99,36 @@
 .thc-interruptor::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; background: var(--cw-tinta); transition: transform var(--cw-rapido); }
 .thc-interruptor:checked { background: var(--thc-lima, #98DA01); }
 .thc-interruptor:checked::after { transform: translateX(20px); }
+.thc-interruptor:focus-visible { box-shadow: 3px 3px 0 var(--cw-foco); }
 
-/* Fila de newsletter: entrada + botón */
-.thc-fila { display: flex; gap: 0; }
-.thc-fila .thc-entrada { border-right: 0; }
-.thc-fila .thc-boton { box-shadow: none; }
+/* Campo con botón dentro (newsletter, buscador): el borde es de la fila
+   y el botón va dentro, compacto, con su borde y su sombra */
+.thc-fila { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 0; background: var(--thc-blanco, #fff); border: var(--cw-borde); transition: box-shadow var(--cw-rapido); }
+.thc-fila:focus-within { box-shadow: 4px 4px 0 var(--thc-lima, #98DA01); }
+.thc-fila .thc-entrada { border: 0; min-height: 40px; box-shadow: none; }
+.thc-fila .thc-boton { flex: none; margin-right: 4px; }
 
 /* ---------- Navegación ---------- */
-.thc-cabecera { display: flex; align-items: stretch; gap: 32px; min-height: 64px; padding-left: 24px; background: var(--thc-blanco, #fff); border-bottom: var(--cw-borde); }
+.thc-cabecera { display: flex; align-items: center; gap: 32px; min-height: 72px; padding-inline: 24px; background: var(--thc-blanco, #fff); border-bottom: var(--cw-borde); }
 .thc-cabecera nav { display: flex; align-items: center; gap: 28px; font-size: 16px; font-weight: 500; }
 .thc-cabecera nav a { color: var(--cw-tinta); text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; }
 .thc-cabecera nav a:hover, .thc-cabecera nav a[aria-current="page"] { border-bottom-color: var(--thc-lima, #98DA01); }
-.thc-contacto { margin-left: auto; display: flex; align-items: center; padding-inline: 24px; background: var(--cw-tinta); color: var(--thc-blanco, #fff); font-weight: 700; text-decoration: none; transition: background-color var(--cw-rapido), color var(--cw-rapido); }
-.thc-contacto:hover { background: var(--thc-lima, #98DA01); color: var(--cw-tinta); }
+.thc-cabecera nav a:focus-visible { border-bottom-color: var(--cw-foco); }
+.thc-cabecera > .thc-boton { margin-left: auto; }
 
 .thc-pestanas { display: inline-flex; }
 .thc-pestanas button { min-height: 48px; padding: 12px 24px; font: 700 16px/1 var(--fuente-principal, "DM Sans", sans-serif); background: var(--thc-blanco, #fff); color: var(--cw-tinta); border: var(--cw-borde); cursor: pointer; }
 .thc-pestanas button + button { border-left: 0; }
 .thc-pestanas button:hover { background: var(--thc-verde-claro, #EAFFBF); }
 .thc-pestanas button[aria-selected="true"] { background: var(--cw-tinta); color: var(--thc-blanco, #fff); box-shadow: inset 0 -5px 0 var(--thc-lima, #98DA01); }
+.thc-pestanas button:focus-visible { box-shadow: inset 0 -5px 0 var(--cw-foco); }
 
 /* ---------- Contenido ---------- */
 .thc-tarjeta { background: var(--thc-blanco, #fff); color: var(--thc-negro, #1C2125); border: var(--cw-borde); box-shadow: 5px 5px 0 var(--cw-tinta); display: flex; flex-direction: column; }
 .thc-tarjeta img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; border-bottom: var(--cw-borde); }
 .thc-tarjeta-cuerpo { padding: 24px; display: grid; gap: 12px; transition: background-color var(--cw-rapido); }
 .thc-tarjeta:hover .thc-tarjeta-cuerpo { background: var(--thc-verde-claro, #EAFFBF); }
+.thc-tarjeta:focus-within { box-shadow: 5px 5px 0 var(--cw-foco); }
 .thc-tarjeta h3 { font-size: 22px; font-weight: 600; line-height: 1.2; color: var(--cw-tinta); margin: 0; }
 .thc-tarjeta p { font-size: 16px; line-height: 1.6; margin: 0; }
 
@@ -129,17 +138,18 @@
 .thc-acordeon summary { list-style: none; display: flex; justify-content: space-between; gap: 20px; font-size: 18px; font-weight: 600; line-height: 1.4; color: var(--cw-tinta); cursor: pointer; }
 .thc-acordeon summary::-webkit-details-marker { display: none; }
 .thc-acordeon summary::after { content: "+"; font-size: 26px; line-height: 1; }
+.thc-acordeon details:has(summary:focus-visible) { box-shadow: 3px 3px 0 var(--cw-foco); }
 .thc-acordeon details[open] summary::after { content: "−"; }
 .thc-acordeon p { padding-top: 12px; font-size: 16px; line-height: 1.65; margin: 0; }
 
-/* Etiquetas */
-.thc-novedad { display: inline-flex; align-items: center; gap: 10px; padding: 3px; font-size: 13px; background: var(--thc-blanco, #fff); color: var(--cw-tinta); border: 1px solid var(--cw-tinta); text-decoration: none; transform: rotate(-1deg); }
+/* Etiquetas. Ninguna se gira: los textos van siempre rectos. */
+.thc-novedad { display: inline-flex; align-items: center; gap: 10px; padding: 3px; font-size: 13px; background: var(--thc-blanco, #fff); color: var(--cw-tinta); border: 1px solid var(--cw-tinta); text-decoration: none; }
 .thc-novedad span:first-child { background: var(--cw-tinta); color: var(--thc-blanco, #fff); padding: 3px 6px; font-weight: 700; }
 .thc-novedad span:last-child { padding-right: 6px; }
 .thc-chip { display: inline-flex; align-items: center; min-height: 28px; padding: 4px 10px; font-size: 13px; font-weight: 600; background: var(--thc-gris-sutil, #F4F6F5); color: var(--cw-tinta); }
 .thc-chip--realce { background: var(--thc-verde-claro, #EAFFBF); }
 .thc-chip--oscuro { background: var(--cw-tinta); color: var(--thc-blanco, #fff); }
-.thc-pegatina { display: inline-block; padding: 6px 12px; font: 400 16px/1.1 var(--fuente-acento, "Permanent Marker", sans-serif); text-transform: uppercase; background: var(--thc-amarillo, #FFDA23); color: var(--cw-tinta); transform: rotate(-5deg); }
+.thc-pegatina { display: inline-block; padding: 6px 12px; font: 400 16px/1.1 var(--fuente-acento, "Permanent Marker", sans-serif); text-transform: uppercase; background: var(--thc-amarillo, #FFDA23); color: var(--cw-tinta); }
 
 /* Avisos */
 .thc-aviso { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; padding: 16px 20px; border: var(--cw-borde); background: var(--thc-blanco, #fff); font-size: 15px; line-height: 1.5; }

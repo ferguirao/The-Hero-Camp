@@ -36,11 +36,11 @@ Permanent Marker como kicker, anotación o pregunta. Reglas en `03-tipografia.md
 
 ## Pegatina
 
-Etiqueta pequeña en amarillo (o rosa con texto blanco), texto en Permanent Marker, girada 3–8°. Para avisos cortos: "Nueva edición", "Últimas plazas". Una por pieza.
+Etiqueta pequeña en amarillo (o rosa con texto blanco), texto en Permanent Marker en mayúsculas, recta (los textos nunca se giran). Para avisos cortos: "Nueva edición", "Últimas plazas". Una por pieza.
 
 ## Sticky
 
-Nota adhesiva rectangular en amarillo pálido `#FFF3B0` con sombra suave mínima y giro de ±1°. Solo en el registro editorial, para ideas sueltas, barreras o huecos ("?" en rosa). `#FFF3B0` no es un color de marca: solo existe para este elemento.
+Nota adhesiva rectangular en amarillo pálido `#FFF3B0` con sombra suave mínima, recta. Solo en el registro editorial, para ideas sueltas, barreras o huecos ("?" en rosa). `#FFF3B0` no es un color de marca: solo existe para este elemento.
 
 ## Marco dibujado
 

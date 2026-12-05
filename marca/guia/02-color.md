@@ -22,7 +22,7 @@ Partimos del verde lima de siempre, pero más cómodo, más legible y más flexi
 | --- | --- | --- |
 | Negro | `#1C2125` | Texto principal |
 | Gris oscuro | `#5C7069` | Texto de apoyo |
-| Gris medio | `#9DAFA9` | Texto de apoyo grande (subtítulos), apoyo sobre verde oscuro |
+| Gris medio | `#9DAFA9` | Texto de apoyo sobre verde oscuro (kicker, nota) |
 | Gris claro | `#C7D1CE` | Líneas y divisores |
 | Gris sutil | `#F4F6F5` | Fondo secundario: áreas o cajas |
 | Blanco | `#FFFFFF` | Fondo principal |
@@ -85,7 +85,7 @@ Medido con los hex de la paleta. AA pide 4,5:1 en texto normal y 3:1 en texto gr
 | --- | --- | --- |
 | Verde oscuro / negro sobre blanco | 14,1 / 16,2 | Todo |
 | Gris oscuro sobre blanco | 5,3 | Todo |
-| Gris medio sobre blanco | 2,3 | Nada que haya que leer; solo subtítulos muy grandes de apoyo |
+| Gris medio sobre blanco | 2,3 | Nada que haya que leer |
 | Rosa sobre blanco | 3,9 | Solo texto grande (el manuscrito siempre ≥ 20 px) |
 | Lima sobre blanco | 1,7 | **Nunca como texto**: solo subrayado, figuras e ilustraciones |
 | Blanco sobre verde oscuro | 14,1 | Todo |

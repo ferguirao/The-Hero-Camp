@@ -96,7 +96,7 @@ tiles = [
      'Ponentes, profesores, testimonios. Retrato en B/N, marco a mano y un garabato en lima o rosa. Nombre en manuscrito, una vez.'),
     (t5(f'''<img src="{FOTO}bodegon-portatil.jpg" class="bn" style="width:100%;height:100%;object-fit:cover">
 <div style="position:absolute;left:46%;top:16%;width:70px;color:var(--thc-lima);transform:rotate(-8deg)">{svg('espiral-grande')}</div>
-<div class="mk" style="position:absolute;left:26px;bottom:30px;background:var(--thc-lima);color:var(--thc-verde-oscuro);font-size:20px;padding:6px 12px;transform:rotate(-3deg)">El café de antes de lanzar</div>''', 'Figma: 05-foto-ejemplos'),
+<div class="mk" style="position:absolute;left:26px;bottom:30px;background:var(--thc-lima);color:var(--thc-verde-oscuro);font-size:20px;padding:6px 12px">El café de antes de lanzar</div>''', 'Figma: 05-foto-ejemplos'),
      '4 · Bodegón B/N intervenido',
      'Redes y fondos. Bodegón en B/N como lienzo; encima un garabato y, si hace falta, un texto corto sobre una caja de color. Solo en zonas lisas de la foto.'),
     (t5(f'''<div style="height:100%;background:var(--thc-gris-sutil);display:flex;align-items:center;justify-content:center;gap:24px;padding:20px">
@@ -150,7 +150,7 @@ css6 = '''
 .s-hover.thc-boton--secundario{background:var(--thc-verde-claro)}
 .s-hover .thc-flecha{transform:translate(2px,-2px)}
 .s-activo{transform:translate(3px,3px);box-shadow:none!important}
-.s-foco{outline:3px solid var(--thc-rosa);outline-offset:4px}
+.s-foco{box-shadow:4px 4px 0 var(--thc-rosa)!important}
 .s-foco-campo{box-shadow:4px 4px 0 var(--thc-lima)}
 '''
 b = lambda cls, txt, arrow=True, extra='': f'<button class="thc-boton {cls}" {extra}>{txt}{" <span class=\"thc-flecha\">↗</span>" if arrow else ""}</button>'
@@ -172,7 +172,7 @@ body6 = f'''<div class="lamina-t">Web · botones, formularios, navegación y con
 {it(b('thc-boton--secundario','Normal',False),'Reposo')}
 {it(b('thc-boton--secundario s-hover','Encima',False),'Hover: fondo verde claro (o flecha que se mueve)')}
 {it(b('thc-boton--secundario s-activo','Pulsado',False),'Activo: se hunde, pierde la sombra')}
-{it(b('thc-boton--secundario s-foco','Foco',False),'Foco de teclado: contorno rosa 3 px')}
+{it(b('thc-boton--secundario s-foco','Foco',False),'Foco de teclado: la sombra pasa a rosa')}
 {it(b('','Agotado',False,'disabled'),'Deshabilitado: gris, sin sombra')}
 <div class="it"><div class="oscuro thc-sobre-oscuro">{b('','Apúntate')}{b('thc-boton--secundario','Más info',False)}<a class="thc-enlace" style="color:#fff" href="#">Enlace</a></div><small>Sobre verde oscuro: el lima sigue siendo el primario; borde y sombra pasan a blanco; el secundario, transparente</small></div>
 </div></div>
@@ -192,14 +192,14 @@ body6 = f'''<div class="lamina-t">Web · botones, formularios, navegación y con
 <label class="thc-opcion"><input type="radio" name="r"> Presencial</label>
 <label class="thc-opcion" style="align-items:center"><input class="thc-interruptor" type="checkbox" checked> Avisarme de nuevas fechas</label>
 </div>
-<div class="thc-campo" style="grid-column:span 2"><label class="thc-etiqueta">Newsletter</label><div class="thc-fila"><input class="thc-entrada" placeholder="Tu email"><button class="thc-boton">Suscribirme</button></div><span class="thc-ayuda">Entrada y botón pegados: un solo bloque</span></div>
+<div class="thc-campo" style="grid-column:span 2"><label class="thc-etiqueta">Newsletter</label><div class="thc-fila"><input class="thc-entrada" placeholder="Tu email"><button class="thc-boton thc-boton--compacto">Suscribirme</button></div><span class="thc-ayuda">El borde es de la fila; el botón compacto va dentro, con su borde y su sombra</span></div>
 </div></div>
 
 <div class="blk"><h3>Navegación</h3>
 <div class="thc-cabecera" style="border:2px solid var(--thc-verde-oscuro);margin-bottom:24px">
 <div style="display:flex;align-items:center;width:40px;color:var(--thc-verde-oscuro)">{logo()}</div>
 <nav><a href="#" aria-current="page">Programas</a><a href="#">Empresas</a><a href="#">Profesores</a><a href="#">Blog</a><a href="#">Eventos</a></nav>
-<a class="thc-contacto" href="#">Contacto</a></div>
+<a class="thc-boton thc-boton--oscuro thc-boton--compacto" href="#">Contacto</a></div>
 <div class="row">
 {it('<div class="thc-pestanas" role="tablist"><button role="tab" aria-selected="true">Para empresas</button><button role="tab" aria-selected="false">Para personas</button></div>','Pestañas: la elegida en verde oscuro con línea lima')}
 {it('<span style="font-size:14px;color:var(--thc-gris-oscuro)">Inicio <span style="margin:0 6px">/</span> Programas <span style="margin:0 6px">/</span> <b style="color:var(--thc-verde-oscuro)">Product Discovery</b></span>','Migas: gris oscuro, la actual en verde oscuro')}

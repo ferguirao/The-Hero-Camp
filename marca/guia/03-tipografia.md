@@ -19,7 +19,7 @@ Es lo que más se estropea por abuso.
 
 - **Textos cortos:** unos 30 caracteres como mucho. Nunca un párrafo.
 - **Superficie:** en slides, no más del 20 % de la slide. En creatividades de redes puede tener más protagonismo si la imagen gira en torno a un texto llamativo, pero sigue siendo corto.
-- **Giro:** se puede girar hasta 10° en palabras o frases muy cortas. Por defecto, recto.
+- **Siempre recto.** Ningún texto se gira ni se pone en oblicuo: ni el manuscrito, ni las pegatinas, ni las etiquetas. Lo que se puede girar son los garabatos.
 - **Una vez por bloque:** una por slide, por sección de una web o por tarjeta destacada. Si hay dos manuscritos compitiendo, sobra uno.
 - **Tamaño mínimo:** 18 px en pantalla (14 pt impreso). Nunca para texto legal, datos ni instrucciones.
 - **Color:** rosa sobre claro; lima o amarillo sobre verde oscuro; verde oscuro sobre lima o verde claro.
@@ -52,7 +52,7 @@ Las piezas del Figma (slides, portadas) se leen en estos niveles; su color depen
 | --- | --- | --- | --- | --- |
 | Kicker | H6 o Overline | gris oscuro / rosa | gris medio / lima | gris oscuro / verde oscuro |
 | Headline | H1–H2 | verde oscuro | blanco | verde oscuro |
-| Sub | H2 en 400 | gris medio (solo si es grande) | gris medio | gris medio (solo si es grande) |
+| Sub | Mismo tamaño que el titular, en 400 | verde oscuro | blanco | verde oscuro |
 | Large text | Body L ampliado | negro | blanco | negro |
 | Body | Body M | negro | blanco | negro |
 | Callout | Permanent Marker | rosa | lima | verde oscuro |
@@ -65,7 +65,7 @@ Lámina con la jerarquía aplicada en blanco/gris sutil, verde oscuro y verde cl
 | Necesitas… | Usa | No uses |
 | --- | --- | --- |
 | Decir de qué va la pieza | **Headline** (H1 en portadas, H2 en secciones), DM Sans 600, verde oscuro o blanco | Permanent Marker, mayúsculas |
-| Completar o matizar el titular | **Sub**: H2 en 400, gris medio (solo si es grande) o gris oscuro | Otro titular en negrita |
+| Completar o matizar el titular | **Sub**: continúa el titular con el mismo tamaño y color, en 400. El contraste lo da el peso, no el color | Otro titular en negrita; gris para el sub |
 | Situar al lector (sección, tipo de pieza, fecha) | **Kicker**: H6 en mayúsculas, gris oscuro / gris medio | Un manuscrito si ya hay otro en la pieza |
 | Dar voz humana: una pregunta, un "¡apúntate!", un comentario al margen | **Callout / Overline**: Permanent Marker, ≤ 30 caracteres, rosa / lima / verde oscuro según fondo | Para datos, instrucciones o más de una línea |
 | Explicar | **Body M** (Body L para entradillas o slides) | Gris medio, tamaños bajo 12 px |

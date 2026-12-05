@@ -76,15 +76,15 @@ def jer(bg,head,sub,body,call,foot,kick,callc,label):
 <div style="color:{kick}" class="k">CONCEPTO · H6 kicker</div>
 <div class="mk" style="color:{callc};font-size:24px;margin-top:28px">Mismo ADN, nueva energía</div>
 <div style="color:{head};font-size:46px;font-weight:600;line-height:1.05;letter-spacing:-.025em;margin-top:6px">De cursos a un ecosistema</div>
-<div style="color:{sub};font-size:40px;font-weight:400;line-height:1.1;margin-top:4px">de crecimiento</div>
+<div style="color:{sub};font-size:46px;font-weight:400;line-height:1.05;letter-spacing:-.025em">de crecimiento</div>
 <div style="color:{body};font-size:20px;line-height:1.5;margin-top:30px;max-width:520px">Cada programa se entiende como parte de una hoja de ruta, conectado con el valor real que el alumno aporta a su empresa.</div>
 <div style="color:{foot};font-size:13px;margin-top:40px">Nota al pie · Body XS · fuente: Figma del rebranding</div>
 <div class="lab">{label}</div></div>'''
 css2='<style>.row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.j{position:relative;padding:40px;height:560px}.k{font-size:13px;font-weight:600;letter-spacing:.08em}.lab{position:absolute;bottom:16px;right:20px;font-size:12px;opacity:.6;color:inherit}</style>'
-b2=jer('#F4F6F5','var(--thc-verde-oscuro)','var(--thc-gris-medio)','var(--thc-negro)','','var(--thc-gris-oscuro)','var(--thc-gris-oscuro)','var(--thc-rosa)','')
-b2+=jer('#003133','#fff','var(--thc-gris-medio)','#fff','','var(--thc-gris-medio)','var(--thc-gris-medio)','var(--thc-lima)','')
-b2+=jer('#EAFFBF','var(--thc-verde-oscuro)','var(--thc-gris-oscuro)','var(--thc-negro)','','var(--thc-gris-oscuro)','var(--thc-gris-oscuro)','var(--thc-verde-oscuro)','')
-leg='''<div class="leg"><span><b>Kicker</b> H6 mayúsculas o Permanent Marker</span><span><b>Callout</b> Permanent Marker, ≤30 caracteres, uno</span><span><b>Headline</b> DM Sans 600</span><span><b>Sub</b> DM Sans 400, gris medio solo si es grande</span><span><b>Body</b> DM Sans 400, negro o blanco</span><span><b>Footnote</b> Body XS, gris oscuro o gris medio</span></div>'''
+b2=jer('#F4F6F5','var(--thc-verde-oscuro)','var(--thc-verde-oscuro)','var(--thc-negro)','','var(--thc-gris-oscuro)','var(--thc-gris-oscuro)','var(--thc-rosa)','')
+b2+=jer('#003133','#fff','#fff','#fff','','var(--thc-gris-medio)','var(--thc-gris-medio)','var(--thc-lima)','')
+b2+=jer('#EAFFBF','var(--thc-verde-oscuro)','var(--thc-verde-oscuro)','var(--thc-negro)','','var(--thc-gris-oscuro)','var(--thc-gris-oscuro)','var(--thc-verde-oscuro)','')
+leg='''<div class="leg"><span><b>Kicker</b> H6 mayúsculas o Permanent Marker</span><span><b>Callout</b> Permanent Marker, ≤30 caracteres, uno</span><span><b>Headline</b> DM Sans 600</span><span><b>Sub</b> mismo tamaño y color que el titular, en 400</span><span><b>Body</b> DM Sans 400, negro o blanco</span><span><b>Footnote</b> Body XS, gris oscuro o gris medio</span></div>'''
 css2+='<style>.leg{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:24px;font-size:14px;color:var(--thc-gris-oscuro)}.leg b{color:var(--thc-verde-oscuro)}</style>'
 open(f'{M}/ejemplos/fuente/jerarquia-tipografica.html','w').write(page('Jerarquía tipográfica',1440,css2,
  '<div class="lamina-t">Tipografía · jerarquía en los tres fondos principales</div><div class="lamina-h">Seis niveles, <b>dos fuentes</b>. El color de cada nivel cambia con el fondo; el tamaño y el peso no.</div><div class="row">'+b2+'</div>'+leg))
