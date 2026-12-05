@@ -3,6 +3,7 @@
 # Las skills de marca/skills/ llevan dentro una copia de la carpeta marca/ (sin skills ni el plugin).
 set -e
 cd "$(dirname "$0")"
+python3 scripts/sincronizar-plantillas.py
 raiz="$PWD"
 rm -rf dist && mkdir -p dist
 tmp=$(mktemp -d)

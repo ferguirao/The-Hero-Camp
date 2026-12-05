@@ -2,82 +2,186 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Plantilla · presentación THC 16:9</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Permanent+Marker&display=swap">
-<!-- Tipos de slide de The Hero Camp a 1920 × 1080. Cambia el contenido entre [CORCHETES]. -->
+<title>Plantilla · piezas sueltas 16:9 THC</title>
+<!--
+  Tipos de slide de The Hero Camp a 1920 × 1080 (escala ×2), para piezas sueltas fuera de Slidev.
+  Registro editorial de la marca: sin bordes ni sombras, esquinas rectas o de 16 px, ningún texto girado.
+  Colores y fuentes salen de marca/tokens/tokens.css; logo y garabatos, de marca/logos y
+  marca/ilustraciones. Los copia scripts/sincronizar-plantillas.py: no los edites aquí.
+  Cambia el contenido entre [CORCHETES].
+-->
 <style>
-:root{--lima:#98DA01;--verde-oscuro:#003133;--verde-claro:#EAFFBF;--rosa:#E83B83;--amarillo:#FFDA23;--negro:#1C2125;--gris-oscuro:#5C7069;--gris-claro:#C7D1CE}
-body{margin:0;background:#ddd;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0;font-family:"DM Sans",sans-serif}
-.slide{position:relative;width:1920px;height:1080px;box-sizing:border-box;padding:100px;overflow:hidden;flex:none}
-.mano{font-family:"Permanent Marker",cursive;text-transform:uppercase;margin:0;font-size:48px}
-h1{margin:0;font-weight:700;line-height:1;letter-spacing:-4px}
-.postit{width:360px;height:300px;box-sizing:border-box;padding:28px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:"Permanent Marker",cursive;text-transform:uppercase;font-size:34px;line-height:1.2;box-shadow:0 8px 16px rgba(0,0,0,.25)}
+/* >>> marca:tokens/tokens.css */
+/* The Hero Camp · tokens de marca
+   Fuente de verdad: marca/DESIGN.md y marca/guia/. Valores de color y fuentes: guía del rebranding (Figma "THC - Website").
+   Lo marcado "propuesta" no está en el Figma; está decidido en marca/guia/ y se puede cambiar allí. */
+
+/* Fuentes: alojadas (marca/fuentes/web) o desde Google Fonts, una de las dos */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Permanent+Marker&display=swap");
+
+:root {
+  /* ---------- Color: paleta de marca ---------- */
+  --thc-lima:          #98DA01; /* primario: acción, realce, ilustraciones */
+  --thc-verde-oscuro:  #003133; /* marca oscuro: fondos, titulares, ilustraciones */
+  --thc-verde-claro:   #EAFFBF; /* superficie de marca: fondos de realce */
+  --thc-rosa:          #E83B83; /* acento: detalles, manuscrito sobre claro */
+  --thc-amarillo:      #FFDA23; /* acento: detalles, manuscrito sobre oscuro, pegatinas */
+
+  /* ---------- Color: neutros ---------- */
+  --thc-negro:         #1C2125; /* texto principal */
+  --thc-gris-oscuro:   #5C7069; /* texto de apoyo (el único gris válido para texto pequeño) */
+  --thc-gris-medio:    #9DAFA9; /* texto de apoyo sobre verde oscuro (kicker, nota); nunca para el sub */
+  --thc-gris-claro:    #C7D1CE; /* líneas y divisores */
+  --thc-gris-sutil:    #F4F6F5; /* fondo secundario: áreas y cajas */
+  --thc-blanco:        #FFFFFF; /* fondo principal */
+
+  /* ---------- Color: roles (usa estos en las piezas) ---------- */
+  --fondo:             var(--thc-blanco);
+  --fondo-suave:       var(--thc-gris-sutil);
+  --fondo-realce:      var(--thc-verde-claro);
+  --fondo-oscuro:      var(--thc-verde-oscuro);
+  --titular:           var(--thc-verde-oscuro);
+  --texto:             var(--thc-negro);
+  --texto-apoyo:       var(--thc-gris-oscuro);
+  --linea:             var(--thc-gris-claro);
+  --accion:            var(--thc-lima);
+  --manuscrito:        var(--thc-rosa);       /* sobre claro */
+  --manuscrito-oscuro: var(--thc-amarillo);   /* sobre verde oscuro (también vale lima) */
+  --foco:              var(--thc-rosa);
+
+  /* ---------- Tipografía ---------- */
+  --fuente-principal:  "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fuente-acento:     "Permanent Marker", "DM Sans", sans-serif; /* siempre en mayúsculas: usa .acento */
+
+  /* Escala del Figma (H1-H6, Body L-XS, Button L-M, Overline), calibrada a Body M = 16 px.
+     Para otros formatos se multiplica: ver guia/05-formatos-y-layouts.md */
+  --texto-h1: 48px;  --peso-h1: 600;
+  --texto-h2: 36px;  --peso-h2: 400;
+  --texto-h3: 28px;  --peso-h3: 600;
+  --texto-h4: 24px;  --peso-h4: 600;
+  --texto-h5: 18px;  --peso-h5: 600;
+  --texto-h6: 14px;  --peso-h6: 600; /* MAYÚSCULAS, tracking +0.06em */
+  --texto-body-l: 18px;
+  --texto-body-m: 16px;
+  --texto-body-s: 14px;
+  --texto-body-xs: 12px;
+  --texto-boton-l: 18px; --texto-boton-m: 16px; --peso-boton: 700;
+  --texto-overline: 18px; /* Permanent Marker, siempre en mayúsculas */
+
+  --interlinea-titular: 1.1;
+  --interlinea-texto: 1.5;
+  --tracking-titular: -0.02em;
+
+  /* ---------- Espaciado (propuesta: base 4 px) ---------- */
+  --espacio-1: 4px;   --espacio-2: 8px;   --espacio-3: 12px;  --espacio-4: 16px;
+  --espacio-5: 24px;  --espacio-6: 32px;  --espacio-7: 48px;  --espacio-8: 64px;
+  --espacio-9: 96px;  --espacio-10: 128px;
+
+  /* ---------- Forma ---------- */
+  --borde: 2px solid var(--thc-verde-oscuro);          /* registro expresivo */
+  --sombra: 5px 5px 0 var(--thc-verde-oscuro);         /* sólida, sin difuminado */
+  --sombra-pequena: 3px 3px 0 var(--thc-verde-oscuro);
+  --radio-expresivo: 0;
+  --radio-editorial: 16px;
+}
+
+/* Acento manuscrito: Permanent Marker, siempre en mayúsculas */
+.acento { font-family: var(--fuente-acento); font-weight: 400; text-transform: uppercase; }
+
+/* Fuentes alojadas: descomenta si no quieres depender de Google Fonts (rutas relativas a este archivo)
+@font-face { font-family: "DM Sans"; src: url("../fuentes/web/dm-sans-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../fuentes/web/dm-sans-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../fuentes/web/dm-sans-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../fuentes/web/dm-sans-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Permanent Marker"; src: url("../fuentes/web/permanent-marker-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+*/
+/* <<< marca */
+
+/* ---------- Slides (solo tokens de marca) ---------- */
+body { margin: 0; background: var(--thc-gris-claro); display: flex; flex-direction: column; align-items: center; gap: 40px; padding: 40px 0; font-family: var(--fuente-principal); color: var(--texto); }
+.slide { position: relative; width: 1920px; height: 1080px; box-sizing: border-box; padding: 120px; overflow: hidden; flex: none; background: var(--thc-blanco); }
+.slide * { box-sizing: border-box; }
+p { margin: 0; }
+
+/* Escala ×2: H1 96/600, H2 72/400, Body L 36, manuscrito 40 */
+.manuscrito { font: 400 40px/1.2 var(--fuente-acento); text-transform: uppercase; color: var(--manuscrito); }
+h1, h2 { margin: 0; color: var(--titular); letter-spacing: -0.03em; line-height: 1.05; text-wrap: balance; }
+h1 { font-size: 128px; font-weight: 600; }
+h2 { font-size: 72px; font-weight: 400; line-height: 1.15; letter-spacing: -0.02em; }
+h2 b { font-weight: 700; }
+.texto { font-size: 36px; line-height: 1.4; }
+.oscuro { background: var(--thc-verde-oscuro); color: var(--thc-blanco); }
+.oscuro h1, .oscuro h2 { color: var(--thc-blanco); }
+.oscuro .manuscrito { color: var(--thc-lima); }
+.oscuro .resalta { color: var(--thc-lima); }
+.rosa { background: var(--thc-rosa); }
+.rosa h1 { color: var(--thc-blanco); }
+
+.logo { position: absolute; display: block; }
+.garabato { position: absolute; display: block; }
+.logo svg, .garabato svg { display: block; width: 100%; height: auto; }
+.hueco { display: flex; align-items: center; justify-content: center; text-align: center; background: var(--fondo-suave); color: var(--texto-apoyo); font-size: 32px; border-radius: var(--radio-editorial); }
+.sticky { width: 380px; min-height: 280px; padding: 32px; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFF3B0; color: var(--thc-verde-oscuro); font: 400 36px/1.2 var(--fuente-acento); text-transform: uppercase; box-shadow: 0 2px 4px rgba(0, 49, 51, .12); }
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute"><symbol id="thc-logo" viewBox="0 0 279 301"><path d="M0 208.828H21.6045V190.594H43.8803V208.828H65.4849V160.211H43.8803V176.42H21.6045V160.211H0V208.828Z" fill="currentColor"/><path d="M186.251 210.181C190.981 210.181 197.188 208.694 200.017 206.607L197.188 198.301C196.444 198.91 194.823 199.313 193.811 199.313C191.787 199.313 190.506 198.642 189.494 197.423L186.117 193.301C184.971 191.885 183.618 190.801 182.275 190.47V190.408C191.188 188.445 196.176 183.383 196.176 176.089C196.176 165.893 188.544 160.221 174.778 160.221H132.044V208.838H153.648V193.983H159.38C162.685 193.983 165.731 195.067 167.889 197.826L170.389 201.069C173.631 205.315 177.752 210.181 186.251 210.181ZM153.648 182.495V172.37H167.817C172.134 172.37 174.571 174.199 174.571 177.432C174.571 180.666 172.144 182.495 167.755 182.495H153.648Z" fill="currentColor"/><path d="M72.652 236.06H125.982V223.229H93.5749V216.814H122.605V206.008H93.5749V200.264H125.3V187.433H72.652V236.05V236.06Z" fill="currentColor"/><path d="M242.555 237.744C264.563 237.744 279.01 227.475 279.01 211.741C279.01 196.007 264.563 185.739 242.555 185.739C220.548 185.739 206.1 196.007 206.1 211.741C206.1 227.475 220.538 237.744 242.555 237.744ZM242.555 222.888C233.571 222.888 227.705 218.498 227.705 211.741C227.705 204.985 233.571 200.594 242.555 200.594C251.54 200.594 257.406 204.985 257.406 211.741C257.406 218.498 251.53 222.888 242.555 222.888Z" fill="currentColor"/><path d="M33.8835 278.582C49.4053 278.582 61.3539 271.423 64.5967 260.141L55.8908 258.117C53.4639 266.154 45.0266 271.278 34.0178 271.278C19.508 271.278 10.2549 264.191 10.2549 253.116C10.2549 242.042 18.6922 234.955 31.9214 234.955C41.505 234.955 49.0026 239.48 51.2952 246.639L59.7945 244.139C56.2833 234.077 45.3467 227.661 31.7148 227.661C12.816 227.661 0.867432 237.589 0.867432 253.116C0.867432 268.644 13.6938 278.582 33.8732 278.582H33.8835Z" fill="currentColor"/><path d="M66.373 297.932H76.1632L81.6367 287.467H111.606L117.069 297.932H126.932L102.219 250.059H91.2823L66.373 297.932ZM84.394 280.917L96.6111 256.877H96.7454L108.901 280.917H84.394Z" fill="currentColor"/><path d="M131.92 277.063H140.966V238.984H141.101L161.9 277.063H171.277L191.942 238.984H192.076V277.063H201.122V229.19H187.966L166.568 268.623H166.495L144.963 229.19H131.94V277.063H131.92Z" fill="currentColor"/><path d="M215.653 301H225.03V284.45H250.342C262.559 284.45 269.375 278.706 269.447 268.923C269.447 258.922 262.631 253.116 250.414 253.116H215.653V300.99V301ZM225.03 277.973V259.677H248.049C255.743 259.677 260.06 263.055 260.06 268.861C260.06 274.667 255.743 277.973 248.049 277.973H225.03Z" fill="currentColor"/><path d="M236.566 72.533L202.95 9.6077C199.852 3.81209 193.842 0.1343 187.274 -1.57533e-06C187.16 -1.57533e-06 187.036 -1.57533e-06 186.923 -1.57533e-06C180.489 -1.57533e-06 174.509 3.41951 171.246 8.98785L139.5 63.2249L107.754 8.98785C104.429 3.31621 98.2738 -0.134303 91.7264 -1.57533e-06C85.1583 0.123969 79.1581 3.80176 76.06 9.59737L42.4346 72.533C39.6979 77.6571 40.0696 83.8866 43.4053 88.6388L64.4832 118.722C67.3645 122.834 72.0737 125.293 77.0927 125.293H201.918C206.937 125.293 211.646 122.844 214.527 118.722L235.605 88.6388C238.941 83.8866 239.313 77.6571 236.576 72.533H236.566ZM85.0963 94.4757L74.0565 78.7108L92.5732 44.0508L122.088 94.4757H85.0963ZM193.894 94.4757H156.901L186.417 44.0508L204.933 78.7108L193.894 94.4757Z" fill="currentColor"/></symbol></svg>
 
-<!-- PORTADA -->
-<section class="slide" style="background:#fff">
-  <svg width="192" height="207" style="position:absolute;right:100px;top:100px;color:var(--lima)"><use href="#thc-logo"/></svg>
-  <svg width="160" height="200" viewBox="0 0 160 200" style="position:absolute;left:100px;top:520px"><path d="M30 20 C 130 0, 150 80, 80 90 C 30 98, 40 40, 90 60 C 130 76, 70 140, 60 180 M60 180 L 44 164 M60 180 L 76 168" fill="none" stroke="#98DA01" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  <div style="position:absolute;left:100px;right:100px;bottom:100px">
-    <p class="mano" style="color:var(--verde-oscuro)">[Sesión estratégica]:</p>
-    <h1 style="margin-top:16px;font-size:130px;color:var(--negro)">[Título de la sesión]</h1>
+<!-- PORTADA (blanco) -->
+<section class="slide">
+  <span class="logo" style="right:120px;top:120px;width:180px;color:var(--thc-verde-oscuro)"><!-- >>> marca:logos/svg/logo-apilado-currentcolor.svg --><svg viewBox="0 0 279 301" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M0 208.828H21.6045V190.594H43.8803V208.828H65.4849V160.211H43.8803V176.42H21.6045V160.211H0V208.828Z" fill="currentColor"/><path d="M186.251 210.181C190.981 210.181 197.188 208.694 200.017 206.607L197.188 198.301C196.444 198.91 194.823 199.313 193.811 199.313C191.787 199.313 190.506 198.642 189.494 197.423L186.117 193.301C184.971 191.885 183.618 190.801 182.275 190.47V190.408C191.188 188.445 196.176 183.383 196.176 176.089C196.176 165.893 188.544 160.221 174.778 160.221H132.044V208.838H153.648V193.983H159.38C162.685 193.983 165.731 195.067 167.889 197.826L170.389 201.069C173.631 205.315 177.752 210.181 186.251 210.181ZM153.648 182.495V172.37H167.817C172.134 172.37 174.571 174.199 174.571 177.432C174.571 180.666 172.144 182.495 167.755 182.495H153.648Z" fill="currentColor"/><path d="M72.652 236.06H125.982V223.229H93.5749V216.814H122.605V206.008H93.5749V200.264H125.3V187.433H72.652V236.05V236.06Z" fill="currentColor"/><path d="M242.555 237.744C264.563 237.744 279.01 227.475 279.01 211.741C279.01 196.007 264.563 185.739 242.555 185.739C220.548 185.739 206.1 196.007 206.1 211.741C206.1 227.475 220.538 237.744 242.555 237.744ZM242.555 222.888C233.571 222.888 227.705 218.498 227.705 211.741C227.705 204.985 233.571 200.594 242.555 200.594C251.54 200.594 257.406 204.985 257.406 211.741C257.406 218.498 251.53 222.888 242.555 222.888Z" fill="currentColor"/><path d="M33.8835 278.582C49.4053 278.582 61.3539 271.423 64.5967 260.141L55.8908 258.117C53.4639 266.154 45.0266 271.278 34.0178 271.278C19.508 271.278 10.2549 264.191 10.2549 253.116C10.2549 242.042 18.6922 234.955 31.9214 234.955C41.505 234.955 49.0026 239.48 51.2952 246.639L59.7945 244.139C56.2833 234.077 45.3467 227.661 31.7148 227.661C12.816 227.661 0.867432 237.589 0.867432 253.116C0.867432 268.644 13.6938 278.582 33.8732 278.582H33.8835Z" fill="currentColor"/><path d="M66.373 297.932H76.1632L81.6367 287.467H111.606L117.069 297.932H126.932L102.219 250.059H91.2823L66.373 297.932ZM84.394 280.917L96.6111 256.877H96.7454L108.901 280.917H84.394Z" fill="currentColor"/><path d="M131.92 277.063H140.966V238.984H141.101L161.9 277.063H171.277L191.942 238.984H192.076V277.063H201.122V229.19H187.966L166.568 268.623H166.495L144.963 229.19H131.94V277.063H131.92Z" fill="currentColor"/><path d="M215.653 301H225.03V284.45H250.342C262.559 284.45 269.375 278.706 269.447 268.923C269.447 258.922 262.631 253.116 250.414 253.116H215.653V300.99V301ZM225.03 277.973V259.677H248.049C255.743 259.677 260.06 263.055 260.06 268.861C260.06 274.667 255.743 277.973 248.049 277.973H225.03Z" fill="currentColor"/><path d="M236.566 72.533L202.95 9.6077C199.852 3.81209 193.842 0.1343 187.274 -1.57533e-06C187.16 -1.57533e-06 187.036 -1.57533e-06 186.923 -1.57533e-06C180.489 -1.57533e-06 174.509 3.41951 171.246 8.98785L139.5 63.2249L107.754 8.98785C104.429 3.31621 98.2738 -0.134303 91.7264 -1.57533e-06C85.1583 0.123969 79.1581 3.80176 76.06 9.59737L42.4346 72.533C39.6979 77.6571 40.0696 83.8866 43.4053 88.6388L64.4832 118.722C67.3645 122.834 72.0737 125.293 77.0927 125.293H201.918C206.937 125.293 211.646 122.844 214.527 118.722L235.605 88.6388C238.941 83.8866 239.313 77.6571 236.576 72.533H236.566ZM85.0963 94.4757L74.0565 78.7108L92.5732 44.0508L122.088 94.4757H85.0963ZM193.894 94.4757H156.901L186.417 44.0508L204.933 78.7108L193.894 94.4757Z" fill="currentColor"/></svg><!-- <<< marca --></span>
+  <span class="garabato" style="left:120px;top:400px;width:130px;color:var(--thc-lima)"><!-- >>> marca:ilustraciones/flecha-con-rizo.svg --><svg xmlns="http://www.w3.org/2000/svg" viewBox="521.77 433.19 63.22 121.19" fill="none" aria-hidden="true"> <path d="M529.235 437.418C525.484 438.668 525.067 439.085 524.817 441.586C524.566 443.754 525.233 445.338 527.985 448.923C534.32 457.343 539.739 458.426 534.154 450.173C532.486 447.755 531.403 445.588 531.653 445.338C532.57 444.421 542.407 447.589 548.076 450.59C564.749 459.343 576.171 477.351 573.086 489.856C572.002 493.857 570.835 495.941 569.585 495.941C569.168 495.941 567.584 494.858 566.083 493.44C559.08 487.355 549.993 485.937 546.992 490.439C544.825 493.607 548.326 501.444 553.328 504.778C556.496 506.779 561.498 507.196 565.833 505.695L569.668 504.361L572.502 510.364C577.921 521.618 579.338 532.206 576.754 541.793C576.087 544.294 575.504 547.462 575.504 548.879L575.587 551.38L577.171 549.463C579.172 547.045 581.089 540.876 581.839 534.374C582.59 527.788 580.422 517.45 576.337 508.196L573.086 500.86L575.337 496.608C584.424 479.101 568.084 451.924 543.908 444.254C540.906 443.254 537.905 442.253 537.238 442.086C536.405 441.836 536.821 441.169 538.739 440.002C540.239 439.085 541.323 437.918 541.073 437.335C540.573 435.751 533.82 435.834 529.235 437.418ZM561.748 495.775C565.75 498.609 566.083 500.943 562.665 501.86C558.914 502.861 554.078 500.527 552.161 496.692C550.16 492.774 550.16 492.774 551.994 492.44C554.245 491.94 558.163 493.19 561.748 495.775Z" fill="currentColor" /> </svg><!-- <<< marca --></span>
+  <div style="position:absolute;left:120px;right:120px;bottom:120px">
+    <p class="manuscrito">[Sesión estratégica]:</p>
+    <h1 style="margin-top:24px">[Título de la sesión]</h1>
   </div>
 </section>
 
-<!-- SECCIÓN -->
-<section class="slide" style="background:var(--rosa)">
-  <svg width="700" height="600" viewBox="0 0 700 600" style="position:absolute;right:100px;top:60px" fill="none" stroke="#1C2125" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M60 140 L 100 60 L 160 110 L 220 50 L 260 130 Z"/>
-    <path d="M420 120 C 520 80, 600 140, 520 180 C 460 210, 440 150, 520 150"/>
-    <path d="M140 300 C 100 380, 220 420, 160 500 C 140 530, 200 540, 230 520"/>
-    <path d="M520 300 L 460 420 L 540 410 L 480 540"/>
-    <path d="M300 520 L 600 520 M560 490 L 600 520 L 560 550"/>
-  </svg>
-  <svg width="140" height="150" style="position:absolute;right:100px;bottom:90px;color:rgba(255,255,255,.35)"><use href="#thc-logo"/></svg>
-  <h1 style="position:absolute;left:100px;bottom:100px;font-size:110px;color:#FFE6F0">[1. Nombre de la sección]</h1>
+<!-- SEPARADOR (rosa: una vez por serie; también vale lima o verde oscuro) -->
+<section class="slide rosa">
+  <span class="garabato" style="right:160px;top:140px;width:640px;color:var(--thc-blanco)"><!-- >>> marca:ilustraciones/rizos-grandes.svg --><svg xmlns="http://www.w3.org/2000/svg" viewBox="331.61 138.19 232.87 182.78" fill="none" aria-hidden="true"> <path d="M421.836 142.816C413.166 145.567 407.914 150.069 403.912 157.905C401.911 161.907 401.911 161.907 398.743 161.157C393.741 159.99 383.321 160.323 378.402 161.74C368.731 164.575 359.561 171.077 354.392 178.831C345.639 191.919 344.138 207.259 349.891 223.932L352.058 230.435L349.64 232.269C338.303 240.855 332.967 253.611 335.051 267.116C338.052 286.374 354.893 304.131 380.236 314.635C384.571 316.469 388.906 317.97 389.99 317.97C394.075 317.97 391.324 315.635 382.07 310.967C369.315 304.631 362.646 300.213 355.726 293.377C344.472 282.122 339.636 271.534 340.303 259.78C340.553 255.861 341.387 251.86 342.388 249.526C344.222 245.357 348.89 239.772 352.808 237.021L355.226 235.27L357.06 237.687C360.812 242.523 366.731 247.608 371.483 250.026C375.568 252.11 377.402 252.527 382.404 252.527C389.49 252.527 392.491 250.859 394.158 245.941C394.992 243.19 394.992 242.356 393.658 239.355C391.824 235.186 387.155 230.935 381.903 228.517C378.986 227.267 376.234 226.85 370.149 226.766C365.814 226.683 361.062 227.017 359.644 227.35C357.143 228.017 356.977 227.85 355.309 224.015C351.141 214.095 350.641 199.506 354.226 190.252C358.144 180.164 366.647 171.744 376.818 167.826C382.987 165.492 394.492 164.742 398.577 166.492C401.495 167.659 401.578 167.826 402.078 173.578C403.079 185.667 410.998 195.421 419.752 195.421C424.004 195.421 427.672 191.752 427.672 187.417C427.672 180.665 420.669 171.494 411.832 166.492C406.913 163.741 406.663 162.324 409.998 156.988C414.5 149.986 422.336 146.234 432.59 146.234C443.511 146.234 454.433 150.402 465.27 158.572C471.773 163.491 481.027 173.412 481.027 175.412C481.027 176.246 480.276 178.58 479.359 180.665C474.857 190.752 475.441 204.007 480.776 214.678C484.111 221.348 488.029 224.599 492.698 224.599C505.786 224.599 504.202 200.673 489.613 177.663C488.113 175.329 488.113 175.329 490.197 173.745C496.699 168.66 507.287 169.577 520.209 176.33C530.13 181.498 536.382 187.167 546.053 200.006C555.723 212.761 560.725 218.596 561.392 217.846C562.476 216.762 552.805 201.673 543.885 190.502C534.048 178.247 522.627 170.41 509.621 166.992C500.451 164.575 493.865 165.408 487.446 169.827L485.195 171.411L479.276 165.075C461.519 146.067 438.926 137.314 421.836 142.816ZM412.249 172.911C421.669 179.331 426.171 190.419 419.335 190.419C414.166 190.419 407.997 182.415 407.08 174.495C406.497 169.577 407.164 169.41 412.249 172.911ZM491.114 190.835C496.366 201.756 498.033 210.927 495.949 216.929C494.865 220.18 493.115 220.764 490.28 219.097C484.861 215.929 481.443 206.925 481.443 195.837C481.443 190.502 481.86 187.167 483.027 184.249L484.611 180.164L486.279 182.165C487.196 183.249 489.363 187.167 491.114 190.835ZM380.319 233.686C385.738 236.02 390.323 241.606 389.49 244.774C388.489 248.692 380.82 248.942 373.65 245.357C368.481 242.856 360.645 235.27 361.228 233.436C362.062 230.935 374.317 231.102 380.319 233.686Z" fill="currentColor" /> </svg><!-- <<< marca --></span>
+  <h1 style="position:absolute;left:120px;bottom:120px;font-size:120px">[1. Nombre de la sección]</h1>
 </section>
 
-<!-- IDEA -->
-<section class="slide" style="background:var(--verde-oscuro);display:flex;align-items:center;justify-content:center;text-align:center">
-  <h1 style="font-size:120px;color:#fff;max-width:1500px">[Una frase que la gente se lleve, con una <span style="color:var(--lima)">palabra</span> destacada]</h1>
+<!-- IDEA (verde oscuro) -->
+<section class="slide oscuro" style="display:flex;align-items:center;justify-content:center;text-align:center">
+  <h2 style="font-size:96px;max-width:1500px">[Una frase que la gente se lleve, con una <b class="resalta">expresión</b> destacada]</h2>
 </section>
 
-<!-- CONTENIDO -->
-<section class="slide" style="background:#fff">
-  <h1 style="font-size:76px;color:var(--negro);max-width:1300px">[Titular del contenido]</h1>
-  <div style="position:absolute;left:100px;right:100px;top:330px;bottom:100px;border:4px dashed var(--gris-claro);border-radius:24px;display:flex;align-items:center;justify-content:center;font-size:32px;color:var(--gris-oscuro)">[Esquema, imagen o como mucho tres bloques cortos]</div>
+<!-- CONTENIDO (blanco) -->
+<section class="slide">
+  <h2 style="max-width:1300px">[Titular del contenido con la] <b>[expresión clave]</b></h2>
+  <div class="hueco" style="position:absolute;left:120px;right:120px;top:340px;bottom:120px">[Esquema, imagen o como mucho tres bloques cortos sobre gris sutil]</div>
 </section>
 
-<!-- PERSONA -->
-<section class="slide" style="background:var(--negro)">
-  <div style="position:absolute;right:100px;top:60px;width:820px;height:960px;border-radius:32px;background:#555;display:flex;align-items:center;justify-content:center;color:#ccc;font-size:32px">[FOTO EN B/N]</div>
-  <p class="mano" style="color:var(--lima)">Nos acompañará</p>
-  <h1 style="position:absolute;left:100px;top:420px;font-size:110px;color:#fff">[Nombre Apellido]</h1>
-  <p style="position:absolute;left:100px;top:560px;margin:0;font-size:44px;color:#fff;letter-spacing:4px">[Cargo @ Empresa]</p>
-  <p style="position:absolute;left:100px;top:740px;margin:0;width:880px;font-size:34px;line-height:1.35;color:var(--gris-claro)"><b style="color:var(--lima)">[Rol en la sesión]</b><br>[Una frase sobre la persona]</p>
-</section>
-
-<!-- EJERCICIO -->
-<section class="slide" style="background:var(--verde-oscuro)">
-  <p class="mano" style="color:var(--lima)">Ejercicio:</p>
-  <h1 style="margin-top:16px;font-size:90px;color:#fff">[Nombre del ejercicio]</h1>
-  <div style="position:absolute;left:100px;right:100px;bottom:120px;display:flex;gap:60px">
-    <div class="postit" style="background:var(--amarillo);transform:rotate(-3deg)">[Instrucción 1]</div>
-    <div class="postit" style="background:var(--lima);transform:rotate(2deg)">[Instrucción 2]</div>
-    <div class="postit" style="background:var(--rosa);color:#fff;transform:rotate(-1deg)">[Instrucción 3]</div>
+<!-- PERSONA (verde oscuro) -->
+<section class="slide oscuro">
+  <div class="hueco" style="position:absolute;right:120px;top:120px;width:760px;height:840px;background:var(--thc-gris-oscuro);color:var(--thc-blanco)">[FOTO EN B/N]</div>
+  <div style="position:absolute;left:120px;top:300px;width:820px">
+    <p class="manuscrito">Nos acompañará</p>
+    <h1 style="margin-top:24px;font-size:112px">[Nombre Apellido]</h1>
+    <p class="texto" style="margin-top:24px">[Cargo @ Empresa]</p>
+    <p class="texto" style="margin-top:72px;color:var(--thc-gris-medio)">[Una frase sobre la persona y su papel en la sesión]</p>
   </div>
 </section>
 
-<!-- CIERRE -->
-<section class="slide" style="background:var(--verde-oscuro)">
-  <svg width="560" height="604" style="position:absolute;right:120px;top:238px;color:var(--lima)"><use href="#thc-logo"/></svg>
-  <div style="position:absolute;left:100px;bottom:100px;width:1000px">
-    <p class="mano" style="color:var(--lima)">[Nos vemos el viernes]</p>
-    <h1 style="margin-top:16px;font-size:120px;color:#fff">¡Gracias!</h1>
-    <p style="margin:32px 0 0;font-size:40px;font-weight:700;color:#fff">theherocamp.com</p>
+<!-- EJERCICIO (verde oscuro) -->
+<section class="slide oscuro">
+  <p class="manuscrito">Ejercicio:</p>
+  <h1 style="margin-top:24px;font-size:96px">[Nombre del ejercicio]</h1>
+  <div style="position:absolute;left:120px;right:120px;bottom:120px;display:flex;gap:56px">
+    <div class="sticky">[Instrucción 1]</div>
+    <div class="sticky">[Instrucción 2]</div>
+    <div class="sticky">[Instrucción 3]</div>
+  </div>
+</section>
+
+<!-- CIERRE (verde oscuro) -->
+<section class="slide oscuro">
+  <span class="logo" style="right:160px;top:220px;width:520px;color:var(--thc-lima)"><!-- >>> marca:logos/svg/logo-apilado-currentcolor.svg --><svg viewBox="0 0 279 301" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M0 208.828H21.6045V190.594H43.8803V208.828H65.4849V160.211H43.8803V176.42H21.6045V160.211H0V208.828Z" fill="currentColor"/><path d="M186.251 210.181C190.981 210.181 197.188 208.694 200.017 206.607L197.188 198.301C196.444 198.91 194.823 199.313 193.811 199.313C191.787 199.313 190.506 198.642 189.494 197.423L186.117 193.301C184.971 191.885 183.618 190.801 182.275 190.47V190.408C191.188 188.445 196.176 183.383 196.176 176.089C196.176 165.893 188.544 160.221 174.778 160.221H132.044V208.838H153.648V193.983H159.38C162.685 193.983 165.731 195.067 167.889 197.826L170.389 201.069C173.631 205.315 177.752 210.181 186.251 210.181ZM153.648 182.495V172.37H167.817C172.134 172.37 174.571 174.199 174.571 177.432C174.571 180.666 172.144 182.495 167.755 182.495H153.648Z" fill="currentColor"/><path d="M72.652 236.06H125.982V223.229H93.5749V216.814H122.605V206.008H93.5749V200.264H125.3V187.433H72.652V236.05V236.06Z" fill="currentColor"/><path d="M242.555 237.744C264.563 237.744 279.01 227.475 279.01 211.741C279.01 196.007 264.563 185.739 242.555 185.739C220.548 185.739 206.1 196.007 206.1 211.741C206.1 227.475 220.538 237.744 242.555 237.744ZM242.555 222.888C233.571 222.888 227.705 218.498 227.705 211.741C227.705 204.985 233.571 200.594 242.555 200.594C251.54 200.594 257.406 204.985 257.406 211.741C257.406 218.498 251.53 222.888 242.555 222.888Z" fill="currentColor"/><path d="M33.8835 278.582C49.4053 278.582 61.3539 271.423 64.5967 260.141L55.8908 258.117C53.4639 266.154 45.0266 271.278 34.0178 271.278C19.508 271.278 10.2549 264.191 10.2549 253.116C10.2549 242.042 18.6922 234.955 31.9214 234.955C41.505 234.955 49.0026 239.48 51.2952 246.639L59.7945 244.139C56.2833 234.077 45.3467 227.661 31.7148 227.661C12.816 227.661 0.867432 237.589 0.867432 253.116C0.867432 268.644 13.6938 278.582 33.8732 278.582H33.8835Z" fill="currentColor"/><path d="M66.373 297.932H76.1632L81.6367 287.467H111.606L117.069 297.932H126.932L102.219 250.059H91.2823L66.373 297.932ZM84.394 280.917L96.6111 256.877H96.7454L108.901 280.917H84.394Z" fill="currentColor"/><path d="M131.92 277.063H140.966V238.984H141.101L161.9 277.063H171.277L191.942 238.984H192.076V277.063H201.122V229.19H187.966L166.568 268.623H166.495L144.963 229.19H131.94V277.063H131.92Z" fill="currentColor"/><path d="M215.653 301H225.03V284.45H250.342C262.559 284.45 269.375 278.706 269.447 268.923C269.447 258.922 262.631 253.116 250.414 253.116H215.653V300.99V301ZM225.03 277.973V259.677H248.049C255.743 259.677 260.06 263.055 260.06 268.861C260.06 274.667 255.743 277.973 248.049 277.973H225.03Z" fill="currentColor"/><path d="M236.566 72.533L202.95 9.6077C199.852 3.81209 193.842 0.1343 187.274 -1.57533e-06C187.16 -1.57533e-06 187.036 -1.57533e-06 186.923 -1.57533e-06C180.489 -1.57533e-06 174.509 3.41951 171.246 8.98785L139.5 63.2249L107.754 8.98785C104.429 3.31621 98.2738 -0.134303 91.7264 -1.57533e-06C85.1583 0.123969 79.1581 3.80176 76.06 9.59737L42.4346 72.533C39.6979 77.6571 40.0696 83.8866 43.4053 88.6388L64.4832 118.722C67.3645 122.834 72.0737 125.293 77.0927 125.293H201.918C206.937 125.293 211.646 122.844 214.527 118.722L235.605 88.6388C238.941 83.8866 239.313 77.6571 236.576 72.533H236.566ZM85.0963 94.4757L74.0565 78.7108L92.5732 44.0508L122.088 94.4757H85.0963ZM193.894 94.4757H156.901L186.417 44.0508L204.933 78.7108L193.894 94.4757Z" fill="currentColor"/></svg><!-- <<< marca --></span>
+  <div style="position:absolute;left:120px;bottom:120px;width:1000px">
+    <p class="manuscrito">[Nos vemos el viernes]</p>
+    <h1 style="margin-top:24px">¡Gracias!</h1>
+    <p class="texto" style="margin-top:32px;font-weight:700">theherocamp.com</p>
   </div>
 </section>
 </body>

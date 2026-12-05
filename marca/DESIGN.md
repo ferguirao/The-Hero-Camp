@@ -87,7 +87,7 @@ marca/
 
 | Carpeta | Viene de |
 | --- | --- |
-| `logos/svg/logo-apilado-*` | Skill `thc-marca` (este repo, `plugins/comunicacion`) |
+| `logos/svg/logo-apilado-*` | Skill `thc-marca` (retirada; estaba en `plugins/comunicacion`) |
 | `logos/svg/simbolo-*` | Web, `src/components/BrandMark.astro` |
 | `logos/png/` | Course-Builder, `compartido/marca/logo/` |
 | `ilustraciones/` | Course-Builder, `compartido/marca/ilustraciones/` (extraídas del Figma "Recursos visuales") |
