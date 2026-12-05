@@ -1,0 +1,80 @@
+/* The Hero Camp · tokens de marca
+   Fuente de verdad: marca/DESIGN.md y marca/guia/. Valores de color y fuentes: guía del rebranding (Figma "THC - Website").
+   Lo marcado "propuesta" no está en el Figma; está decidido en marca/guia/ y se puede cambiar allí. */
+
+/* Fuentes: alojadas (marca/fuentes/web) o desde Google Fonts, una de las dos */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Permanent+Marker&display=swap");
+
+:root {
+  /* ---------- Color: paleta de marca ---------- */
+  --thc-lima:          #98DA01; /* primario: acción, realce, ilustraciones */
+  --thc-verde-oscuro:  #003133; /* marca oscuro: fondos, titulares, ilustraciones */
+  --thc-verde-claro:   #EAFFBF; /* superficie de marca: fondos de realce */
+  --thc-rosa:          #E83B83; /* acento: detalles, manuscrito sobre claro */
+  --thc-amarillo:      #FFDA23; /* acento: detalles, manuscrito sobre oscuro, pegatinas */
+
+  /* ---------- Color: neutros ---------- */
+  --thc-negro:         #1C2125; /* texto principal */
+  --thc-gris-oscuro:   #5C7069; /* texto de apoyo (el único gris válido para texto pequeño) */
+  --thc-gris-medio:    #9DAFA9; /* texto de apoyo grande, subtítulos sobre oscuro */
+  --thc-gris-claro:    #C7D1CE; /* líneas y divisores */
+  --thc-gris-sutil:    #F4F6F5; /* fondo secundario: áreas y cajas */
+  --thc-blanco:        #FFFFFF; /* fondo principal */
+
+  /* ---------- Color: roles (usa estos en las piezas) ---------- */
+  --fondo:             var(--thc-blanco);
+  --fondo-suave:       var(--thc-gris-sutil);
+  --fondo-realce:      var(--thc-verde-claro);
+  --fondo-oscuro:      var(--thc-verde-oscuro);
+  --titular:           var(--thc-verde-oscuro);
+  --texto:             var(--thc-negro);
+  --texto-apoyo:       var(--thc-gris-oscuro);
+  --linea:             var(--thc-gris-claro);
+  --accion:            var(--thc-lima);
+  --manuscrito:        var(--thc-rosa);       /* sobre claro */
+  --manuscrito-oscuro: var(--thc-amarillo);   /* sobre verde oscuro (también vale lima) */
+  --foco:              var(--thc-rosa);
+
+  /* ---------- Tipografía ---------- */
+  --fuente-principal:  "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fuente-acento:     "Permanent Marker", "Comic Sans MS", cursive;
+
+  /* Escala del Figma (H1-H6, Body L-XS, Button L-M, Overline), calibrada a Body M = 16 px.
+     Para otros formatos se multiplica: ver guia/05-formatos-y-layouts.md */
+  --texto-h1: 48px;  --peso-h1: 600;
+  --texto-h2: 36px;  --peso-h2: 400;
+  --texto-h3: 28px;  --peso-h3: 600;
+  --texto-h4: 24px;  --peso-h4: 600;
+  --texto-h5: 18px;  --peso-h5: 600;
+  --texto-h6: 14px;  --peso-h6: 600; /* MAYÚSCULAS, tracking +0.06em */
+  --texto-body-l: 18px;
+  --texto-body-m: 16px;
+  --texto-body-s: 14px;
+  --texto-body-xs: 12px;
+  --texto-boton-l: 18px; --texto-boton-m: 16px; --peso-boton: 700;
+  --texto-overline: 18px; /* Permanent Marker */
+
+  --interlinea-titular: 1.1;
+  --interlinea-texto: 1.5;
+  --tracking-titular: -0.02em;
+
+  /* ---------- Espaciado (propuesta: base 4 px) ---------- */
+  --espacio-1: 4px;   --espacio-2: 8px;   --espacio-3: 12px;  --espacio-4: 16px;
+  --espacio-5: 24px;  --espacio-6: 32px;  --espacio-7: 48px;  --espacio-8: 64px;
+  --espacio-9: 96px;  --espacio-10: 128px;
+
+  /* ---------- Forma ---------- */
+  --borde: 2px solid var(--thc-verde-oscuro);          /* registro expresivo */
+  --sombra: 5px 5px 0 var(--thc-verde-oscuro);         /* sólida, sin difuminado */
+  --sombra-pequena: 3px 3px 0 var(--thc-verde-oscuro);
+  --radio-expresivo: 0;
+  --radio-editorial: 16px;
+}
+
+/* Fuentes alojadas: descomenta si no quieres depender de Google Fonts (rutas relativas a este archivo)
+@font-face { font-family: "DM Sans"; src: url("../fuentes/web/dm-sans-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../fuentes/web/dm-sans-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../fuentes/web/dm-sans-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../fuentes/web/dm-sans-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Permanent Marker"; src: url("../fuentes/web/permanent-marker-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+*/

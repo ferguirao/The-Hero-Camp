@@ -1,0 +1,69 @@
+# 3. Tipografía
+
+> Fuente: Figma, sección "02. Tipografía" (`referencias/02-*`). Archivos en `fuentes/`.
+
+La combinación busca aportar criterio, reforzar la profesionalidad y equilibrar lo técnico con lo humano.
+
+## Las dos fuentes
+
+| Fuente | Papel | Uso | Archivos |
+| --- | --- | --- | --- |
+| **DM Sans** | Principal. Rigor, legibilidad, estructura digital sólida | Títulos, subtítulos, texto, enlaces, etiquetas, botones. Todo lo que no sea manuscrito | `fuentes/escritorio/DMSans[opsz,wght].ttf` (variable, con cursiva aparte), `fuentes/web/dm-sans-*.woff2` |
+| **Permanent Marker** | Acento. Dinámica y auténtica; el trazo humano | Callouts: comentarios, tips, citas cortas, preguntas de reflexión, kickers manuscritos, pegatinas | `fuentes/escritorio/PermanentMarker-Regular.ttf`, `fuentes/web/permanent-marker-400.woff2` |
+
+Las dos son libres (OFL y Apache 2.0, licencias en `fuentes/`) y están en Google Fonts. Montserrat se probó en el rebranding y se descartó: no la uses.
+
+## Reglas de Permanent Marker
+
+Es lo que más se estropea por abuso.
+
+- **Textos cortos:** unos 30 caracteres como mucho. Nunca un párrafo.
+- **Superficie:** en slides, no más del 20 % de la slide. En creatividades de redes puede tener más protagonismo si la imagen gira en torno a un texto llamativo, pero sigue siendo corto.
+- **Giro:** se puede girar hasta 10° en palabras o frases muy cortas. Por defecto, recto.
+- **Una vez por bloque:** una por slide, por sección de una web o por tarjeta destacada. Si hay dos manuscritos compitiendo, sobra uno.
+- **Tamaño mínimo:** 18 px en pantalla (14 pt impreso). Nunca para texto legal, datos ni instrucciones.
+- **Color:** rosa sobre claro; lima o amarillo sobre verde oscuro; verde oscuro sobre lima o verde claro.
+- Se escribe en minúscula normal, como se diría ("¿Y ahora qué?", "Apúntate ya!"). Las mayúsculas las pone la propia fuente.
+
+## Escala
+
+Del Figma (`referencias/02-tipografia-escala.jpg`). Los px son para web con Body M = 16 px; para slides, redes o papel se multiplica (ver `05-formatos-y-layouts.md`).
+
+| Estilo | Fuente | Tamaño base | Peso | Interlínea | Notas |
+| --- | --- | --- | --- | --- | --- |
+| H1 | DM Sans | 48 px | 600 | 1.1 | Un H1 por pieza |
+| H2 | DM Sans | 36 px | 400 | 1.15 | Titular de sección; la expresión clave puede ir en 700 |
+| H3 | DM Sans | 28 px | 600 | 1.2 | |
+| H4 | DM Sans | 24 px | 600 | 1.25 | |
+| H5 | DM Sans | 18 px | 600 | 1.3 | |
+| H6 / etiqueta | DM Sans | 14 px | 600 | 1.3 | MAYÚSCULAS, tracking +0.06em |
+| Body L | DM Sans | 18 px | 400 | 1.5 | Entradillas |
+| Body M | DM Sans | 16 px | 400 | 1.5 | Texto por defecto |
+| Body S | DM Sans | 14 px | 400 | 1.45 | Texto secundario |
+| Body XS | DM Sans | 12 px | 400 | 1.4 | Notas al pie, créditos. Nunca menos |
+| Botón L / M | DM Sans | 18 / 16 px | 700 | 1.2 | |
+| Overline | Permanent Marker | 18 px | 400 | 1.2 | El kicker manuscrito encima del titular |
+
+### Niveles de una composición
+
+Las piezas del Figma (slides, portadas) se leen en estos niveles; su color depende del fondo (`02-color.md`):
+
+| Nivel | Estilo | Sobre claro | Sobre verde oscuro | Sobre verde claro |
+| --- | --- | --- | --- | --- |
+| Kicker | H6 o Overline | gris oscuro / rosa | gris medio / lima | gris oscuro / verde oscuro |
+| Headline | H1–H2 | verde oscuro | blanco | verde oscuro |
+| Sub | H2 en 400 | gris medio (solo si es grande) | gris medio | gris medio (solo si es grande) |
+| Large text | Body L ampliado | negro | blanco | negro |
+| Body | Body M | negro | blanco | negro |
+| Callout | Permanent Marker | rosa | lima | verde oscuro |
+| Footnotes | Body XS | gris oscuro | gris medio | gris oscuro |
+
+## Reglas generales
+
+- Titulares en minúscula normal (*sentence case*), nunca TODO MAYÚSCULAS salvo H6/etiquetas.
+- Tracking ligeramente negativo en titulares (−0.02em); en display muy grande (≥ 64 px) se puede apretar hasta −0.04em.
+- Destaca **una** expresión por titular: en 700 si el titular va en 400, o con el subrayado lima (`06-elementos-graficos.md`).
+- Líneas de texto de 45–75 caracteres. Sin justificar.
+- Alineación a la izquierda por defecto; centrado solo en titulares cortos y piezas simétricas (portadas de redes, citas).
+- Cursiva de DM Sans solo para títulos de libros o términos en otro idioma, no para enfatizar.
+- Números tabulares (`font-variant-numeric: tabular-nums`) en cifras y tablas.
