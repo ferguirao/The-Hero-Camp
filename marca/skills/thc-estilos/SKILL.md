@@ -12,9 +12,9 @@ Esta skill no es de un formato: dice cómo usar la guía de estilos para cualqui
 - Si junto a este archivo hay una carpeta `marca/`, es esa (instalación desde `.zip`).
 - Si no, es la raíz del plugin, dos niveles arriba (`../../`), que en el repo `ferguirao/The-Hero-Camp` es `marca/`.
 
-Rutas, relativas a esa carpeta: `DESIGN.md` (resumen), `guia/` (detalle), `tokens/tokens.css` y `tokens/tokens.json`, `logos/`, `fuentes/`, `ilustraciones/` (con `indice.json`) y `referencias/` (páginas del Figma original).
+Rutas, relativas a esa carpeta: `DESIGN.md` (resumen), `guia/` (detalle), `ejemplos/` (láminas de uso), `tokens/tokens.css` y `tokens/tokens.json`, `logos/`, `fuentes/`, `ilustraciones/` (con `indice.json`) y `referencias/` (páginas del Figma original).
 
-**Lee siempre `DESIGN.md` entero antes de empezar.** Abre el archivo de `guia/` que toque cuando lo necesites; no los cargues todos de golpe.
+**Lee siempre `DESIGN.md` entero antes de empezar, y mira las láminas de `ejemplos/`** (`combinaciones-por-fondo.png`, `jerarquia-tipografica.png`, `si-y-no.png`, `secuencia.png`). `ejemplos/README.md` dice qué página de `referencias/` mirar para cada tipo de pieza (portada, separador, persona, cita…): ábrela antes de componer esa pieza. Abre el archivo de `guia/` que toque cuando lo necesites; no los cargues todos de golpe.
 
 ## Método
 
@@ -23,12 +23,12 @@ Sigue los pasos en orden. Cada uno estrecha las opciones del siguiente.
 1. **Formato.** Lienzo y factor de escala (`guia/05-formatos-y-layouts.md`): web ×1, slide 1920×1080 ×2, redes 1080 ×2,25, A4 en pt. Multiplica la escala tipográfica y el espaciado por ese factor; no inventes tamaños.
 2. **Registro.** Expresivo (web, landings, campañas, redes, email: bordes 2 px y sombras sólidas) o editorial (presentaciones, documentos, materiales de sesión: sin bordes ni sombras). Uno por pieza (`guia/06-elementos-graficos.md`).
 3. **Layout.** Por lo que tiene que hacer la pieza: portada oscura o clara, apertura, separador, contenido, mensaje, cita, persona, cifras. Una intención por pieza o pantalla.
-4. **Fondo.** Elígelo antes que nada más; en una secuencia, nunca dos oscuros seguidos. Respeta la proporción (blanco y verde oscuro dominan; lima ~8 %; rosa y amarillo, detalles).
-5. **Texto.** Aplica la tabla de color por fondo de `guia/02-color.md`. DM Sans para todo; Permanent Marker solo en un acento corto (≤ 30 caracteres, ≤ 20 % de la superficie, uno por bloque). Una expresión destacada por titular (700 o subrayado lima).
+4. **Fondo.** Elígelo por su trabajo (tabla "Cuándo usar cada color" de `guia/02-color.md`): blanco para leer, gris sutil para agrupar, verde claro para la respuesta, verde oscuro para el peso, lima para cambiar de ritmo, rosa como excepción; en una secuencia, nunca dos oscuros seguidos. Respeta la proporción (blanco y verde oscuro dominan; lima ~8 %; rosa y amarillo, detalles).
+5. **Texto.** Aplica la tabla de color por fondo de `guia/02-color.md` y elige cada estilo con "Cuándo usar cada estilo" de `guia/03-tipografia.md`. DM Sans para todo; Permanent Marker solo en un acento corto (≤ 30 caracteres, ≤ 20 % de la superficie, uno por bloque). Una expresión destacada por titular (700 o subrayado lima).
 6. **Logo.** Archivo de `logos/` (SVG si puedes, `currentcolor` en HTML), versión según el espacio, color según el fondo, zona libre de medio símbolo, misma esquina en toda la serie (`guia/07-logo.md`).
 7. **Garabato.** ¿La pieza lo pide (portada, separador, cierre, llamada a la acción)? Elige uno en `ilustraciones/indice.json` por `significado` y `roles`, en el color que toca sobre ese fondo, en una esquina y sin tapar texto. Si ninguno encaja, ninguno (`guia/08-ilustraciones.md`).
 8. **Foto e iconos.** Foto real del estilo adecuado (documental, retrato, bodegón) con overlay verde oscuro si lleva texto encima (`guia/09-fotografia.md`). Iconos solo Material Symbols outlined 300 y solo para función (`guia/10-iconografia.md`).
-9. **Comprueba** con la lista de `DESIGN.md` y, si puedes, mira el resultado renderizado (captura o PDF) antes de entregarlo. Compáralo con `referencias/07-ejemplo-*`.
+9. **Comprueba** con la lista de `DESIGN.md` y, si puedes, mira el resultado renderizado (captura o PDF) antes de entregarlo. Compáralo con la lámina y la referencia del Figma que le tocan (`ejemplos/README.md`) y con `ejemplos/si-y-no.png`.
 
 ## Según la herramienta
 

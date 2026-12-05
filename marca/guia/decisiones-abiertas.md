@@ -12,7 +12,7 @@ Lo que esta guía decide sin que lo diga el Figma, o lo que el Figma deja sin re
 | 6 | **Tipografía técnica (mono)** | El Figma usa una monoespaciada en rótulos de la propia guía ("01. Concepto", hex de color) y el tema de slides usa DM Mono para kickers, pero no aparece como fuente de marca. | No es fuente de marca; los kickers van en H6 (DM Sans mayúsculas) o en Permanent Marker. |
 | 7 | **Variante morada** | El Figma tiene exploraciones de portada sobre morado oscuro con acentos rosa. No está en la paleta. | No se usa. |
 | 8 | **Reglas de doodles y "no usar"** | Marcadas TBD en el Figma. Faltan 4 de las 6 librerías de referencia. | Reglas tomadas de la skill `garabatos-thc` de Course-Builder (`08-ilustraciones.md`). |
-| 9 | **Licencia de los garabatos** | La librería se extrajo del Figma; el Figma enlaza The Doodle Library y Open Doodles. | Uso interno. Confirmar origen y licencia antes de distribuirla fuera. |
+| 9 | **Licencia de los garabatos** | ~~Pendiente~~ **Resuelto (5 dic 2026):** Fer confirma que tienen licencia y se pueden usar. | Se usan libremente en las piezas de THC. |
 | 10 | **Ilustraciones de línea** | La persona saliendo de una caja (y otras) solo existen como imagen en el Figma. | Pendiente de exportarlas como SVG desde el Figma. |
 | 11 | **Logo en SVG** | Solo hay SVG del apilado y del símbolo; horizontal y símbolo-arriba están en PNG negro/blanco. | Pendiente de exportarlos como SVG desde el Figma. |
 | 12 | **Estilo de foto** | "Uso y estilo" marcado TBD en el Figma. | Completado con la web y las slides (`09-fotografia.md`). |

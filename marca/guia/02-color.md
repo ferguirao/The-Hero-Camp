@@ -40,9 +40,32 @@ De más a menos presencia en el conjunto de una pieza o campaña (`referencias/0
 - El lima es la sal: si una pieza parece "verde lima", sobra lima.
 - Rosa y amarillo son detalles. Nunca un fondo grande, salvo un separador o una creatividad puntual.
 
+## Cuándo usar cada color
+
+Decide por **lo que tiene que hacer** cada pieza o bloque, no por variar. Lámina: [`ejemplos/combinaciones-por-fondo.png`](../ejemplos/combinaciones-por-fondo.png).
+
+| Si la pieza o el bloque tiene que… | Fondo | Por qué |
+| --- | --- | --- |
+| Explicar, leerse, trabajar (contenido, artículos, fichas, la mayoría de slides) | **Blanco** | Es el fondo por defecto; da el aire y la profesionalidad |
+| Agrupar algo dentro de una pieza blanca (caja, tabla, lista de datos, "antes") | **Gris sutil** | Separa sin llamar la atención |
+| Señalar la respuesta, lo recomendado, lo que se lleva el alumno ("ahora", la solución, el contacto) | **Verde claro** | Realce de marca sin peso |
+| Abrir o cerrar, dar peso, decir el mensaje clave, presentar una oferta o a una persona | **Verde oscuro** | Es la voz seria de la marca |
+| Cambiar de ritmo: separar partes, enseñar cifras | **Lima** | Energía; si aparece en todas partes deja de funcionar |
+| Romper la serie una vez (un separador especial, una creatividad de campaña) | **Rosa** | Excepción, con texto grande y poco |
+| Avisar de algo corto y urgente (novedad, plazas, fecha) | **Amarillo** en una pegatina o franja, nunca como fondo de una pieza | Llama la atención en pequeño |
+| Poner texto sobre una foto | **Foto con overlay verde oscuro** | Se lee y sigue siendo THC |
+
+### Reglas de combinación
+
+- **Una pieza, un fondo dominante.** Dentro, como mucho un bloque de otro fondo (gris sutil o verde claro sobre blanco; blanco sobre verde oscuro en tarjetas).
+- **En una secuencia** (deck, carrusel, web): el blanco manda; el verde oscuro abre, cierra y marca los momentos clave; el lima solo en separadores o cifras; nunca dos oscuros seguidos. Lámina: [`ejemplos/secuencia.png`](../ejemplos/secuencia.png).
+- **Un acento por pieza.** Si ya hay rosa (manuscrito), el garabato va en verde oscuro o lima, no también en rosa. El amarillo no convive con el rosa en el mismo bloque.
+- **Acción siempre lima** (botón, enlace, flecha de "siguiente"). Sobre lima, la acción va en verde oscuro.
+- **Significado fijo en una serie:** si el rosa marca "lo que no funciona", lo marca en toda la serie.
+
 ## Qué texto va sobre cada fondo
 
-Elige primero el fondo; el fondo decide el resto.
+Elige primero el fondo; el fondo decide el resto. Lámina con los seis fondos aplicados: [`ejemplos/combinaciones-por-fondo.png`](../ejemplos/combinaciones-por-fondo.png). Errores típicos: [`ejemplos/si-y-no.png`](../ejemplos/si-y-no.png).
 
 | Fondo | Titular | Texto | Apoyo | Manuscrito | Palabra destacada |
 | --- | --- | --- | --- | --- | --- |

@@ -58,6 +58,31 @@ Las piezas del Figma (slides, portadas) se leen en estos niveles; su color depen
 | Callout | Permanent Marker | rosa | lima | verde oscuro |
 | Footnotes | Body XS | gris oscuro | gris medio | gris oscuro |
 
+## Cuándo usar cada estilo
+
+Lámina con la jerarquía aplicada en blanco/gris sutil, verde oscuro y verde claro: [`ejemplos/jerarquia-tipografica.png`](../ejemplos/jerarquia-tipografica.png).
+
+| Necesitas… | Usa | No uses |
+| --- | --- | --- |
+| Decir de qué va la pieza | **Headline** (H1 en portadas, H2 en secciones), DM Sans 600, verde oscuro o blanco | Permanent Marker, mayúsculas |
+| Completar o matizar el titular | **Sub**: H2 en 400, gris medio (solo si es grande) o gris oscuro | Otro titular en negrita |
+| Situar al lector (sección, tipo de pieza, fecha) | **Kicker**: H6 en mayúsculas, gris oscuro / gris medio | Un manuscrito si ya hay otro en la pieza |
+| Dar voz humana: una pregunta, un "¡apúntate!", un comentario al margen | **Callout / Overline**: Permanent Marker, ≤ 30 caracteres, rosa / lima / verde oscuro según fondo | Para datos, instrucciones o más de una línea |
+| Explicar | **Body M** (Body L para entradillas o slides) | Gris medio, tamaños bajo 12 px |
+| Resaltar una expresión dentro de un titular | **700** si el titular va en 400, o **subrayado lima** | Color lima sobre claro, cursiva, mayúsculas |
+| Un número que tiene que impactar | **DM Sans 700** grande, números tabulares | Permanent Marker |
+| Créditos, fuentes, letra pequeña | **Body XS**, gris oscuro (claro) o gris medio (oscuro) | Menos de 12 px |
+| Un botón o llamada a la acción | **Botón** L/M en 700 con flecha → | Mayúsculas, emojis |
+
+### Cuánto Permanent Marker
+
+| Pieza | Manuscritos |
+| --- | --- |
+| Slide, post, tarjeta | 1 |
+| Sección de una web | 1 (el kicker) |
+| Portada de campaña o creatividad de redes con texto llamativo | Puede ser el protagonista, siempre corto |
+| Documento de texto | 0–1 por página |
+
 ## Reglas generales
 
 - Titulares en minúscula normal (*sentence case*), nunca TODO MAYÚSCULAS salvo H6/etiquetas.

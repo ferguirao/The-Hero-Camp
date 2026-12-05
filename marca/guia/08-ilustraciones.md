@@ -43,4 +43,4 @@ Las **ilustraciones de línea** del Figma (la persona saliendo de una caja, `ref
 
 ## Licencia
 
-El Figma enlaza como referencia The Doodle Library y Open Doodles. Antes de publicar la librería fuera de THC, confirma de dónde sale cada garabato y su licencia (`decisiones-abiertas.md`).
+Los garabatos tienen licencia y se pueden usar en cualquier pieza de THC (confirmado por Fer, 5 dic 2026).

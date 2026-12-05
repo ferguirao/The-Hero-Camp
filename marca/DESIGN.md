@@ -2,6 +2,8 @@
 
 Punto de entrada de la marca de The Hero Camp. Sirve para cualquier pieza (web, slide, post, documento, email, vídeo). Si vas a crear algo con la marca, lee esta página entera; baja a `guia/` cuando necesites el detalle.
 
+**Antes de crear nada, mira las láminas de [`ejemplos/`](ejemplos/README.md)**: combinaciones por fondo, jerarquía tipográfica, sí y no, y una secuencia completa. Allí también está qué página del Figma mirar para cada tipo de pieza.
+
 Fuente de verdad: el Figma del rebranding "THC - Website" (copias en `referencias/`). Lo que esta guía decide por su cuenta está en `guia/decisiones-abiertas.md`.
 
 ## Esencia
@@ -22,7 +24,7 @@ Fuente de verdad: el Figma del rebranding "THC - Website" (copias en `referencia
 | Gris medio / claro / sutil | `#9DAFA9` / `#C7D1CE` / `#F4F6F5` | Apoyo sobre oscuro / líneas / fondos de caja |
 | Blanco | `#FFFFFF` | Fondo principal |
 
-Proporción: blanco ≈ verde oscuro (30 % cada uno) > verde claro (23 %) > lima (8 %) > neutros > rosa y amarillo (2 %). **El fondo decide el color del texto**: sobre verde oscuro todo es blanco, gris medio, lima o amarillo; sobre claro, verde oscuro, negro y gris oscuro. → [guia/02-color.md](guia/02-color.md)
+Proporción: blanco ≈ verde oscuro (30 % cada uno) > verde claro (23 %) > lima (8 %) > neutros > rosa y amarillo (2 %). **Cada fondo tiene un trabajo**: blanco para leer, gris sutil para agrupar, verde claro para la respuesta, verde oscuro para el peso, lima para cambiar de ritmo, rosa como excepción. **El fondo decide el color del texto**: sobre verde oscuro todo es blanco, gris medio, lima o amarillo; sobre claro, verde oscuro, negro y gris oscuro. → [guia/02-color.md](guia/02-color.md)
 
 ## Tipografía
 
@@ -57,6 +59,7 @@ Dos registros que no se mezclan: **expresivo** (web, redes: bordes 2 px verde os
 - [ ] Como mucho un garabato por pieza, elegido por significado y sin tapar texto.
 - [ ] Fotos reales y con permiso; iconos solo Material outlined 300.
 - [ ] Un solo registro (expresivo o editorial).
+- [ ] Comparada con la lámina o la referencia del Figma que le toca (`ejemplos/README.md`).
 
 ## Qué hay en esta carpeta
 
@@ -68,6 +71,7 @@ marca/
   logos/svg|png             todas las versiones del logo
   fuentes/web|escritorio    DM Sans y Permanent Marker (woff2 y ttf) con sus licencias
   ilustraciones/            librería de garabatos con indice.json
+  ejemplos/                 láminas hechas con los tokens (qué va con qué) y su fuente
   referencias/              páginas del Figma del rebranding
   skills/thc-estilos/       skill para que Claude aplique esta guía a cualquier pieza
   .claude-plugin/           esta carpeta es también el plugin "marca"
