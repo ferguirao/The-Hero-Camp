@@ -44,7 +44,7 @@ Nada lleva contorno exterior. El foco se marca con lo que ya tiene el elemento: 
 
 ## Navegación
 
-- **Cabecera**: fondo blanco, 72 px de alto, logo símbolo a la izquierda, enlaces 16 px 500 en verde oscuro y "Contacto" como botón oscuro compacto a la derecha. La página actual lleva subrayado lima de 2 px. Borde inferior de 2 px.
+- **Cabecera**: fondo blanco, 72 px de alto, logo símbolo a la izquierda, enlaces 16 px 500 en verde oscuro y "Contacto" como botón primario compacto (lima) a la derecha. Es el único lima de la cabecera. La página actual lleva subrayado lima de 2 px. Borde inferior de 2 px.
 - **Pestañas**: botones unidos con borde de 2 px; la elegida en verde oscuro con texto blanco y una línea lima de 5 px abajo; hover verde claro.
 - **Migas**: 14 px gris oscuro; la página actual en verde oscuro 600.
 - **Pie**: verde oscuro con texto blanco y enlaces en blanco; el lima solo en el botón de la newsletter y el foco.

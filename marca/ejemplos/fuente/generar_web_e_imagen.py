@@ -199,7 +199,7 @@ body6 = f'''<div class="lamina-t">Web · botones, formularios, navegación y con
 <div class="thc-cabecera" style="border:2px solid var(--thc-verde-oscuro);margin-bottom:24px">
 <div style="display:flex;align-items:center;width:40px;color:var(--thc-verde-oscuro)">{logo()}</div>
 <nav><a href="#" aria-current="page">Programas</a><a href="#">Empresas</a><a href="#">Profesores</a><a href="#">Blog</a><a href="#">Eventos</a></nav>
-<a class="thc-boton thc-boton--oscuro thc-boton--compacto" href="#">Contacto</a></div>
+<a class="thc-boton thc-boton--compacto" href="#">Contacto</a></div>
 <div class="row">
 {it('<div class="thc-pestanas" role="tablist"><button role="tab" aria-selected="true">Para empresas</button><button role="tab" aria-selected="false">Para personas</button></div>','Pestañas: la elegida en verde oscuro con línea lima')}
 {it('<span style="font-size:14px;color:var(--thc-gris-oscuro)">Inicio <span style="margin:0 6px">/</span> Programas <span style="margin:0 6px">/</span> <b style="color:var(--thc-verde-oscuro)">Product Discovery</b></span>','Migas: gris oscuro, la actual en verde oscuro')}
