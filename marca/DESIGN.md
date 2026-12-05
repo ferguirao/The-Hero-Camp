@@ -46,8 +46,12 @@ Dos registros que no se mezclan: **expresivo** (web, redes: bordes 2 px verde os
 
 - **Logo** en `logos/` (apilado, horizontal, símbolo arriba, símbolo). Verde oscuro sobre claro, lima o blanco sobre oscuro. Nunca como texto. → [guia/07-logo.md](guia/07-logo.md)
 - **Garabatos** en `ilustraciones/` (93 + 12 de confeti, un color, `indice.json` para elegir por significado). Uno por pieza, en una esquina, que acompañe. → [guia/08-ilustraciones.md](guia/08-ilustraciones.md)
-- **Fotos**: documental, retratos con actitud, bodegones. Reales antes que stock; overlay verde oscuro para texto encima; retratos de persona en B/N. → [guia/09-fotografia.md](guia/09-fotografia.md)
+- **Fotos**: documental, retratos con actitud, bodegones. Reales antes que stock. Seis patrones de composición (a sangre con velo verde oscuro, al lado del texto, retrato B/N con marco, bodegón intervenido, en tarjeta, retrato en círculo); una foto protagonista por pieza y el texto nunca encima sin velo. → [guia/09-fotografia.md](guia/09-fotografia.md), lámina `ejemplos/imagenes-en-composicion.png`
 - **Iconos**: Material Symbols outlined, peso 300. Función, no emoción. → [guia/10-iconografia.md](guia/10-iconografia.md)
+
+## Elementos web
+
+Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios (etiqueta encima, borde 2 px, foco con sombra lima, error en rosa), cabecera, pestañas, tarjetas, acordeón, chips, pegatina y avisos, todos del registro expresivo. CSS de referencia en `tokens/componentes-web.css`. → [guia/11-elementos-web.md](guia/11-elementos-web.md), lámina `ejemplos/elementos-web.png`
 
 ## Comprobación antes de entregar
 
@@ -68,9 +72,11 @@ marca/
   DESIGN.md                 este archivo
   guia/                     la guía completa, por temas, y decisiones-abiertas.md
   tokens/tokens.css|json    los valores para código y herramientas
+  tokens/componentes-web.css botones, formularios, navegación y contenido para web
   logos/svg|png             todas las versiones del logo
   fuentes/web|escritorio    DM Sans y Permanent Marker (woff2 y ttf) con sus licencias
   ilustraciones/            librería de garabatos con indice.json
+  fotografia/               fotos de ejemplo para los patrones de imagen
   ejemplos/                 láminas hechas con los tokens (qué va con qué) y su fuente
   referencias/              páginas del Figma del rebranding
   skills/thc-estilos/       skill para que Claude aplique esta guía a cualquier pieza
@@ -88,3 +94,5 @@ marca/
 | `fuentes/web/` | Web, `public/assets/*.woff2` |
 | `fuentes/escritorio/` y licencias | Repositorio de Google Fonts |
 | `referencias/` | PDF "THC - Website" exportado del Figma |
+| `fotografia/` | Web, `public/assets/` (fotos y retratos del equipo) |
+| `tokens/componentes-web.css` | Web, `public/styles.css`, `interactions.css`, `refinements.css`, `forms-access.css`, pasados a los tokens |

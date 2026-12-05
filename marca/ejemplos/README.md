@@ -20,6 +20,8 @@ Dos tipos de imagen, para mirar antes de crear cualquier pieza:
 | Una apertura de capítulo | `referencias/07-ejemplo-apertura-capitulo.jpg` |
 | Los garabatos disponibles | `ilustraciones/_hoja-principal.png`, `ilustraciones/_hoja-confeti.png`, `referencias/04-doodles-hoja.jpg` |
 | El estilo de foto | `referencias/05-foto-documental.jpg`, `05-foto-retratos.jpg`, `05-foto-bodegones.jpg`, `05-foto-ejemplos.jpg` |
+| Cómo meter una foto en una pieza (velo, al lado, retrato con marco, bodegón, tarjeta, círculo) y qué no hacer | `ejemplos/imagenes-en-composicion.png`, `referencias/07-ejemplo-separador-foto.jpg`, `07-ejemplo-ponente.jpg` |
+| Botones, formularios, cabecera, pestañas, tarjetas, acordeón, avisos | `ejemplos/elementos-web.png` |
 | Los iconos | `referencias/06-iconos-uso.jpg` |
 | El concepto | `referencias/01-concepto-mismo-adn.jpg`, `01-concepto-bases.jpg`, `01-concepto-posicionamiento.jpg` |
 
@@ -28,6 +30,7 @@ Dos tipos de imagen, para mirar antes de crear cualquier pieza:
 ## Regenerar las láminas
 
 ```bash
-python3 -I ejemplos/fuente/generar.py      # escribe los HTML de ejemplos/fuente/
+python3 -I ejemplos/fuente/generar.py                  # láminas 1-4
+python3 -I ejemplos/fuente/generar_web_e_imagen.py     # imágenes en la composición y elementos web
 node ejemplos/fuente/capturar.js           # los convierte en PNG (necesita Playwright)
 ```
