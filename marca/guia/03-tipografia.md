@@ -23,7 +23,7 @@ Es lo que más se estropea por abuso.
 - **Una vez por bloque:** una por slide, por sección de una web o por tarjeta destacada. Si hay dos manuscritos compitiendo, sobra uno.
 - **Tamaño mínimo:** 18 px en pantalla (14 pt impreso). Nunca para texto legal, datos ni instrucciones.
 - **Color:** rosa sobre claro; lima o amarillo sobre verde oscuro; verde oscuro sobre lima o verde claro.
-- Se escribe en minúscula normal, como se diría ("¿Y ahora qué?", "Apúntate ya!"). Las mayúsculas las pone la propia fuente.
+- **Siempre en mayúsculas** ("¿Y AHORA QUÉ?", "¡APÚNTATE YA!"). En código, escríbelo normal y aplica `text-transform: uppercase` (la clase `.acento` de `tokens/tokens.css` ya lo hace); en Figma, Canva o PowerPoint, actívalo en el panel de texto o teclea en mayúsculas.
 
 ## Escala
 
@@ -85,7 +85,7 @@ Lámina con la jerarquía aplicada en blanco/gris sutil, verde oscuro y verde cl
 
 ## Reglas generales
 
-- Titulares en minúscula normal (*sentence case*), nunca TODO MAYÚSCULAS salvo H6/etiquetas.
+- Titulares en minúscula normal (*sentence case*), nunca TODO MAYÚSCULAS salvo H6/etiquetas y los acentos en Permanent Marker.
 - Tracking ligeramente negativo en titulares (−0.02em); en display muy grande (≥ 64 px) se puede apretar hasta −0.04em.
 - Destaca **una** expresión por titular: en 700 si el titular va en 400, o con el subrayado lima (`06-elementos-graficos.md`).
 - Líneas de texto de 45–75 caracteres. Sin justificar.

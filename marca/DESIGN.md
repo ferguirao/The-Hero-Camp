@@ -29,7 +29,7 @@ Proporción: blanco ≈ verde oscuro (30 % cada uno) > verde claro (23 %) > lima
 ## Tipografía
 
 - **DM Sans** para todo. Pesos 400, 600 y 700.
-- **Permanent Marker** solo para acentos: ≤ 30 caracteres, ≤ 20 % de la superficie, una vez por bloque, giro ≤ 10°.
+- **Permanent Marker** solo para acentos y siempre en MAYÚSCULAS: ≤ 30 caracteres, ≤ 20 % de la superficie, una vez por bloque, giro ≤ 10°.
 - Escala base (×2 en slides 1920, ×2,25 en redes 1080): H1 48/600 · H2 36/400 · H3 28/600 · H4 24/600 · H5 18/600 · H6 14/600 mayúsculas · Body 18/16/14/12 · Botón 18/16 en 700.
 - Titulares en minúscula normal, tracking −0.02em, una expresión destacada.
 → [guia/03-tipografia.md](guia/03-tipografia.md)

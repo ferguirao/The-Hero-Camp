@@ -22,7 +22,7 @@ body{font-family:var(--fuente-principal);background:#fff;color:var(--thc-negro);
 .lamina-t{font-size:15px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--thc-gris-oscuro);margin-bottom:8px}
 .lamina-h{font-size:34px;font-weight:400;color:var(--thc-verde-oscuro);letter-spacing:-.02em;margin-bottom:32px}
 .lamina-h b{font-weight:700}
-.mk{font-family:var(--fuente-acento)}
+.mk{font-family:var(--fuente-acento);text-transform:uppercase}
 .dest{background:linear-gradient(transparent 62%%,var(--thc-lima) 62%% 92%%,transparent 92%%)}
 .g{display:block;width:100%%;height:auto}
 .g path,.g *{fill:currentColor}
