@@ -7,7 +7,7 @@ Fuente de verdad de la marca de The Hero Camp y skills para que Claude cree mate
 | Si eres… | Empieza por |
 | --- | --- |
 | Una persona que va a diseñar algo | [`marca/DESIGN.md`](marca/DESIGN.md) y las láminas de [`marca/ejemplos/`](marca/ejemplos/README.md), o todo junto en [`marca/referencia/THC-Referencia-Marca.pdf`](marca/referencia/THC-Referencia-Marca.pdf) |
-| Alguien que quiere usar las skills | [Usarlas en claude.ai](#usarlas-en-claudeai) o [en Claude Code](#usarlas-en-claude-code) |
+| Alguien que quiere usar las skills | [Usarlas en claude.ai](#usarlas-en-claudeai), [en Claude Code](#usarlas-en-claude-code) o [con otros agentes o LLM](#usarlas-con-otros-agentes-o-llm) |
 | Un agente o alguien que va a cambiar el repo | [`AGENTS.md`](AGENTS.md): qué es fuente de verdad, qué se genera y dónde tocar cada cosa |
 
 El repo separa dos cosas:
@@ -35,6 +35,16 @@ El repo separa dos cosas:
 /plugin install marca@the-hero-camp
 /plugin install comunicacion@the-hero-camp
 ```
+
+## Usarlas con otros agentes o LLM
+
+Casi todo es Markdown y archivos normales, así que sirve fuera de Claude:
+
+- **Agentes que leen `AGENTS.md`** (Codex, Cursor, Gemini CLI, Copilot y otros) entienden el repo igual que Claude Code al abrirlo.
+- **Las skills siguen el formato abierto `SKILL.md` (Agent Skills)**, que leen muchas herramientas. Descomprime cada `.zip` de `dist/` en la carpeta de skills de tu herramienta (mira su documentación) y pon siempre `thc-estilos`: las demás la nombran. Su zip ya lleva dentro la carpeta `marca/`.
+- **Lo propio de Claude** es solo la instalación: `.claude-plugin/` (plugins de Claude Code) y la subida de `.zip` en claude.ai. Fuera de ahí no hace falta.
+- **Un chat sin skills** (por ejemplo, un proyecto de ChatGPT o Gemini): sube como conocimiento `marca/DESIGN.md`, `marca/tokens/tokens.css` y la lámina de `marca/ejemplos/` que toque, y pide que los siga.
+- `thc-presentaciones` depende del tema Slidev de `ferguirao/Course-Builder`: la herramienta necesita ese repo para maquetar slides.
 
 ## Estructura
 
