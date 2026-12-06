@@ -20,7 +20,7 @@ La plantilla da el código; el listón de calidad lo dan las capturas de la web 
 
 ## Cada sección, su recurso visual
 
-En la web ninguna sección es solo texto, y dos seguidas no repiten recurso. Los recursos son los de las fichas: muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. Cada sección abre con manuscrito y un titular con una expresión destacada.
+Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los recursos son los de las fichas: lista de hitos con líneas, muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. Cada sección abre con manuscrito y un titular con una expresión destacada.
 
 ## Sin foto
 
@@ -91,15 +91,14 @@ Una columna de 600 px y lo que dice "Emails" en `guia/11-elementos-web.md`: mism
 - Badges de ahorro, cajitas encadenadas con flechas, botones redondeados o sin borde.
 - Grises o verdes "parecidos" a los de la marca, pesos 900 o tracking muy apretado.
 - Pegatinas, etiquetas o manuscritos girados: en THC ningún texto se gira.
-- Una ilustración de línea (el sol) dentro de una caja verde claro con borde y sombra, ocupando el hueco de la foto del hero (`landing-ilustracion-en-caja.png`).
-- Secciones de solo texto, una detrás de otra, sin el recurso visual de la referencia.
+- Una ilustración de línea (el sol) dentro de una caja verde claro con borde y sombra, ocupando el hueco de la foto del hero (`landing-ilustracion-en-caja.png`; el resto de esa landing es correcto, el error es solo el hero).
 
 ## Comprobación
 
 Pasa la lista de `DESIGN.md` y además:
 
 - [ ] Sigue una página de `referencias/` y se parece a ella al compararlas renderizadas.
-- [ ] Cada sección tiene su recurso visual y no repite el de la anterior; ninguna es solo texto.
+- [ ] Cada sección tiene su recurso visual y no repite el de la anterior.
 - [ ] Ninguna ilustración de línea metida en una caja como imagen del hero.
 - [ ] Un solo primario lima por vista (más Contacto en la cabecera).
 - [ ] Foco visible sin contorno exterior (lo dan los componentes de la marca).
