@@ -2,9 +2,13 @@
    Fuente de verdad: este repositorio (marca/DESIGN.md, marca/guia/ y marca/guia/decisiones.md). */
 
 /* Fuentes: alojadas (marca/fuentes/web) o desde Google Fonts, una de las dos */
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Permanent+Marker&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Permanent+Marker&display=swap");
 
 :root {
+  /* DM Sans se usa siempre en su tamaño óptico base (el de los woff2 de fuentes/web).
+     Con el eje opsz de Google Fonts, el navegador lo cierra solo en titulares grandes
+     y, sumado al tracking negativo, las palabras casi se tocan (guia/decisiones.md, 28). */
+  font-optical-sizing: none;
   /* ---------- Color: paleta de marca ---------- */
   --thc-lima:          #98DA01; /* primario: acción, realce, ilustraciones */
   --thc-verde-oscuro:  #003133; /* marca oscuro: fondos, titulares, ilustraciones */

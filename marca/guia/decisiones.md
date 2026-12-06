@@ -33,6 +33,7 @@ Fuente de verdad: este repositorio (`marca/`). Aquí están las decisiones que f
 | 25 | **Rejillas de fotos** | No había regla. | **Máximo tres fotos** fuera de rejillas de personas o tarjetas; una manda (≥ 55 % del ancho); medianil de la retícula; mismo tratamiento y proporción. |
 | 26 | **Encuadre** | No había regla. | **Tercios, mirada hacia el texto, recorte por articulaciones y un punto focal común** al adaptar una foto a varios formatos. No se espeja una foto con texto, logos o personas reconocibles. |
 | 27 | **Lima del símbolo en portadas oscuras** | Algunas piezas antiguas pintan el símbolo y algún garabato en `#ABF600`, el lima antiguo; la paleta usa `#98DA01`. | **Un solo lima: `#98DA01`, también en el símbolo del logo bicolor y sobre verde oscuro.** `#ABF600` es un resto del lima antiguo y no se usa (`02-color.md`, `07-logo.md`). |
+| 28 | **Tamaño óptico de DM Sans** | La plantilla web cargaba DM Sans de Google Fonts con el eje `opsz` (9..40). Con él, el navegador cierra automáticamente letras y espacios en titulares grandes; sumado al tracking expresivo (−0.04em), las palabras casi se tocaban ("Producto en la práctica" ilegible en H1/H2). La web en producción usa los woff2 estáticos, en el tamaño óptico base. | **Siempre el tamaño óptico base:** Google Fonts se pide sin `opsz` y `tokens.css` fija `font-optical-sizing: none`; en local, `"opsz" 14`. Los valores de tracking de la guía no cambian (`03-tipografia.md`). |
 
 ## Pendiente
 
