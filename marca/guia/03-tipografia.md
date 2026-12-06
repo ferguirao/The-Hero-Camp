@@ -8,8 +8,8 @@ La combinación busca aportar criterio, reforzar la profesionalidad y equilibrar
 
 | Fuente | Papel | Uso | Archivos |
 | --- | --- | --- | --- |
-| **DM Sans** | Principal. Rigor, legibilidad, estructura digital sólida | Títulos, subtítulos, texto, enlaces, etiquetas, botones. Todo lo que no sea manuscrito | `fuentes/escritorio/DMSans[opsz,wght].ttf` (variable, con cursiva aparte), `fuentes/web/dm-sans-*.woff2` |
-| **Permanent Marker** | Acento. Dinámica y auténtica; el trazo humano | Callouts: comentarios, tips, citas cortas, preguntas de reflexión, kickers manuscritos, pegatinas | `fuentes/escritorio/PermanentMarker-Regular.ttf`, `fuentes/web/permanent-marker-400.woff2` |
+| **DM Sans** | Principal. Rigor, legibilidad, estructura digital sólida | Títulos, subtítulos, texto, enlaces, etiquetas, botones. Todo lo que no sea manuscrito | `fuentes/escritorio/dm-sans-variable.ttf` (variable, con cursiva aparte en `dm-sans-italic-variable.ttf`), `fuentes/web/dm-sans-*.woff2` |
+| **Permanent Marker** | Acento. Dinámica y auténtica; el trazo humano | Callouts: comentarios, tips, citas cortas, preguntas de reflexión, kickers manuscritos, pegatinas | `fuentes/escritorio/permanent-marker-regular.ttf`, `fuentes/web/permanent-marker-400.woff2` |
 
 Las dos son libres (OFL y Apache 2.0, licencias en `fuentes/`) y están en Google Fonts. Montserrat se probó en el rebranding y se descartó: no la uses.
 
