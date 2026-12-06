@@ -1,0 +1,35 @@
+---
+layout: contenido
+class: p-titulo-fino
+# diapositiva 85 · título: Con todo esto tenemos **los ingredientes para diseñar nuestro Voltron**
+---
+
+<!-- HTML renderizado (layout incluido) -->
+<div class="slidev-layout thc-contenido p-titulo-fino"><div class="cabecera"><span class="thc-kicker"></span><span class="thc-logo" style="color: var(--thc-verde-oscuro); width: 30px; aspect-ratio: 1.1649 / 1; mask-image: url(&quot;(tema)/simbolo-negro.png&quot;);"></span></div><div class="cuerpo"><h1>Con todo esto tenemos <strong>los ingredientes para diseñar nuestro Voltron</strong></h1><div class="ingred"><div><span class="n">1</span><strong>Visión y valor del ecosistema</strong><span>¿Qué valor queremos construir?</span></div><div><span class="n">2</span><strong>Problemas y empresas</strong><span>¿Qué resolvemos y para quién?</span></div><div><span class="n">3</span><strong>North Star Metric</strong><span>Una métrica para todo el sistema</span></div></div><div class="jr compacto ingred-jr"><div class="cab"><span></span><div class="pista"><span class="et" style="left: 10%;">Adquisición</span><span class="et" style="left: 30%;">Activación</span><span class="et" style="left: 50%;">Conversión</span><span class="et" style="left: 70%;">Retención</span><span class="et" style="left: 90%;">Expansión</span></div></div><div class="filas"><div class="fila"><div class="nom"><strong>Producto A</strong><span class="s">Caso de uso</span></div><div class="pista"><i class="guia" style="left: 10%;"></i><i class="guia" style="left: 30%;"></i><i class="guia" style="left: 50%;"></i><i class="guia" style="left: 70%;"></i><i class="guia" style="left: 90%;"></i><div class="barra" style="left: calc(10% - 22px); width: calc(20% + 44px); background: rgb(216, 236, 138);"><b class="punto" style="left: 14px;"></b><b class="punto" style="right: 14px;"></b><!--v-if--></div></div></div><div class="fila"><div class="nom"><strong>Producto B</strong><span class="s">Caso de uso</span></div><div class="pista"><i class="guia" style="left: 10%;"></i><i class="guia" style="left: 30%;"></i><i class="guia" style="left: 50%;"></i><i class="guia" style="left: 70%;"></i><i class="guia" style="left: 90%;"></i><div class="barra" style="left: calc(30% - 22px); width: calc(40% + 44px); background: rgb(159, 216, 201);"><b class="punto" style="left: 14px;"></b><b class="punto" style="right: 14px;"></b><!--v-if--></div></div></div><div class="fila"><div class="nom"><strong>Producto C</strong><span class="s">Caso de uso</span></div><div class="pista"><i class="guia" style="left: 10%;"></i><i class="guia" style="left: 30%;"></i><i class="guia" style="left: 50%;"></i><i class="guia" style="left: 70%;"></i><i class="guia" style="left: 90%;"></i><div class="barra" style="left: calc(70% - 22px); width: calc(20% + 44px); background: rgb(240, 189, 143);"><b class="punto" style="left: 14px;"></b><b class="punto" style="right: 14px;"></b><!--v-if--></div></div></div><div class="relevos"><div class="relevo" style="left: 30%; top: calc(0 * var(--fila) + var(--fila) / 2);"><i class="anillo"></i><i class="linea"></i><i class="anillo abajo"></i><span class="rol"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-5 4-7 8-7s7 2 8 7"></path></svg>Relevo · rol</span></div><div class="relevo" style="left: 70%; top: calc(1 * var(--fila) + var(--fila) / 2);"><i class="anillo"></i><i class="linea"></i><i class="anillo abajo"></i><span class="rol"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-5 4-7 8-7s7 2 8 7"></path></svg>Relevo · rol</span></div></div></div></div><div class="ingred"><div><span class="n">4</span><strong>Roles, niveles de uso y dependencias</strong><span>Quién usa cada producto y cuánto</span></div><div><span class="n">5</span><strong>Relevos, fricciones y cuellos de botella</strong><span>Dónde se rompe la cadena</span></div><div><span class="n">6</span><strong>Growth loops y acciones de Sales y CS</strong><span>Automatizar o acompañar</span></div></div></div></div>
+
+---
+layout: contenido
+class: p-titulo-fino
+# diapositiva 86 · título: Cinco preguntas **antes de construir vuestro próximo producto**
+---
+
+<!-- HTML renderizado (layout incluido) -->
+<div class="slidev-layout thc-contenido p-titulo-fino"><div class="cabecera"><span class="thc-kicker"></span><span class="thc-logo" style="color: var(--thc-verde-oscuro); width: 30px; aspect-ratio: 1.1649 / 1; mask-image: url(&quot;(tema)/simbolo-negro.png&quot;);"></span></div><div class="cuerpo"><h1>Cinco preguntas <strong>antes de construir vuestro próximo producto</strong></h1><div class="cp"><ol><li class=""><span class="num">1</span><span class="q">¿Necesitamos de verdad otro producto?</span><img src="./img/leon-negro.png" class="mini"></li><li class=""><span class="num">2</span><span class="q">¿Qué valor nuevo podemos crear y por qué nosotros?</span><img src="./img/leon-rojo.png" class="mini"></li><li class=""><span class="num">3</span><span class="q">¿Cómo se reforzará con los productos que ya tenemos?</span><img src="./img/leon-verde.png" class="mini"></li><li class=""><span class="num">4</span><span class="q">¿Qué crecimiento adicional esperamos?</span><img src="./img/leon-azul.png" class="mini"></li><li class=""><span class="num">5</span><span class="q">¿Qué evidencias necesitamos antes de aumentar la inversión?</span><img src="./img/leon-amarillo.png" class="mini"></li></ol></div></div></div>
+
+---
+layout: contenido
+class: final-foto final-largo
+# diapositiva 87 · título: 
+---
+
+<!-- HTML renderizado (layout incluido) -->
+<div class="slidev-layout thc-contenido final-foto final-largo"><div class="cabecera"><span class="thc-kicker"></span><span class="thc-logo" style="color: var(--thc-verde-oscuro); width: 30px; aspect-ratio: 1.1649 / 1; mask-image: url(&quot;(tema)/simbolo-negro.png&quot;);"></span></div><div class="cuerpo"><img src="./img/robot-noche.jpg" class="fondo"><div class="velo"></div><div class="final"><p>Construir más productos conectados es difícil, pero probablemente va a ser la única manera de competir en el mercado que vivimos.</p><p>Y al final ganará quien ejecute más rápido con una visión más clara, quien aprenda más rápido y quien construya organizaciones más resilientes y adaptadas al cambio.</p></div></div></div>
+
+---
+layout: contenido
+class: cierre-sobrio
+# diapositiva 88 · título: 
+---
+
+<!-- HTML renderizado (layout incluido) -->
+<div class="slidev-layout thc-contenido cierre-sobrio"><div class="cabecera"><span class="thc-kicker"></span><span class="thc-logo" style="color: var(--thc-verde-oscuro); width: 30px; aspect-ratio: 1.1649 / 1; mask-image: url(&quot;(tema)/simbolo-negro.png&quot;);"></span></div><div class="cuerpo"><div class="cs"><h1>Gracias</h1><span class="cs-nombre">Fer Guirao</span><div class="cs-logos"><span class="thc-logo" style="color: var(--thc-verde-oscuro); width: 150px; aspect-ratio: 2.92091 / 1; mask-image: url(&quot;(tema)/logo-horizontal-negro.png&quot;);"></span><span class="sep"></span><img src="./img/logo-lefebvre.png" class="lefebvre"></div></div></div></div>
