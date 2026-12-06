@@ -13,12 +13,28 @@ for d in marca/skills/*/; do
   n=$(basename "$d")
   mkdir -p "$tmp/$n/marca"
   cp -R "$d". "$tmp/$n/"
-  (cd marca && tar cf - --exclude=skills --exclude=.claude-plugin --exclude=referencia .) | (cd "$tmp/$n/marca" && tar xf -)
+  (cd marca && tar cf - --exclude=skills --exclude=.claude-plugin --exclude=referencia --exclude=ejemplos/fuente --exclude=fuente-hoja.html .) | (cd "$tmp/$n/marca" && tar xf -)
+  # claude.ai admite como mucho 200 archivos por skill: iconos y garabatos sueltos van en sprites
+  # (un <symbol> por archivo; extraer-svg.py los saca sueltos)
+  m="$tmp/$n/marca"
+  for c in iconos/light iconos/regular; do
+    python3 -I scripts/hacer-sprite.py "$m/$c" "$m/$c.svg" >/dev/null && rm -rf "$m/$c"
+  done
+  python3 -I scripts/hacer-sprite.py "$m/ilustraciones" "$m/ilustraciones/principal.svg.tmp" >/dev/null
+  rm -f "$m"/ilustraciones/*.svg && mv "$m/ilustraciones/principal.svg.tmp" "$m/ilustraciones/principal.svg"
   (cd "$tmp" && zip -qr "$raiz/dist/$n.zip" "$n")
 done
 
 for d in plugins/*/skills/*/; do
   n=$(basename "$d")
   (cd "$(dirname "$d")" && zip -qr "$raiz/dist/$n.zip" "$n")
+done
+# Comprobación: límites de claude.ai al subir una skill
+for z in dist/*.zip; do
+  total=$(unzip -Z1 "$z" | grep -vc '/$' || true)
+  [ "$total" -le 200 ] || { echo "ERROR: $z tiene $total archivos (máximo 200)"; exit 1; }
+  if unzip -Z1 "$z" | LC_ALL=C grep -q '[^A-Za-z0-9._/-]'; then
+    echo "ERROR: $z tiene rutas con caracteres no válidos:"; unzip -Z1 "$z" | LC_ALL=C grep '[^A-Za-z0-9._/-]'; exit 1
+  fi
 done
 ls -1 dist
