@@ -40,6 +40,7 @@ Pasa o no pasa. Todas se pueden medir sobre el HTML renderizado o la imagen; las
 | A13 | Web: un primario lima por vista | Además de Contacto en la cabecera |
 | A14 | Web: móvil | A 390 px de ancho se lee todo, los titulares bajan a la escala móvil y nada se sale |
 | A15 | Slides: nunca dos fondos oscuros seguidos | Mirando la hoja de contacto |
+| A16 | Fotos de banco (si las hay) | Solo de ambiente o concepto, nunca como retrato o foto de equipo, alumnos, ponentes, clientes ni de una sesión de THC; enlazadas a `images.unsplash.com` (no alojadas), con el crédito `Foto de NOMBRE en Unsplash` en la pieza (pie, última slide o texto del post). Si no había clave o red, la entrega lo dice y no hay huecos grises |
 
 ## B. Criterios de calidad
 

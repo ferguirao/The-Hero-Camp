@@ -203,10 +203,35 @@ Láminas: `ejemplos/imagenes-en-composicion.png` (fila "Lo que no se hace") y `e
 
 ## Fotos de ejemplo
 
-`fotografia/` tiene fotos sacadas de la web actual para ilustrar los patrones (ver su README). Sirven de ejemplo, no de banco de imágenes: para piezas nuevas, usa fotos propias o de bancos con licencia.
+`fotografia/` tiene fotos sacadas de la web actual para ilustrar los patrones (ver su README). Sirven de ejemplo, no de banco de imágenes: para piezas nuevas, usa fotos propias o de bancos con licencia (ver "Fuentes de imágenes").
 
 ## Fuentes de imágenes
 
 - Propias (sesiones, eventos, retratos del equipo): primera opción. Los retratos del equipo están en la web (`the-hero-camp-website/public/assets/equipo-*.png`).
-- Bancos con licencia clara: Pexels, Unsplash, Pixabay. Guarda autor, URL y licencia junto a la imagen.
+- Bancos con licencia clara: Pexels, Unsplash, Pixabay. Guarda autor, URL y licencia junto a la imagen. El banco que usan las skills es Unsplash (siguiente sección).
 - Nunca: Google Imágenes ni capturas de terceros.
+
+## Fotos de banco con Unsplash
+
+Para que las piezas no se queden sin imagen cuando no hay foto propia, las skills pueden buscar fotos en Unsplash con `buscar-foto.py` (junto a `SKILL.md` de `thc-estilos`). Lo de "Real antes que stock" y "Lo que no se hace" sigue valiendo: el banco completa, no sustituye.
+
+**Cuándo sí.** La pieza gana con una foto y no hay una propia que encaje: ambiente y concepto (una mesa de trabajo, una pizarra con notas, manos escribiendo, un cuaderno junto al portátil, un lugar, un detalle). Encaja con el estilo documental y con el bodegón. Se prefieren fotos sin rostro, de espaldas o solo de manos.
+
+**Cuándo no.**
+- Como retrato o foto de personas concretas: equipo, alumnos, ponentes, clientes. Esas son propias o no hay foto (nombre como titular, ver `thc-web` y `thc-presentaciones`).
+- Como foto de un evento o sesión de THC: una foto de banco nunca se presenta como lo que no es. En un caso de cliente, la sesión se cuenta con fotos de la sesión.
+- Una persona de banco con cara visible no se usa como si fuera de THC ni se le pone nombre.
+- Lo ya prohibido arriba: edificios, aviones, apretones de manos, bombillas, puzles, dianas, grupos posando.
+
+**Cómo se busca.**
+- Consulta concreta y en inglés, describiendo la escena como un documental: `hands writing on whiteboard with sticky notes`, `open notebook and laptop on wooden desk, natural light`. Sin conceptos abstractos (`innovation`, `teamwork`), que devuelven justo el stock genérico que la marca no quiere.
+- Orientación por formato: `landscape` en slides, hero y tarjetas de web; `portrait` en redes 4:5 y 9:16; `squarish` en 1:1. Se piden 6 y se elige por luz natural, color natural, encuadre limpio, sin logos ni texto legible; se mira cómo queda ya colocada en la pieza.
+- Tratamiento y composición, los de esta guía: B/N si lleva algo encima, velo verde oscuro al 78 % si lleva texto, proporción de "Layouts por formato". Se aplican con CSS sobre la imagen enlazada; la foto no se edita ni se guarda.
+
+**Condiciones de Unsplash.**
+- La imagen se enlaza directamente con la `url` que devuelve el script (conserva el `ixid`); no se descarga ni se aloja.
+- Al dejar una foto en la pieza se llama a `buscar-foto.py registrar` con su campo `descarga`. Es solo un contador.
+- La pieza lleva el crédito (`Foto de NOMBRE en Unsplash`, con enlaces al autor y a Unsplash): en web, en el pie; en slides, en la slide final o en las notas; en carruseles, en el texto del post; en email, en el pie.
+- Modo demo: 50 peticiones por hora.
+
+**La clave.** El script necesita `UNSPLASH_ACCESS_KEY`, una Access Key gratuita de una app creada en `unsplash.com/developers`. La aporta quien usa la skill; no va en el repo ni en el código de la pieza. Sin clave, o sin acceso a la red (las skills en claude.ai pueden tener la red restringida), se sigue sin foto como antes y se dice al entregar qué fotos faltan y por qué.

@@ -10,7 +10,7 @@ Esta carpeta no viaja en los `.zip` ni en los plugins: es para quien mantiene el
 | --- | --- |
 | [`rubrica.md`](rubrica.md) | Cómo se juzga una pieza: comprobaciones objetivas (pasa o no pasa) y criterios de calidad (1 a 4, con descripción de cada nota) |
 | [`referencias.md`](referencias.md) | El listón: las piezas que THC da por perfectas (la nueva web y la charla Voltron) y cómo se usan al juzgar |
-| [`casos/`](casos/) | Ocho encargos: cuatro de web, tres de presentaciones y uno de carrusel. Cada uno dice qué pone a prueba y qué fallo se espera ver si la skill no lo resuelve |
+| [`casos/`](casos/) | Nueve encargos: cinco de web, tres de presentaciones y uno de carrusel. Cada uno dice qué pone a prueba y qué fallo se espera ver si la skill no lo resuelve |
 | [`resultados/`](resultados/README.md) | El registro de cada pasada: fecha, versión de las skills, modelo y notas |
 
 ## Cuándo se pasan
