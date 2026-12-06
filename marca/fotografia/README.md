@@ -12,5 +12,5 @@ Fotos para ilustrar los patrones de `guia/09-fotografia.md` y la lámina `ejempl
 | `bodegon-portatil.jpg` | Bodegón | `0FBQ5f5Rvddc7LaEk5k9UnxBd0.jpg` |
 | `no-stock-edificio.jpg` | Ejemplo de lo que no se usa | `PTqYrAGV1InsUHf1AL5pDLLdkQ4.jpg` |
 
-- No es un banco de imágenes: la licencia y el autor de las fotos de la web no están documentados (ver `guia/decisiones-abiertas.md`).
+- No es un banco de imágenes: la licencia y el autor de las fotos de la web no están documentados, así que solo ilustran los patrones y no se usan en piezas nuevas (`guia/decisiones.md`).
 - Los retratos del equipo son personas reales: úsalos solo en piezas de THC y con su permiso.

@@ -4,7 +4,7 @@ Punto de entrada de la marca de The Hero Camp. Sirve para cualquier pieza (web, 
 
 **Antes de crear nada, mira las láminas de [`ejemplos/`](ejemplos/README.md)**: combinaciones por fondo, jerarquía tipográfica, sí y no, y una secuencia completa. Allí también está qué página del Figma mirar para cada tipo de pieza.
 
-Fuente de verdad: el Figma del rebranding "THC - Website" (copias en `referencias/`). Lo que esta guía decide por su cuenta está en `guia/decisiones-abiertas.md`.
+Fuente de verdad: el Figma del rebranding "THC - Website" (copias en `referencias/`). Lo que el Figma no resuelve lo decide esta guía, y está cerrado: `guia/decisiones.md`.
 
 ## Esencia
 
@@ -30,8 +30,9 @@ Proporción: blanco ≈ verde oscuro (30 % cada uno) > verde claro (23 %) > lima
 
 - **DM Sans** para todo. Pesos 400, 600 y 700.
 - **Permanent Marker** solo para acentos y siempre en MAYÚSCULAS: ≤ 30 caracteres, ≤ 20 % de la superficie, una vez por bloque, siempre recto (ningún texto se gira).
-- Escala base (×2 en slides 1920, ×2,25 en redes 1080): H1 48/600 · H2 36/400 · H3 28/600 · H4 24/600 · H5 18/600 · H6 14/600 mayúsculas · Body 18/16/14/12 · Botón 18/16 en 700.
-- Titulares en minúscula normal, tracking −0.02em, una expresión destacada.
+- Escala del Figma, web en escritorio (×2 en slides 1920, ×2,25 en redes 1080): Display 80/600 (portadas) · H1 66/600 · H2 40/400 · H3 32/600 · H4 24/600 · H5 20/600 · H6 16/600 mayúsculas · Body 18/16/14/12 · Botón 16/14 en 700 · Overline 18. En móvil (≤ 760 px) solo bajan los titulares: Display 44 · H1 40 · H2 32 · H3 26 · H4 22 · H5 18 · H6 14.
+- Titulares en minúscula normal, una expresión destacada.
+- Interletrado e interlineado por nivel (en em y sin unidad, valen en cualquier formato). Editorial (slides, documentos) / expresivo (web, redes): H1 −0.02em·1.1 / −0.04em·1.05 · H2 −0.02em·1.15 / −0.04em·1.1 · H3 −0.01em·1.2 / −0.03em·1.15 · display de portada −0.03em·1.05 / −0.045em·1.02. En los dos: cuerpo a 0 con 1.5 (1.35 si va a 30–40 px en slides o redes), etiquetas en mayúsculas +0.06em (+0.08em a 12 px), Permanent Marker a 0 (nunca negativo) con 1.1, cifras grandes con interlineado 1.
 → [guia/03-tipografia.md](guia/03-tipografia.md)
 
 ## Espacio y formatos
@@ -58,6 +59,7 @@ Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios 
 - [ ] Solo colores de la paleta; ningún gris ni lima "a ojo".
 - [ ] El texto respeta la tabla de color por fondo (nada oscuro sobre verde oscuro, nada de lima como texto sobre claro).
 - [ ] DM Sans en todo salvo los acentos en Permanent Marker, cortos y uno por bloque.
+- [ ] Interletrado e interlineado de la tabla de `guia/03-tipografia.md` para cada nivel y el registro de la pieza.
 - [ ] Una idea por pieza o pantalla, mucho blanco, todo alineado a la retícula.
 - [ ] Logo desde `logos/`, con su zona libre y en el color que toca.
 - [ ] Como mucho un garabato por pieza, elegido por significado y sin tapar texto.
@@ -70,7 +72,7 @@ Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios 
 ```
 marca/
   DESIGN.md                 este archivo
-  guia/                     la guía completa, por temas, y decisiones-abiertas.md
+  guia/                     la guía completa, por temas, y decisiones.md
   tokens/tokens.css|json    los valores para código y herramientas
   tokens/componentes-web.css botones, formularios, navegación y contenido para web
   logos/svg|png             todas las versiones del logo

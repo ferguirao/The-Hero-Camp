@@ -14,7 +14,7 @@
 /* >>> marca:tokens/tokens.css */
 /* The Hero Camp · tokens de marca
    Fuente de verdad: marca/DESIGN.md y marca/guia/. Valores de color y fuentes: guía del rebranding (Figma "THC - Website").
-   Lo marcado "propuesta" no está en el Figma; está decidido en marca/guia/ y se puede cambiar allí. */
+   Lo que no está en el Figma (p. ej. el espaciado) está decidido en marca/guia/decisiones.md. */
 
 /* Fuentes: alojadas (marca/fuentes/web) o desde Google Fonts, una de las dos */
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Permanent+Marker&display=swap");
@@ -53,26 +53,48 @@
   --fuente-principal:  "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --fuente-acento:     "Permanent Marker", "DM Sans", sans-serif; /* siempre en mayúsculas: usa .acento */
 
-  /* Escala del Figma (H1-H6, Body L-XS, Button L-M, Overline), calibrada a Body M = 16 px.
-     Para otros formatos se multiplica: ver guia/05-formatos-y-layouts.md */
-  --texto-h1: 48px;  --peso-h1: 600;
-  --texto-h2: 36px;  --peso-h2: 400;
-  --texto-h3: 28px;  --peso-h3: 600;
+  /* Escala del Figma (H1-H6, Body L-XS, Button L-M, Overline): web en escritorio, Body M = 16 px.
+     Móvil: abajo, @media (max-width: 760px). Slides y redes: se multiplica, ver guia/05-formatos-y-layouts.md */
+  --texto-display: 80px; /* titular de portada */
+  --texto-h1: 66px;  --peso-h1: 600;
+  --texto-h2: 40px;  --peso-h2: 400;
+  --texto-h3: 32px;  --peso-h3: 600;
   --texto-h4: 24px;  --peso-h4: 600;
-  --texto-h5: 18px;  --peso-h5: 600;
-  --texto-h6: 14px;  --peso-h6: 600; /* MAYÚSCULAS, tracking +0.06em */
+  --texto-h5: 20px;  --peso-h5: 600;
+  --texto-h6: 16px;  --peso-h6: 600; /* MAYÚSCULAS */
   --texto-body-l: 18px;
   --texto-body-m: 16px;
   --texto-body-s: 14px;
   --texto-body-xs: 12px;
-  --texto-boton-l: 18px; --texto-boton-m: 16px; --peso-boton: 700;
+  --texto-boton-l: 16px; --texto-boton-m: 14px; --peso-boton: 700;
   --texto-overline: 18px; /* Permanent Marker, siempre en mayúsculas */
 
-  --interlinea-titular: 1.1;
-  --interlinea-texto: 1.5;
-  --tracking-titular: -0.02em;
+  /* Interletrado (em) e interlineado (sin unidad) por nivel: guia/03-tipografia.md.
+     En em y sin unidad para que valgan igual al multiplicar la escala por formato.
+     Aquí, registro editorial (slides, documentos); .registro-expresivo cambia los titulares. */
+  --tracking-display: -0.03em;  --interlinea-display: 1.05;
+  --tracking-h1: -0.02em;       --interlinea-h1: 1.1;
+  --tracking-h2: -0.02em;       --interlinea-h2: 1.15;
+  --tracking-h3: -0.01em;       --interlinea-h3: 1.2;
+  --tracking-h4: -0.01em;       --interlinea-h4: 1.25;
+  --tracking-h5: 0;             --interlinea-h5: 1.3;
+  --tracking-h6: 0.06em;        --interlinea-h6: 1.3;   /* etiquetas y kicker en MAYÚSCULAS */
+  --tracking-etiqueta-xs: 0.08em;                       /* MAYÚSCULAS de 12 px o menos */
+  --tracking-cita: -0.02em;     --interlinea-cita: 1.25;
+  --tracking-cifra: -0.04em;    --interlinea-cifra: 1;
+  --tracking-texto: 0;
+  --interlinea-body-l: 1.5;     --interlinea-body-m: 1.5;
+  --interlinea-body-s: 1.45;    --interlinea-body-xs: 1.4;
+  --interlinea-texto-grande: 1.35; /* cuerpo de 30-40 px en slides y redes */
+  --interlinea-boton: 1.2;
+  --tracking-acento: 0;         --interlinea-acento: 1.1; /* Permanent Marker: nunca negativo, hasta 0.02em */
 
-  /* ---------- Espaciado (propuesta: base 4 px) ---------- */
+  /* Alias anteriores (se mantienen) */
+  --interlinea-titular: var(--interlinea-h1);
+  --interlinea-texto: var(--interlinea-body-m);
+  --tracking-titular: var(--tracking-h1);
+
+  /* ---------- Espaciado (base 4 px) ---------- */
   --espacio-1: 4px;   --espacio-2: 8px;   --espacio-3: 12px;  --espacio-4: 16px;
   --espacio-5: 24px;  --espacio-6: 32px;  --espacio-7: 48px;  --espacio-8: 64px;
   --espacio-9: 96px;  --espacio-10: 128px;
@@ -85,8 +107,33 @@
   --radio-editorial: 16px;
 }
 
+/* Escala en móvil: solo bajan los titulares (guia/03-tipografia.md) */
+@media (max-width: 760px) {
+  :root {
+    --texto-display: 44px;
+    --texto-h1: 40px;
+    --texto-h2: 32px;
+    --texto-h3: 26px;
+    --texto-h4: 22px;
+    --texto-h5: 18px;
+    --texto-h6: 14px;
+  }
+}
+
+/* Registro expresivo (web, campañas, redes): titulares más apretados. Ponlo en <body> o en el contenedor */
+.registro-expresivo {
+  --tracking-display: -0.045em; --interlinea-display: 1.02;
+  --tracking-h1: -0.04em;       --interlinea-h1: 1.05;
+  --tracking-h2: -0.04em;       --interlinea-h2: 1.1;
+  --tracking-h3: -0.03em;       --interlinea-h3: 1.15;
+  --tracking-h4: -0.02em;       --interlinea-h4: 1.2;
+  --tracking-h5: -0.01em;
+  --tracking-cita: -0.025em;    --interlinea-cita: 1.2;
+  --tracking-cifra: -0.05em;
+}
+
 /* Acento manuscrito: Permanent Marker, siempre en mayúsculas */
-.acento { font-family: var(--fuente-acento); font-weight: 400; text-transform: uppercase; }
+.acento { font-family: var(--fuente-acento); font-weight: 400; text-transform: uppercase; letter-spacing: var(--tracking-acento); line-height: var(--interlinea-acento); }
 
 /* Fuentes alojadas: descomenta si no quieres depender de Google Fonts (rutas relativas a este archivo)
 @font-face { font-family: "DM Sans"; src: url("../fuentes/web/dm-sans-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }

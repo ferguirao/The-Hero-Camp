@@ -94,7 +94,7 @@ Medido con los hex de la paleta. AA pide 4,5:1 en texto normal y 3:1 en texto gr
 | Verde oscuro sobre lima | 8,3 | Todo |
 | Blanco sobre rosa | 3,9 | Solo texto grande |
 
-> El Figma muestra el "Callout" en lima sobre fondo claro. Con 1,7:1 no se lee, así que sobre claro el manuscrito va en **rosa** (como en la web y en las slides). Ver `decisiones-abiertas.md`.
+> El Figma muestra el "Callout" en lima sobre fondo claro. Con 1,7:1 no se lee, así que sobre claro el manuscrito va en **rosa** (como en la web y en las slides). Decidido en `decisiones.md`, punto 2.
 
 ## Degradados y efectos
 

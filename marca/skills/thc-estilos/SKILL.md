@@ -20,11 +20,11 @@ Rutas, relativas a esa carpeta: `DESIGN.md` (resumen), `guia/` (detalle), `ejemp
 
 Sigue los pasos en orden. Cada uno estrecha las opciones del siguiente.
 
-1. **Formato.** Lienzo y factor de escala (`guia/05-formatos-y-layouts.md`): web ×1, slide 1920×1080 ×2, redes 1080 ×2,25, A4 en pt. Multiplica la escala tipográfica y el espaciado por ese factor; no inventes tamaños.
+1. **Formato.** Lienzo y factor de escala (`guia/05-formatos-y-layouts.md`): web ×1 (en móvil, la escala móvil de `guia/03-tipografia.md`, que solo baja los titulares), slide 1920×1080 ×2, redes 1080 ×2,25, A4 en pt. Multiplica la escala tipográfica y el espaciado por ese factor; no inventes tamaños.
 2. **Registro.** Expresivo (web, landings, campañas, redes, email: bordes 2 px y sombras sólidas) o editorial (presentaciones, documentos, materiales de sesión: sin bordes ni sombras). Uno por pieza (`guia/06-elementos-graficos.md`).
 3. **Layout.** Por lo que tiene que hacer la pieza: portada oscura o clara, apertura, separador, contenido, mensaje, cita, persona, cifras. Una intención por pieza o pantalla.
 4. **Fondo.** Elígelo por su trabajo (tabla "Cuándo usar cada color" de `guia/02-color.md`): blanco para leer, gris sutil para agrupar, verde claro para la respuesta, verde oscuro para el peso, lima para cambiar de ritmo, rosa como excepción; en una secuencia, nunca dos oscuros seguidos. Respeta la proporción (blanco y verde oscuro dominan; lima ~8 %; rosa y amarillo, detalles).
-5. **Texto.** Aplica la tabla de color por fondo de `guia/02-color.md` y elige cada estilo con "Cuándo usar cada estilo" de `guia/03-tipografia.md`. DM Sans para todo; Permanent Marker solo en un acento corto y en mayúsculas (≤ 30 caracteres, ≤ 20 % de la superficie, uno por bloque). Una expresión destacada por titular (700 o subrayado lima).
+5. **Texto.** Aplica la tabla de color por fondo de `guia/02-color.md` y elige cada estilo con "Cuándo usar cada estilo" de `guia/03-tipografia.md`. DM Sans para todo; Permanent Marker solo en un acento corto y en mayúsculas (≤ 30 caracteres, ≤ 20 % de la superficie, uno por bloque). Una expresión destacada por titular (700 o subrayado lima). Interletrado e interlineado: los de la tabla de `guia/03-tipografia.md` para el nivel y el registro de la pieza (en código, los tokens `--tracking-*` e `--interlinea-*`, y `.registro-expresivo` en web y redes); nunca a ojo, nunca tracking negativo en texto de lectura ni en Permanent Marker.
 6. **Logo.** Archivo de `logos/` (SVG si puedes, `currentcolor` en HTML), versión según el espacio, color según el fondo, zona libre de medio símbolo, misma esquina en toda la serie (`guia/07-logo.md`).
 7. **Garabato.** ¿La pieza lo pide (portada, separador, cierre, llamada a la acción)? Elige uno en `ilustraciones/indice.json` por `significado` y `roles`, en el color que toca sobre ese fondo, en una esquina y sin tapar texto. Si ninguno encaja, ninguno (`guia/08-ilustraciones.md`).
 8. **Foto, iconos y elementos web.** Foto real del estilo adecuado (documental, retrato, bodegón) colocada con uno de los seis patrones de "La imagen en la composición" (`guia/09-fotografia.md`, lámina `ejemplos/imagenes-en-composicion.png`): B/N y velo verde oscuro si lleva texto o garabato encima. En webs, landings y emails, botones, formularios y navegación salen de `guia/11-elementos-web.md` y `tokens/componentes-web.css` (un primario lima por vista). Iconos solo Material Symbols outlined 300 y solo para función (`guia/10-iconografia.md`).
@@ -41,10 +41,10 @@ Sigue los pasos en orden. Cada uno estrecha las opciones del siguiente.
 
 ## Si hay una skill de aplicación
 
-Las skills de un formato concreto (`thc-web`, `thc-presentaciones`, `thc-carrusel-caso`) deciden estructura y componentes de su formato. Los colores, las fuentes, el logo y los garabatos salen siempre de esta guía; si una skill de aplicación da otro valor, manda esta guía (ver `guia/decisiones-abiertas.md`, punto 1).
+Las skills de un formato concreto (`thc-web`, `thc-presentaciones`, `thc-carrusel-caso`) deciden estructura y componentes de su formato. Los colores, las fuentes, el logo y los garabatos salen siempre de esta guía; si una skill de aplicación da otro valor, manda esta guía (ver `guia/decisiones.md`, punto 1).
 
 ## No inventes
 
 - Ningún color fuera de la paleta, ningún gris "parecido", ninguna fuente nueva.
 - Ningún dato, cifra, nombre ni testimonio que no te hayan dado: deja un hueco marcado.
-- Si la guía no resuelve algo, mira `guia/decisiones-abiertas.md`; si no está, decide lo más sobrio y dilo al entregar.
+- Si la guía no resuelve algo, mira `guia/decisiones.md`: todo lo que está ahí está decidido y se aplica sin preguntar. Si no está, decide lo más sobrio y dilo al entregar.

@@ -11,7 +11,7 @@ Reflejamos el rastro del pensamiento creativo y la impronta humana que transform
 - `ilustraciones/indice.json`: cada pieza con `significado` (palabras clave), `roles` (acento, separador, portada, cierre, conector, énfasis, decoración, callout), `tamano` y proporción. **Se elige buscando aquí por lo que dice la pieza, no a ojo.**
 - Todas son de un solo color (`fill="currentColor"`, verde oscuro por defecto) y se recolorean con CSS `color`, o en cualquier editor vectorial.
 
-Las **ilustraciones de línea** del Figma (la persona saliendo de una caja, `referencias/07-ejemplo-portada-ilustracion.jpg`) no están en la librería: ver `decisiones-abiertas.md`.
+Las **ilustraciones de línea** del Figma (la persona saliendo de una caja, `referencias/07-ejemplo-portada-ilustracion.jpg`) no están en la librería: faltan exportarlas del Figma en SVG (`decisiones.md`). Mientras tanto, usa un garabato.
 
 ## Cómo elegir
 

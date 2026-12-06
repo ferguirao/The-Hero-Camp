@@ -1,6 +1,6 @@
 # 11. Elementos web
 
-> Fuente: la web en producción (`the-hero-camp-website`, rama `main`: `public/styles.css`, `interactions.css`, `refinements.css`, `forms-access.css`), pasada a los tokens de la marca. El Figma no define componentes web. Lo que no estaba en la web (interruptor, avisos, migas, estados de error) es propuesta propia y está en `decisiones-abiertas.md`.
+> Fuente: la web en producción (`the-hero-camp-website`, rama `main`: `public/styles.css`, `interactions.css`, `refinements.css`, `forms-access.css`), pasada a los tokens de la marca. El Figma no define componentes web. Lo que no estaba en la web (interruptor, avisos, migas, estados de error) se añade aquí y está decidido igual que lo demás (`decisiones.md`).
 
 Todos los elementos son del **registro expresivo** (`06-elementos-graficos.md`): borde de 2 px verde oscuro, sombra sólida desplazada y esquinas rectas. El CSS de referencia está en `tokens/componentes-web.css` (clases `thc-*`, necesita `tokens.css`). Lámina: `ejemplos/elementos-web.png`.
 
@@ -13,7 +13,7 @@ Todos los elementos son del **registro expresivo** (`06-elementos-graficos.md`):
 | **Secundario** | Blanco con borde y sombra | Acciones de apoyo: descargar temario, ver más |
 | **Enlace** | Texto verde oscuro 600 subrayado (2 px, separación 4 px) | Acción terciaria o dentro de un texto |
 
-- Tamaños: **L** 56 px de alto, 18 px de texto (heros y cierres); **M** 48 px, 16 px (todo lo demás); **compacto** 40 px, 15 px y sombra de 3 px, solo dentro de otra pieza (campo con botón, cabecera).
+- Tamaños: **L** 56 px de alto, 16 px de texto (heros y cierres); **M** 48 px, 14 px (todo lo demás); **compacto** 40 px, 14 px y sombra de 3 px, solo dentro de otra pieza (campo con botón, cabecera).
 - Texto: verbo + objeto, corto ("Apúntate ya", "Ver programa"). Sin mayúsculas enteras ni Permanent Marker.
 - Estados: **hover** fondo verde claro en el secundario o la flecha se desplaza 2 px; **pulsado** se hunde 3 px y pierde la sombra; **foco de teclado** la sombra sólida pasa a rosa (sin contorno exterior); **deshabilitado** gris sutil, texto gris oscuro, borde gris claro y sin sombra.
 - Sobre verde oscuro (`.thc-sobre-oscuro` en el contenedor): el primario sigue siendo lima; borde y sombra pasan a blanco; el secundario queda transparente con texto blanco.

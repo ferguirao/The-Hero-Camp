@@ -29,7 +29,7 @@
 | Lima | Verde oscuro |
 | Rosa / foto | Blanco |
 
-## Espacio y tamaño (propuesta)
+## Espacio y tamaño
 
 - **Zona libre:** alrededor del logo, como mínimo la mitad de la altura del símbolo. Nada entra ahí (texto, bordes, garabatos).
 - **Tamaño mínimo:** símbolo 24 px de ancho en pantalla (8 mm impreso); apilado 80 px (20 mm).

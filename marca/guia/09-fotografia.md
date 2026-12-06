@@ -1,6 +1,6 @@
 # 9. Fotografía
 
-> Fuente: Figma, sección "05. Fotografía" (`referencias/05-*`). La parte "Uso y estilo" estaba marcada TBD en el Figma: lo que va aquí está completado con la web y las slides, y se puede revisar.
+> Fuente: Figma, sección "05. Fotografía" (`referencias/05-*`). La parte "Uso y estilo" estaba marcada TBD en el Figma: lo que va aquí está completado con la web y las slides, y está decidido (`decisiones.md`, punto 10).
 
 Capturamos la verdad del proceso y el factor humano que impulsa cada decisión de producto.
 
