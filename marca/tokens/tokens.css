@@ -1,6 +1,6 @@
 /* The Hero Camp · tokens de marca
    Fuente de verdad: marca/DESIGN.md y marca/guia/. Valores de color y fuentes: guía del rebranding (Figma "THC - Website").
-   Lo marcado "propuesta" no está en el Figma; está decidido en marca/guia/ y se puede cambiar allí. */
+   Lo que no está en el Figma (p. ej. el espaciado) está decidido en marca/guia/decisiones.md. */
 
 /* Fuentes: alojadas (marca/fuentes/web) o desde Google Fonts, una de las dos */
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Permanent+Marker&display=swap");
@@ -79,7 +79,7 @@
   --interlinea-texto: var(--interlinea-body-m);
   --tracking-titular: var(--tracking-h1);
 
-  /* ---------- Espaciado (propuesta: base 4 px) ---------- */
+  /* ---------- Espaciado (base 4 px) ---------- */
   --espacio-1: 4px;   --espacio-2: 8px;   --espacio-3: 12px;  --espacio-4: 16px;
   --espacio-5: 24px;  --espacio-6: 32px;  --espacio-7: 48px;  --espacio-8: 64px;
   --espacio-9: 96px;  --espacio-10: 128px;

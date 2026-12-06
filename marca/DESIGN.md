@@ -4,7 +4,7 @@ Punto de entrada de la marca de The Hero Camp. Sirve para cualquier pieza (web, 
 
 **Antes de crear nada, mira las láminas de [`ejemplos/`](ejemplos/README.md)**: combinaciones por fondo, jerarquía tipográfica, sí y no, y una secuencia completa. Allí también está qué página del Figma mirar para cada tipo de pieza.
 
-Fuente de verdad: el Figma del rebranding "THC - Website" (copias en `referencias/`). Lo que esta guía decide por su cuenta está en `guia/decisiones-abiertas.md`.
+Fuente de verdad: el Figma del rebranding "THC - Website" (copias en `referencias/`). Lo que el Figma no resuelve lo decide esta guía, y está cerrado: `guia/decisiones.md`.
 
 ## Esencia
 
@@ -72,7 +72,7 @@ Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios 
 ```
 marca/
   DESIGN.md                 este archivo
-  guia/                     la guía completa, por temas, y decisiones-abiertas.md
+  guia/                     la guía completa, por temas, y decisiones.md
   tokens/tokens.css|json    los valores para código y herramientas
   tokens/componentes-web.css botones, formularios, navegación y contenido para web
   logos/svg|png             todas las versiones del logo
