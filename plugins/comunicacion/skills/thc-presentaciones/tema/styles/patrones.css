@@ -23,7 +23,7 @@
 .p-tarjeta { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.4rem; border-radius: 16px; background: var(--thc-gris-sutil); font-size: 1rem; line-height: 1.4; color: var(--thc-negro); }
 .p-tarjeta .p-k { font-family: var(--thc-mono); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--thc-gris-oscuro); }
 .p-tarjeta strong { font-size: 1.25rem; line-height: 1.2; font-weight: 700; color: var(--thc-verde-oscuro); }
-.p-tarjeta.p-activa { background: var(--thc-verde-claro); } /* registro editorial: sin bordes */
+.p-tarjeta.p-activa { background: var(--thc-verde-claro); box-shadow: inset 0 0 0 2px var(--thc-lima); } /* el elemento activo, como en la referencia (slide 44) */
 .p-tarjeta.p-activa, .p-tarjeta.p-activa strong { color: var(--thc-verde-oscuro); }
 
 /* ---- Fila de chips grises (en vez de cajas verdes) y un solo chip activo ----
