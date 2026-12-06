@@ -1,6 +1,6 @@
 # 5. Formatos y layouts
 
-> Los layouts salen de los ejemplos del Figma (`referencias/07-ejemplo-*`). Los tamaños por formato son **propuesta**: la escala del Figma multiplicada por un factor por formato.
+> Los layouts salen de los ejemplos del Figma (`referencias/07-ejemplo-*`). Los tamaños por formato no están en el Figma; están decididos así: la escala del Figma multiplicada por un factor por formato (`decisiones.md`).
 
 Esta guía no depende del soporte: los mismos layouts sirven para una slide, un post, una cabecera web o la portada de un PDF. Cambia el lienzo; la lógica es la misma.
 
@@ -36,7 +36,7 @@ Para abrir algo importante (curso, sesión, campaña).
 
 ### Portada clara
 Para lo mismo cuando la serie es clara o el contenido es más cercano.
-- Fondo blanco o verde claro (el Figma también prueba un rosa muy claro: ver `decisiones-abiertas.md`).
+- Fondo blanco o verde claro (el rosa muy claro que prueba el Figma está fuera de la paleta: `decisiones.md`).
 - Título en verde oscuro abajo a la izquierda, kicker en rosa o gris oscuro.
 - Un garabato (sol, flecha) en verde oscuro o lima arriba a la derecha; o una ilustración de línea a la derecha.
 - Ejemplo: `07-ejemplo-portada-clara.jpg`, `07-ejemplo-portada-ilustracion.jpg`.

@@ -25,7 +25,7 @@ Dos tipos de imagen, para mirar antes de crear cualquier pieza:
 | Los iconos | `referencias/06-iconos-uso.jpg` |
 | El concepto | `referencias/01-concepto-mismo-adn.jpg`, `01-concepto-bases.jpg`, `01-concepto-posicionamiento.jpg` |
 
-> Ojo con los ejemplos del Figma: algunos usan un lila y un rosa muy claro que no están en la paleta (`guia/decisiones-abiertas.md`, punto 14). Toma de ellos la composición, no esos colores.
+> Ojo con los ejemplos del Figma: algunos usan un lila y un rosa muy claro que no están en la paleta (`guia/decisiones.md`, punto 12). Toma de ellos la composición, no esos colores.
 
 ## Regenerar las láminas
 

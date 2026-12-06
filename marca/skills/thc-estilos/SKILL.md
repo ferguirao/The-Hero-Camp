@@ -41,10 +41,10 @@ Sigue los pasos en orden. Cada uno estrecha las opciones del siguiente.
 
 ## Si hay una skill de aplicación
 
-Las skills de un formato concreto (`thc-web`, `thc-presentaciones`, `thc-carrusel-caso`) deciden estructura y componentes de su formato. Los colores, las fuentes, el logo y los garabatos salen siempre de esta guía; si una skill de aplicación da otro valor, manda esta guía (ver `guia/decisiones-abiertas.md`, punto 1).
+Las skills de un formato concreto (`thc-web`, `thc-presentaciones`, `thc-carrusel-caso`) deciden estructura y componentes de su formato. Los colores, las fuentes, el logo y los garabatos salen siempre de esta guía; si una skill de aplicación da otro valor, manda esta guía (ver `guia/decisiones.md`, punto 1).
 
 ## No inventes
 
 - Ningún color fuera de la paleta, ningún gris "parecido", ninguna fuente nueva.
 - Ningún dato, cifra, nombre ni testimonio que no te hayan dado: deja un hueco marcado.
-- Si la guía no resuelve algo, mira `guia/decisiones-abiertas.md`; si no está, decide lo más sobrio y dilo al entregar.
+- Si la guía no resuelve algo, mira `guia/decisiones.md`: todo lo que está ahí está decidido y se aplica sin preguntar. Si no está, decide lo más sobrio y dilo al entregar.
