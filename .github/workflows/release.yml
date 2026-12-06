@@ -1,9 +1,15 @@
 name: Release
 
-# Se publica al empujar una etiqueta vX.Y.Z (la versión de plugin.json).
+# Publica la release sola cuando llega a main una versión de plugin nueva.
+# Si la release de esa versión ya existe, no hace nada.
 on:
   push:
-    tags: ["v*"]
+    branches: [main]
+    paths:
+      - "marca/.claude-plugin/plugin.json"
+      - "plugins/*/.claude-plugin/plugin.json"
+      - ".github/workflows/release.yml"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -14,15 +20,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: La etiqueta coincide con la versión de los plugins
+      - name: Versión de los plugins
+        id: version
         run: |
           v=$(python3 -I -c 'import json;print(json.load(open("marca/.claude-plugin/plugin.json"))["version"])')
-          [ "v$v" = "$GITHUB_REF_NAME" ] || { echo "La etiqueta $GITHUB_REF_NAME no coincide con la versión $v"; exit 1; }
+          echo "tag=v$v" >> "$GITHUB_OUTPUT"
 
-      - name: Empaquetar
-        run: ./empaquetar.sh
-
-      - name: Crear la release con los zips
+      - name: ¿Ya existe la release?
+        id: existe
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
+        run: |
+          if gh release view "${{ steps.version.outputs.tag }}" >/dev/null 2>&1; then
+            echo "existe=true" >> "$GITHUB_OUTPUT"
+            echo "La release ${{ steps.version.outputs.tag }} ya existe: no se publica otra."
+          else
+            echo "existe=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Empaquetar
+        if: steps.existe.outputs.existe == 'false'
+        run: ./empaquetar.sh
+
+      - name: Crear la etiqueta y la release con los zips
+        if: steps.existe.outputs.existe == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${{ steps.version.outputs.tag }}" dist/*.zip --target "$GITHUB_SHA" --title "${{ steps.version.outputs.tag }}" --generate-notes

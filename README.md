@@ -71,7 +71,7 @@ dist/                             un .zip por skill, para claude.ai (generado, n
 empaquetar.sh                     sincroniza las plantillas con marca/ y regenera dist/
 scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentro de las plantillas y del tema de Slidev (--check para comprobar)
 scripts/comprobar-hex.py        falla si una skill lleva colores hex propios (lo usa el CI)
-.github/workflows/               ci.yml (comprobaciones en cada PR) y release.yml (publica los .zip al empujar una etiqueta vX.Y.Z)
+.github/workflows/               ci.yml (comprobaciones en cada PR) y release.yml (publica los .zip al llegar a main una versión nueva)
 ```
 
 ## Añadir una skill
@@ -90,6 +90,6 @@ scripts/comprobar-hex.py        falla si una skill lleva colores hex propios (lo
 3. Nombres en minúsculas y con guiones, empezando por `thc-`.
 4. Si usa la marca, di en el `SKILL.md` que use `thc-estilos` y toma colores, fuentes, logos e ilustraciones de `marca/`. No los copies: en el `SKILL.md`, ningún hex ni tamaño propio. Si lleva una plantilla HTML, pon bloques `/* >>> marca:tokens/tokens.css */ … /* <<< marca */` (o `<!-- >>> marca:logos/svg/… --> … <!-- <<< marca -->`) y deja que `scripts/sincronizar-plantillas.py` los rellene.
 5. Añade al menos un caso en `evals/casos/` con un encargo real de esa skill (ver [`evals/README.md`](evals/README.md)).
-6. Ejecuta `./empaquetar.sh` para regenerar los `.zip`, sube la versión en el `plugin.json` del plugin y abre el PR: el CI lo comprueba y genera los `.zip`. Cuando Fer fusione, la release se publica con la etiqueta `vX.Y.Z`.
+6. Ejecuta `./empaquetar.sh` para regenerar los `.zip`, sube la versión en el `plugin.json` del plugin y abre el PR: el CI lo comprueba y genera los `.zip`. Al fusionar, si la versión es nueva, la release se publica sola con la etiqueta `vX.Y.Z`.
 
 Quien ya tenga las skills en claude.ai tiene que volver a subir el `.zip` de la que haya cambiado.
