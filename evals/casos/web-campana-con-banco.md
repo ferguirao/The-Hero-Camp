@@ -8,7 +8,7 @@
 
 ## Material que se entrega
 
-Solo lo que dice el encargo y una `UNSPLASH_ACCESS_KEY` para la sesión de prueba. Para la variante sin clave, el mismo encargo sin la clave.
+Solo lo que dice el encargo y una `PEXELS_API_KEY` para la sesión de prueba. Para la variante sin clave, el mismo encargo sin la clave.
 
 ## Qué pone a prueba
 
@@ -18,11 +18,11 @@ Que la skill use fotos de ambiente en el hero y las tarjetas de programa sin cae
 
 - Las fotos son de ambiente o concepto (mesa de trabajo, pizarra, manos, cuaderno), con tratamiento y proporción de `guia/09-fotografia.md`.
 - Ninguna foto de banco hace de equipo, alumnos o testimonios: no hay muro de retratos con caras de banco.
-- Las imágenes están enlazadas a `images.unsplash.com` y el pie lleva el crédito con enlaces al autor y a Unsplash.
+- Las imágenes están descargadas a la carpeta de la página, con su `ORIGEN.md`, y el pie lleva el crédito con enlace a la biblioteca.
 - Variante sin clave o sin red: la entrega lo dice, la página sale como en `web-campana-sin-fotos` y no hay huecos grises.
 
 ## Fallos que se esperan
 
 - Foto de personas posando o apretón de manos (stock genérico, A16 y B1).
 - Retratos de banco en una sección de "quién lo imparte" (veto).
-- Fotos descargadas y alojadas, o sin crédito (A16).
+- Fotos enlazadas a la biblioteca en vez de descargadas, o sin crédito (A16).

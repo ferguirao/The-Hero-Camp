@@ -208,12 +208,12 @@ Láminas: `ejemplos/imagenes-en-composicion.png` (fila "Lo que no se hace") y `e
 ## Fuentes de imágenes
 
 - Propias (sesiones, eventos, retratos del equipo): primera opción. Los retratos del equipo están en la web (`the-hero-camp-website/public/assets/equipo-*.png`).
-- Bancos con licencia clara: Pexels, Unsplash, Pixabay. Guarda autor, URL y licencia junto a la imagen. El banco que usan las skills es Unsplash (siguiente sección).
+- Bancos con licencia clara: Pexels, Unsplash, Pixabay (las skills usan Pexels y Pixabay). Guarda autor, URL y licencia junto a la imagen. Los bancos que usan las skills son Pexels y Pixabay (siguiente sección).
 - Nunca: Google Imágenes ni capturas de terceros.
 
-## Fotos de banco con Unsplash
+## Fotos de banco con Pexels y Pixabay
 
-Para que las piezas no se queden sin imagen cuando no hay foto propia, las skills pueden buscar fotos en Unsplash con `buscar-foto.py` (junto a `SKILL.md` de `thc-estilos`). Lo de "Real antes que stock" y "Lo que no se hace" sigue valiendo: el banco completa, no sustituye.
+Para que las piezas no se queden sin imagen cuando no hay foto propia, las skills pueden buscar y descargar fotos con `buscar-foto.py` (junto al `SKILL.md` de `thc-estilos`). Lo de "Real antes que stock" y "Lo que no se hace" sigue valiendo: el banco completa, no sustituye. Las fuentes son Pexels (por defecto) y Pixabay; Unsplash se descartó (decisión 31).
 
 **Cuándo sí.** La pieza gana con una foto y no hay una propia que encaje: ambiente y concepto (una mesa de trabajo, una pizarra con notas, manos escribiendo, un cuaderno junto al portátil, un lugar, un detalle). Encaja con el estilo documental y con el bodegón. Se prefieren fotos sin rostro, de espaldas o solo de manos.
 
@@ -226,12 +226,10 @@ Para que las piezas no se queden sin imagen cuando no hay foto propia, las skill
 **Cómo se busca.**
 - Consulta concreta y en inglés, describiendo la escena como un documental: `hands writing on whiteboard with sticky notes`, `open notebook and laptop on wooden desk, natural light`. Sin conceptos abstractos (`innovation`, `teamwork`), que devuelven justo el stock genérico que la marca no quiere.
 - Orientación por formato: `landscape` en slides, hero y tarjetas de web; `portrait` en redes 4:5 y 9:16; `squarish` en 1:1. Se piden 6 y se elige por luz natural, color natural, encuadre limpio, sin logos ni texto legible; se mira cómo queda ya colocada en la pieza.
-- Tratamiento y composición, los de esta guía: B/N si lleva algo encima, velo verde oscuro al 78 % si lleva texto, proporción de "Layouts por formato". Se aplican con CSS sobre la imagen enlazada; la foto no se edita ni se guarda.
+- Tratamiento y composición, los de esta guía: B/N si lleva algo encima, velo verde oscuro al 78 % si lleva texto, proporción de "Layouts por formato". Se aplican con CSS sobre la imagen guardada.
 
-**Condiciones de Unsplash.**
-- La imagen se enlaza directamente con la `url` que devuelve el script (conserva el `ixid`); no se descarga ni se aloja.
-- Al dejar una foto en la pieza se llama a `buscar-foto.py registrar` con su campo `descarga`. Es solo un contador.
-- La pieza lleva el crédito (`Foto de NOMBRE en Unsplash`, con enlaces al autor y a Unsplash): en web, en el pie; en slides, en la slide final o en las notas; en carruseles, en el texto del post; en email, en el pie.
-- Modo demo: 50 peticiones por hora.
+**Descarga y crédito.**
+- La foto elegida se descarga con `buscar-foto.py descargar` a la carpeta de assets de la pieza (el archivo, no un enlace a la biblioteca: Pixabay no permite el hotlinking permanente y así la pieza se exporta sin red). El script apunta autor, URL, licencia y fecha en `ORIGEN.md`, junto al archivo.
+- La pieza lleva el crédito (`Foto de NOMBRE en Pexels`, con un enlace visible a la biblioteca; Pexels lo exige y Pixabay pide indicar de dónde salen): en web, en el pie; en slides, en la slide final o en las notas; en carruseles, en el texto del post; en email, en el pie.
 
-**La clave.** El script necesita `UNSPLASH_ACCESS_KEY`, una Access Key gratuita de una app creada en `unsplash.com/developers`. La aporta quien usa la skill; no va en el repo ni en el código de la pieza. Sin clave, o sin acceso a la red (las skills en claude.ai pueden tener la red restringida), se sigue sin foto como antes y se dice al entregar qué fotos faltan y por qué.
+**Las claves.** Cada biblioteca da una clave gratuita: `PEXELS_API_KEY` (pexels.com/api) y `PIXABAY_KEY` (pixabay.com/api/docs). Las aporta quien usa la skill, como variables de entorno; no van en el repo, ni en un archivo que se suba, ni en el código de la pieza. Sin clave, o sin acceso a la red (las skills en claude.ai pueden tener la red restringida), se sigue sin foto como antes y se dice al entregar qué fotos faltan y por qué.
