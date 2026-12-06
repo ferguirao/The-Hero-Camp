@@ -37,12 +37,6 @@ Pendiente: no hay todavía un carrusel dado por perfecto. Mientras tanto, `carru
 - **El material de la charla no se copia.** Las fotos, capturas y logos de terceros de la charla Voltron son de esa charla. Lo que se juzga es si la pieza nueva usa recursos con la misma intención y el mismo acabado.
 - **El contenido de temporada o sin terminar de las capturas no cuenta**: la franja de Halloween y el texto "[PENDIENTE: criterios de «no es para ti»…]" de la página de curso son contenido de ese momento, no diseño.
 
-## Por decidir
+## Defecto conocido del listón
 
-Donde el listón y la guía no dicen lo mismo, hay que decidir cuál manda antes de juzgar con ese punto:
-
-| Punto | El listón | La guía |
-| --- | --- | --- |
-| **Texto girado** | En la página de curso van giradas las etiquetas de empresa de los formadores y la pegatina "Descuento últimas plazas" | `decisiones.md`, punto 16: ningún texto se gira, y la comprobación A9 de la rúbrica lo exige |
-
-Mientras no se decida, A9 no se aplica a pegatinas y etiquetas de web.
+En la página de curso van giradas las etiquetas de empresa de los formadores y la pegatina "Descuento últimas plazas". Es lo único de la web que no se da por bueno: manda `decisiones.md`, punto 16 (ningún texto se gira). Al juzgar, no se imita y la comprobación A9 se aplica entera.
