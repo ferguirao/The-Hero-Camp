@@ -6,7 +6,7 @@ Junta en un solo PDF el diseño vigente, tal como está en este repositorio:
 - las láminas de ejemplos/ (sus HTML de ejemplos/fuente/), en vectorial.
 
 Uso, desde la raíz del repo (necesita Node con Playwright y pypdf):
-    python3 -I marca/ejemplos/fuente/generar*.py   # si cambiaste tokens o láminas
+    # si cambiaste tokens o láminas, antes rehaz las láminas (marca/ejemplos/README.md)
     python3 -I marca/referencia/fuente/generar.py
 """
 import json

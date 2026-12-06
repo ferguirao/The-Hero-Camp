@@ -1,0 +1,45 @@
+# The Hero Camp · guía para agentes
+
+Este repositorio es la **fuente de verdad de la marca de The Hero Camp** y el hub de skills que la aplican. Todo el contenido va en español.
+
+## Qué es fuente de verdad
+
+- **`marca/`** manda sobre cualquier otro material: colores, tipografía, logos, ilustraciones, iconos, fotos y reglas. Si una captura, un PDF antiguo (por ejemplo, el Figma "THC - Website") o el tema de Slidev de Course-Builder dicen otra cosa, gana `marca/`.
+- Punto de entrada: [`marca/DESIGN.md`](marca/DESIGN.md). Detalle en `marca/guia/`; decisiones cerradas en `marca/guia/decisiones.md` (no se vuelven a preguntar).
+- Valores para código: `marca/tokens/tokens.css` y `tokens.json`. Componentes web: `marca/tokens/componentes-web.css`.
+
+## Qué se genera (no lo edites a mano)
+
+| Archivo | Se genera desde | Con |
+| --- | --- | --- |
+| Bloques `>>> marca: … <<< marca` de `plugins/*/skills/*/plantillas/*.html` | `marca/` | `python3 scripts/sincronizar-plantillas.py` |
+| `marca/ejemplos/*.png`, `marca/ilustraciones/_hoja-linea.png`, `marca/iconos/_hoja.png` | `marca/ejemplos/fuente/*.html` | scripts de `marca/ejemplos/fuente/` (ver `marca/ejemplos/README.md`) |
+| `marca/referencia/THC-Referencia-Marca.pdf` | tokens, logos, ilustraciones y láminas | `python3 -I marca/referencia/fuente/generar.py` |
+| `dist/*.zip` | `marca/` y `plugins/*/skills/*` | `./empaquetar.sh` (también sincroniza las plantillas) |
+
+Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf`.
+
+## Dónde tocar cada cosa
+
+| Quiero cambiar… | Toca | Después |
+| --- | --- | --- |
+| Un color, tamaño o espaciado | `marca/tokens/` y la sección de `marca/guia/` (y la tabla de `DESIGN.md` si sale ahí) | Láminas, PDF y `./empaquetar.sh` |
+| Una regla de uso | `marca/guia/<tema>.md` y su resumen en `DESIGN.md`; si cierra una duda, `decisiones.md` | `./empaquetar.sh` |
+| Un logo, garabato o icono | `marca/logos/`, `marca/ilustraciones/` (+ `indice.json`), `marca/iconos/` (+ `indice.json`) | Láminas si salen en ellas, `./empaquetar.sh` |
+| Cómo se aplica la marca a cualquier pieza | `marca/skills/thc-estilos/SKILL.md` | `./empaquetar.sh` |
+| Una skill de formato (web, presentaciones, carrusel) | `plugins/comunicacion/skills/<skill>/` | `./empaquetar.sh` |
+| Una skill nueva | ver "Añadir una skill" en el [README](README.md) | `./empaquetar.sh` y `marketplace.json` si es un plugin nuevo |
+
+## Reglas
+
+- **Ningún valor de marca fuera de `marca/`.** Las skills de `plugins/` no llevan hex ni tamaños propios: remiten a `thc-estilos` y a `marca/`. Las plantillas HTML los reciben por los bloques sincronizados.
+- **`dist/` va en el mismo commit que el cambio que lo provoca.** Comprueba antes de cerrar: `python3 scripts/sincronizar-plantillas.py --check`.
+- **Versión**: si cambia algo que llega a quien usa los plugins, sube la versión en `marca/.claude-plugin/plugin.json` y `plugins/<area>/.claude-plugin/plugin.json` (hoy van a la par).
+- **No muevas carpetas** de `marca/` ni de `plugins/`: las rutas las usan `empaquetar.sh`, `sincronizar-plantillas.py`, los generadores, `marketplace.json` y los `SKILL.md`. Si hace falta, propónlo antes.
+- **No inventes recursos**: si falta un SVG, una foto o una licencia, márcalo como pendiente en `decisiones.md` o en el README de la carpeta.
+- Las slides de formación no viven aquí: se hacen con el tema Slidev de `ferguirao/Course-Builder` (`slides/tema/`), que debe alinearse con `marca/`.
+
+## Límites
+
+- No hagas push a `main` ni merge sin autorización de Fer. Trabaja en una rama y abre un PR.
+- Quien tenga las skills subidas en claude.ai debe volver a subir el `.zip` que cambie: dilo en el PR.
