@@ -1,6 +1,6 @@
 # 10. Iconografía
 
-> Fuente de verdad: este repositorio. Librería: **Phosphor** (decisión de Fer, 6 dic 2026), en lugar de Material Symbols, que se ve ya en todas partes. Iconos outlined, de trazo fino y solo para función.
+> Librería: Phosphor Icons (MIT), peso light, en `iconos/`.
 > Láminas: `ejemplos/iconografia.png` (uso) e `iconos/_hoja.png` (subconjunto de marca).
 
 Los iconos aportan la estructura y el rigor que se espera de expertos en producto digital. Como DM Sans, garantizan una ejecución limpia, y son el lienzo sobre el que destacan los garabatos: **los iconos aseguran que el sistema funcione; los garabatos, que la marca emocione.**

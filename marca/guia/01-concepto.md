@@ -1,6 +1,6 @@
 # 1. Concepto
 
-> Fuente de verdad: este repositorio. Lámina de referencia: `referencia/THC-Referencia-Marca.pdf`.
+> Lámina de referencia: `referencia/THC-Referencia-Marca.pdf`.
 
 ## Mismo ADN, nueva energía
 

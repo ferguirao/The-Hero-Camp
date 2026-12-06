@@ -1,6 +1,6 @@
 # 3. Tipografía
 
-> Fuente de verdad: este repositorio. Archivos en `fuentes/`.
+> Archivos en `fuentes/`.
 
 La combinación busca aportar criterio, reforzar la profesionalidad y equilibrar lo técnico con lo humano.
 

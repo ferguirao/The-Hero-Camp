@@ -1,6 +1,6 @@
 # 7. Logo
 
-> Fuente de verdad: este repositorio. Archivos en `logos/`. Lámina: `ejemplos/logo.png`.
+> Archivos en `logos/`. Lámina: `ejemplos/logo.png`.
 
 ![Versiones, color por fondo, zona libre, tamaños y usos incorrectos](../ejemplos/logo.png)
 

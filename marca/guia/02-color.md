@@ -1,6 +1,6 @@
 # 2. Color
 
-> Fuente de verdad: este repositorio. Tokens en `tokens/tokens.css` y `tokens/tokens.json`.
+> Tokens en `tokens/tokens.css` y `tokens/tokens.json`.
 
 Partimos del verde lima de siempre, pero más cómodo, más legible y más flexible; lo acompañan colores más cálidos y contemporáneos que aportan solidez. Los acentos dan el contraste y el dinamismo.
 

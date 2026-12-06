@@ -1,6 +1,6 @@
 # 8. Ilustraciones y garabatos
 
-> Fuente de verdad: este repositorio. Librería en `ilustraciones/` (la misma que usa Course-Builder en `compartido/marca/ilustraciones`).
+> Librería en `ilustraciones/`, con `indice.json`.
 
 Reflejamos el rastro del pensamiento creativo y la impronta humana que transforma la estrategia en impacto real. Los garabatos son la parte "manos manchadas" de la marca: **acompañan o señalan; nunca dominan**.
 

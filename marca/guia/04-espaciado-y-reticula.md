@@ -1,6 +1,6 @@
 # 4. Espaciado y retícula
 
-> Esta escala está decidida (`decisiones.md`, punto 4) y es coherente con la web y con las láminas de `ejemplos/`. Tokens `--espacio-*` en `tokens/tokens.css`.
+> Tokens `--espacio-*` en `tokens/tokens.css`.
 
 ## Escala
 

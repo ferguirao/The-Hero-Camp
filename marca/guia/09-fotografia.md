@@ -1,6 +1,6 @@
 # 9. Fotografía
 
-> Fuente de verdad: este repositorio. Estilos, tratamientos con valores, encuadre, layouts y medidas por formato están decididos (`decisiones.md`, puntos 10 y 21–26). Láminas: `ejemplos/fotografia-tratamiento.png`, `ejemplos/imagenes-en-composicion.png` y `ejemplos/fotografia-layouts.png`.
+> Fotos de ejemplo en `fotografia/`.
 
 Capturamos la verdad del proceso y el factor humano que impulsa cada decisión de producto.
 

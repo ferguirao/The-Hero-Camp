@@ -1,10 +1,10 @@
 # The Hero Camp · DESIGN.md
 
-Punto de entrada de la marca de The Hero Camp. Sirve para cualquier pieza (web, slide, post, documento, email, vídeo). Si vas a crear algo con la marca, lee esta página entera; baja a `guia/` cuando necesites el detalle.
+Esta es la guía de la marca de The Hero Camp y el punto de partida para crear cualquier pieza con ella: web, slide, post, documento, email o vídeo. Lee esta página entera y baja a `guia/` cuando necesites el detalle.
 
-**Antes de crear nada, mira las láminas de [`ejemplos/`](ejemplos/README.md)**: combinaciones por fondo, jerarquía tipográfica, sí y no, y una secuencia completa. Allí también está qué página del Figma mirar para cada tipo de pieza.
+**Antes de crear nada, mira las láminas de [`ejemplos/`](ejemplos/README.md)**: combinaciones por fondo, jerarquía tipográfica, fotografía, iconos, ilustraciones, logo, elementos web, sí y no, y una secuencia completa. Los valores exactos están en `tokens/` y los archivos en `logos/`, `ilustraciones/`, `iconos/`, `fuentes/` y `fotografia/`. Todo junto, en un PDF: [`referencia/THC-Referencia-Marca.pdf`](referencia/THC-Referencia-Marca.pdf).
 
-Fuente de verdad: el Figma del rebranding "THC - Website" (copias en `referencias/`). Lo que el Figma no resuelve lo decide esta guía, y está cerrado: `guia/decisiones.md`.
+**La fuente de verdad es este repositorio.** Si una captura, un PDF o un diseño anterior dice otra cosa, manda lo que está aquí. Las decisiones están cerradas en `guia/decisiones.md`.
 
 ## Esencia
 
@@ -30,7 +30,7 @@ Proporción: blanco ≈ verde oscuro (30 % cada uno) > verde claro (23 %) > lima
 
 - **DM Sans** para todo. Pesos 400, 600 y 700.
 - **Permanent Marker** solo para acentos y siempre en MAYÚSCULAS: ≤ 30 caracteres, ≤ 20 % de la superficie, una vez por bloque, siempre recto (ningún texto se gira).
-- Escala del Figma, web en escritorio (×2 en slides 1920, ×2,25 en redes 1080): Display 80/600 (portadas) · H1 66/600 · H2 40/400 · H3 32/600 · H4 24/600 · H5 20/600 · H6 16/600 mayúsculas · Body 18/16/14/12 · Botón 16/14 en 700 · Overline 18. En móvil (≤ 760 px) solo bajan los titulares: Display 44 · H1 40 · H2 32 · H3 26 · H4 22 · H5 18 · H6 14.
+- Escala, web en escritorio (×2 en slides 1920, ×2,25 en redes 1080): Display 80/600 (portadas) · H1 66/600 · H2 40/400 · H3 32/600 · H4 24/600 · H5 20/600 · H6 16/600 mayúsculas · Body 18/16/14/12 · Botón 16/14 en 700 · Overline 18. En móvil (≤ 760 px) solo bajan los titulares: Display 44 · H1 40 · H2 32 · H3 26 · H4 22 · H5 18 · H6 14.
 - Titulares en minúscula normal, una expresión destacada.
 - Interletrado e interlineado por nivel (en em y sin unidad, valen en cualquier formato). Editorial (slides, documentos) / expresivo (web, redes): H1 −0.02em·1.1 / −0.04em·1.05 · H2 −0.02em·1.15 / −0.04em·1.1 · H3 −0.01em·1.2 / −0.03em·1.15 · display de portada −0.03em·1.05 / −0.045em·1.02. En los dos: cuerpo a 0 con 1.5 (1.35 si va a 30–40 px en slides o redes), etiquetas en mayúsculas +0.06em (+0.08em a 12 px), Permanent Marker a 0 (nunca negativo) con 1.1, cifras grandes con interlineado 1.
 → [guia/03-tipografia.md](guia/03-tipografia.md)
@@ -66,7 +66,7 @@ Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios 
 - [ ] Como mucho un garabato o una ilustración de línea por pieza, elegido por significado y sin tapar texto.
 - [ ] Fotos reales y con permiso; iconos solo Phosphor light, sueltos y en el color del texto.
 - [ ] Un solo registro (expresivo o editorial).
-- [ ] Comparada con la lámina o la referencia del Figma que le toca (`ejemplos/README.md`).
+- [ ] Comparada con la lámina que le toca (`ejemplos/README.md`).
 
 ## Qué hay en esta carpeta
 
@@ -82,7 +82,7 @@ marca/
   iconos/light|regular      subconjunto de iconos Phosphor con indice.json y licencia MIT
   fotografia/               fotos de ejemplo para los patrones de imagen
   ejemplos/                 láminas hechas con los tokens (qué va con qué) y su fuente
-  referencias/              páginas del Figma del rebranding
+  referencia/               PDF de referencia con todas las láminas y su generador
   skills/thc-estilos/       skill para que Claude aplique esta guía a cualquier pieza
   .claude-plugin/           esta carpeta es también el plugin "marca"
 ```
@@ -91,15 +91,15 @@ marca/
 
 | Carpeta | Viene de |
 | --- | --- |
-| `logos/svg/logo-apilado-*` | Skill `thc-marca` (retirada; estaba en `plugins/comunicacion`), mismos vectores que el Figma |
+| `logos/svg/logo-apilado-*` | Skill `thc-marca` (retirada; estaba en `plugins/comunicacion`), mismos vectores que la web |
 | `logos/svg/logo-horizontal-*`, `logo-simbolo-arriba-*`, `*-bicolor-*` | Reconstruidos con las letras del apilado sobre los PNG de Course-Builder (ver `guia/07-logo.md`) |
 | `logos/svg/simbolo-*` | Web, `src/components/BrandMark.astro` |
 | `logos/png/` | Course-Builder, `compartido/marca/logo/` |
-| `ilustraciones/` | Course-Builder, `compartido/marca/ilustraciones/` (extraídas del Figma "Recursos visuales") |
-| `ilustraciones/linea/`, `ilustraciones/contorno/` | Extraídas en vector del PDF "THC - Website" (págs. 49-56, 62-71, 81); la persona, trazada del JPEG del PDF (págs. 82-90) |
+| `ilustraciones/` | Course-Builder, `compartido/marca/ilustraciones/` |
+| `ilustraciones/linea/`, `ilustraciones/contorno/` | Vectores del diseño de marca; la persona es un trazado provisional de un JPEG (ver `guia/08-ilustraciones.md`) |
 | `iconos/` | Phosphor Icons 2.1 (`@phosphor-icons/core`, MIT), renombrados en español |
 | `fuentes/web/` | Web, `public/assets/*.woff2` |
 | `fuentes/escritorio/` y licencias | Repositorio de Google Fonts |
-| `referencias/` | PDF "THC - Website" exportado del Figma |
+| `referencia/` | Generado con `referencia/fuente/generar.py` a partir de los tokens, los logos, las ilustraciones y las láminas de `ejemplos/` |
 | `fotografia/` | Web, `public/assets/` (fotos y retratos del equipo) |
 | `tokens/componentes-web.css` | Web, `public/styles.css`, `interactions.css`, `refinements.css`, `forms-access.css`, pasados a los tokens |

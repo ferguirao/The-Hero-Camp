@@ -1,6 +1,6 @@
 # 5. Formatos y layouts
 
-> Fuente de verdad: este repositorio. Los tamaños por formato son la escala de `03-tipografia.md` multiplicada por un factor por formato (`decisiones.md`). Láminas: `ejemplos/secuencia.png` y `referencia/THC-Referencia-Marca.pdf`.
+> Ejemplos de cada layout: `ejemplos/secuencia.png` y `referencia/THC-Referencia-Marca.pdf`.
 
 Esta guía no depende del soporte: los mismos layouts sirven para una slide, un post, una cabecera web o la portada de un PDF. Cambia el lienzo; la lógica es la misma.
 
