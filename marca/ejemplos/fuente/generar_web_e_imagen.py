@@ -151,7 +151,7 @@ css6 = '''
 .s-hover .thc-flecha{transform:translate(2px,-2px)}
 .s-activo{transform:translate(3px,3px);box-shadow:none!important}
 .s-foco{box-shadow:4px 4px 0 var(--thc-rosa)!important}
-.s-foco-campo{box-shadow:4px 4px 0 var(--thc-lima)}
+.s-foco-campo{box-shadow:4px 4px 0 var(--thc-rosa)}
 '''
 b = lambda cls, txt, arrow=True, extra='': f'<button class="thc-boton {cls}" {extra}>{txt}{" <span class=\"thc-flecha\">↗</span>" if arrow else ""}</button>'
 it = lambda inner, cap: f'<div class="it">{inner}<small>{cap}</small></div>'
@@ -180,7 +180,7 @@ body6 = f'''<div class="lamina-t">Web · botones, formularios, navegación y con
 <div class="blk"><h3>Formularios</h3>
 <div class="cols">
 <div class="thc-campo"><label class="thc-etiqueta">Nombre</label><input class="thc-entrada" placeholder="Cómo te llamas"><span class="thc-ayuda">Etiqueta siempre visible, encima</span></div>
-<div class="thc-campo"><label class="thc-etiqueta">Email de empresa</label><input class="thc-entrada s-foco-campo" value="ana@empresa.com"><span class="thc-ayuda">Foco: sombra sólida lima</span></div>
+<div class="thc-campo"><label class="thc-etiqueta">Email de empresa</label><input class="thc-entrada s-foco-campo" value="ana@empresa.com"><span class="thc-ayuda">Foco: sombra sólida rosa</span></div>
 <div class="thc-campo thc-campo--error"><label class="thc-etiqueta">Teléfono</label><input class="thc-entrada" value="6123"><span class="thc-error">Faltan cifras: son 9 números</span></div>
 <div class="thc-campo"><label class="thc-etiqueta">Empresa</label><input class="thc-entrada" disabled value="Rellenado desde tu cuenta"><span class="thc-ayuda">Deshabilitado</span></div>
 <div class="thc-campo"><label class="thc-etiqueta">Programa</label><select class="thc-selector"><option>Product Management</option></select></div>

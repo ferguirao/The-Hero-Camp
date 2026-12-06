@@ -1,0 +1,367 @@
+{
+ "libreria": "Phosphor Icons 2.1",
+ "licencia": "MIT",
+ "origen": "@phosphor-icons/core 2.1.1",
+ "grupos": [
+  {
+   "grupo": "Formación",
+   "iconos": [
+    {
+     "nombre": "formacion",
+     "phosphor": "graduation-cap"
+    },
+    {
+     "nombre": "clase",
+     "phosphor": "chalkboard-teacher"
+    },
+    {
+     "nombre": "alumno",
+     "phosphor": "student"
+    },
+    {
+     "nombre": "libro",
+     "phosphor": "book-open"
+    },
+    {
+     "nombre": "cuaderno",
+     "phosphor": "notebook"
+    },
+    {
+     "nombre": "certificado",
+     "phosphor": "certificate"
+    },
+    {
+     "nombre": "examen",
+     "phosphor": "exam"
+    },
+    {
+     "nombre": "presentacion",
+     "phosphor": "presentation-chart"
+    },
+    {
+     "nombre": "idea",
+     "phosphor": "lightbulb"
+    },
+    {
+     "nombre": "ejercicio",
+     "phosphor": "pencil-simple-line"
+    },
+    {
+     "nombre": "video",
+     "phosphor": "video-camera"
+    },
+    {
+     "nombre": "portatil",
+     "phosphor": "laptop"
+    }
+   ]
+  },
+  {
+   "grupo": "Personas",
+   "iconos": [
+    {
+     "nombre": "persona",
+     "phosphor": "user"
+    },
+    {
+     "nombre": "grupo",
+     "phosphor": "users-three"
+    },
+    {
+     "nombre": "perfil",
+     "phosphor": "user-circle"
+    },
+    {
+     "nombre": "ponente",
+     "phosphor": "microphone-stage"
+    },
+    {
+     "nombre": "acuerdo",
+     "phosphor": "handshake"
+    },
+    {
+     "nombre": "conversacion",
+     "phosphor": "chat-circle"
+    },
+    {
+     "nombre": "conversaciones",
+     "phosphor": "chats-circle"
+    },
+    {
+     "nombre": "empresa",
+     "phosphor": "buildings"
+    }
+   ]
+  },
+  {
+   "grupo": "Tiempo y lugar",
+   "iconos": [
+    {
+     "nombre": "calendario",
+     "phosphor": "calendar-blank"
+    },
+    {
+     "nombre": "fecha-confirmada",
+     "phosphor": "calendar-check"
+    },
+    {
+     "nombre": "duracion",
+     "phosphor": "clock"
+    },
+    {
+     "nombre": "plazo",
+     "phosphor": "hourglass-medium"
+    },
+    {
+     "nombre": "ubicacion",
+     "phosphor": "map-pin"
+    },
+    {
+     "nombre": "online",
+     "phosphor": "globe-simple"
+    },
+    {
+     "nombre": "sesion-online",
+     "phosphor": "monitor-play"
+    }
+   ]
+  },
+  {
+   "grupo": "Producto e IA",
+   "iconos": [
+    {
+     "nombre": "objetivo",
+     "phosphor": "target"
+    },
+    {
+     "nombre": "lanzamiento",
+     "phosphor": "rocket-launch"
+    },
+    {
+     "nombre": "crecimiento",
+     "phosphor": "chart-line-up"
+    },
+    {
+     "nombre": "hoja-de-ruta",
+     "phosphor": "path"
+    },
+    {
+     "nombre": "hito",
+     "phosphor": "flag"
+    },
+    {
+     "nombre": "brujula",
+     "phosphor": "compass"
+    },
+    {
+     "nombre": "pieza",
+     "phosphor": "puzzle-piece"
+    },
+    {
+     "nombre": "kanban",
+     "phosphor": "kanban"
+    },
+    {
+     "nombre": "ia",
+     "phosphor": "sparkle"
+    },
+    {
+     "nombre": "agente",
+     "phosphor": "robot"
+    },
+    {
+     "nombre": "codigo",
+     "phosphor": "code"
+    },
+    {
+     "nombre": "flujo",
+     "phosphor": "flow-arrow"
+    }
+   ]
+  },
+  {
+   "grupo": "Estado",
+   "iconos": [
+    {
+     "nombre": "check",
+     "phosphor": "check"
+    },
+    {
+     "nombre": "check-circulo",
+     "phosphor": "check-circle"
+    },
+    {
+     "nombre": "cerrar",
+     "phosphor": "x"
+    },
+    {
+     "nombre": "error",
+     "phosphor": "x-circle"
+    },
+    {
+     "nombre": "aviso",
+     "phosphor": "warning-circle"
+    },
+    {
+     "nombre": "info",
+     "phosphor": "info"
+    },
+    {
+     "nombre": "pregunta",
+     "phosphor": "question"
+    },
+    {
+     "nombre": "mas",
+     "phosphor": "plus"
+    },
+    {
+     "nombre": "menos",
+     "phosphor": "minus"
+    }
+   ]
+  },
+  {
+   "grupo": "Flechas",
+   "iconos": [
+    {
+     "nombre": "flecha-derecha",
+     "phosphor": "arrow-right"
+    },
+    {
+     "nombre": "flecha-izquierda",
+     "phosphor": "arrow-left"
+    },
+    {
+     "nombre": "flecha-arriba",
+     "phosphor": "arrow-up"
+    },
+    {
+     "nombre": "flecha-abajo",
+     "phosphor": "arrow-down"
+    },
+    {
+     "nombre": "flecha-diagonal",
+     "phosphor": "arrow-up-right"
+    },
+    {
+     "nombre": "enlace-externo",
+     "phosphor": "arrow-square-out"
+    },
+    {
+     "nombre": "angulo-derecha",
+     "phosphor": "caret-right"
+    },
+    {
+     "nombre": "angulo-izquierda",
+     "phosphor": "caret-left"
+    },
+    {
+     "nombre": "angulo-abajo",
+     "phosphor": "caret-down"
+    },
+    {
+     "nombre": "descargar",
+     "phosphor": "download-simple"
+    }
+   ]
+  },
+  {
+   "grupo": "Interfaz",
+   "iconos": [
+    {
+     "nombre": "buscar",
+     "phosphor": "magnifying-glass"
+    },
+    {
+     "nombre": "menu",
+     "phosphor": "list"
+    },
+    {
+     "nombre": "inicio",
+     "phosphor": "house"
+    },
+    {
+     "nombre": "ajustes",
+     "phosphor": "gear-six"
+    },
+    {
+     "nombre": "email",
+     "phosphor": "envelope-simple"
+    },
+    {
+     "nombre": "telefono",
+     "phosphor": "phone"
+    },
+    {
+     "nombre": "compartir",
+     "phosphor": "share-network"
+    },
+    {
+     "nombre": "enlace",
+     "phosphor": "link-simple"
+    },
+    {
+     "nombre": "entrar",
+     "phosphor": "sign-in"
+    },
+    {
+     "nombre": "salir",
+     "phosphor": "sign-out"
+    },
+    {
+     "nombre": "favorito",
+     "phosphor": "star"
+    },
+    {
+     "nombre": "me-gusta",
+     "phosphor": "heart"
+    },
+    {
+     "nombre": "mas-opciones",
+     "phosphor": "dots-three"
+    },
+    {
+     "nombre": "filtro",
+     "phosphor": "funnel"
+    },
+    {
+     "nombre": "reproducir",
+     "phosphor": "play"
+    },
+    {
+     "nombre": "privado",
+     "phosphor": "lock-simple"
+    }
+   ]
+  },
+  {
+   "grupo": "Redes",
+   "iconos": [
+    {
+     "nombre": "linkedin",
+     "phosphor": "linkedin-logo"
+    },
+    {
+     "nombre": "instagram",
+     "phosphor": "instagram-logo"
+    },
+    {
+     "nombre": "youtube",
+     "phosphor": "youtube-logo"
+    },
+    {
+     "nombre": "whatsapp",
+     "phosphor": "whatsapp-logo"
+    },
+    {
+     "nombre": "x",
+     "phosphor": "x-logo"
+    },
+    {
+     "nombre": "spotify",
+     "phosphor": "spotify-logo"
+    }
+   ]
+  }
+ ]
+}

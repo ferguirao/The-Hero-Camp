@@ -1,6 +1,6 @@
 # 4. Espaciado y retícula
 
-> El Figma no fija espaciados. Esta escala es **propuesta**, coherente con la web y con las piezas del Figma. Tokens `--espacio-*` en `tokens/tokens.css`.
+> El Figma no fija espaciados. Esta escala está decidida (`decisiones.md`, punto 4), coherente con la web y con las piezas del Figma. Tokens `--espacio-*` en `tokens/tokens.css`.
 
 ## Escala
 

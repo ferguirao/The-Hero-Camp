@@ -44,7 +44,7 @@ El tema de Slidev todavía tiene valores propios que la marca no admite (kickers
 - **Cajas de dato**: el problema o el "antes" sobre gris sutil (con un manuscrito rosa si hace falta marcarlo), la solución sobre verde claro. Sin rosas claros ni otros colores fuera de la paleta.
 - **Separadores** con un garabato de la librería de la marca (`ilustraciones/indice.json`) elegido por significado, en un color de marca.
 - **Fotos personales del equipo** como polaroid pegada al tablón: marco blanco, cinta amarilla, recta, y el logo de la empresa como pegatina redonda.
-- **Cierre:** foto a sangre en B/N con velo verde oscuro al 70–85 % (sin degradados) y el texto en blanco encima.
+- **Cierre:** foto a sangre en B/N con velo verde oscuro al 78 % (70–85 %, sin degradados) y el texto en blanco encima.
 - **Logos reales siempre** (SVG oficial o icono de la app), no nombres escritos. Nada de fotos de personajes públicos descargadas de la web.
 
 **Cómo se ven** (de `diseno-elegante.md`):
@@ -63,7 +63,7 @@ Para piezas sueltas que no salen de Slidev (una imagen suelta, una slide en Goog
 
 | Tipo | Cómo es |
 | --- | --- |
-| Portada | Fondo blanco o verde oscuro. Logo apilado arriba a la derecha (verde oscuro sobre blanco, lima o blanco sobre oscuro). Abajo a la izquierda, frase manuscrita ("SESIÓN ESTRATÉGICA:") y debajo el título en DM Sans 600, 110–130 px, en una o dos líneas. Un garabato de flecha lima de la librería. |
+| Portada | Fondo blanco o verde oscuro. Logo apilado arriba a la derecha (bicolor o verde oscuro sobre blanco; bicolor, lima o blanco sobre verde oscuro: `guia/07-logo.md`). Abajo a la izquierda, frase manuscrita ("SESIÓN ESTRATÉGICA:") y debajo el título en DM Sans 600 con el tamaño Display o H1 de la columna de slides de `guia/03-tipografia.md`, en una o dos líneas. Un garabato de flecha lima de la librería. |
 | Sección | Fondo lima o verde oscuro (rosa, una vez por serie). Número y nombre de sección abajo a la izquierda, grande. Un garabato grande de la librería en la mitad derecha, en blanco o verde oscuro. |
 | Idea | Una frase grande centrada, 90–110 px en 400, en verde oscuro sobre blanco o en blanco sobre verde oscuro. Una expresión en 700 (en lima sobre oscuro, con subrayado lima sobre claro). Nada más. |
 | Contenido | Titular H2 arriba a la izquierda, 72 px en 400 con la expresión clave en 700. Debajo, el esquema o la imagen que lo explica. Si hay texto, como mucho tres bloques cortos. |
@@ -76,7 +76,7 @@ Reglas:
 - Una idea por slide. Si un slide necesita más de tres bloques de texto, son dos slides.
 - La frase manuscrita es Permanent Marker en MAYÚSCULAS y va encima del titular, nunca sola.
 - Alterna fondos (blanco manda; verde oscuro para abrir, cerrar y los momentos clave; lima en separadores y cifras), nunca dos oscuros seguidos.
-- Las fotos siguen `guia/09-fotografia.md` de la marca (estilo y los seis patrones de composición).
+- Las fotos siguen `guia/09-fotografia.md` de la marca (estilo, tratamientos, los diez patrones de composición y sus proporciones por formato).
 - Nada de chips, badges, degradados, sombras difuminadas, textos girados ni iconos decorativos de UI.
 
 `plantillas/presentacion.html` tiene estos tipos maquetados a 1920 × 1080 solo con los tokens de la marca (lleva dentro una copia de `tokens.css`, del logo y de los garabatos; no la edites, se regenera con `scripts/sincronizar-plantillas.py`). Es un catálogo, no una secuencia: úsala solo para piezas sueltas, nunca para una presentación completa.

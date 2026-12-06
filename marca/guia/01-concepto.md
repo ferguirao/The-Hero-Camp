@@ -12,7 +12,7 @@ Dos polos que la marca tiene que sostener a la vez:
 
 | Profesionalidad y madurez | Confianza y cercanía |
 | --- | --- |
-| DM Sans, retícula limpia, mucho blanco, verde oscuro, iconos Material | Permanent Marker, garabatos, fotos reales, colores de acento |
+| DM Sans, retícula limpia, mucho blanco, verde oscuro, iconos de trazo fino | Permanent Marker, garabatos, fotos reales, colores de acento |
 | Lo que dice "sabemos de producto" | Lo que dice "somos gente como tú" |
 
 Una pieza que solo tiene el primer polo parece una consultora. Una que solo tiene el segundo parece un campamento infantil. **Toda pieza lleva los dos**, y el primero manda: la estructura es seria y el trazo humano se pone encima.
