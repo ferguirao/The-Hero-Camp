@@ -36,7 +36,7 @@ Pasa o no pasa. Todas se pueden medir sobre el HTML renderizado o la imagen; las
 | A9 | Ningún texto girado | Solo giran los garabatos |
 | A10 | Garabatos, ilustraciones e iconos de la librería | Ninguno dibujado nuevo; ilustraciones de línea sueltas, nunca enmarcadas; iconos solo del subconjunto de `marca/iconos/` |
 | A11 | Recursos que existen | Ninguna imagen rota, ningún enlace a un archivo que no está, ninguna foto de las de `marca/fotografia/` usada como foto de la pieza |
-| A12 | Huecos marcados | Lo que faltaba en el material aparece como hueco visible y sale en la lista de lo que falta al entregar |
+| A12 | Huecos marcados | Los datos, nombres y textos que faltaban aparecen como hueco visible y salen en la lista de lo que falta al entregar. Las fotos que faltan no: la composición no les reserva un hueco gris y se piden al entregar (B7) |
 | A13 | Web: un primario lima por vista | Además de Contacto en la cabecera |
 | A14 | Web: móvil | A 390 px de ancho se lee todo, los titulares bajan a la escala móvil y nada se sale |
 | A15 | Slides: nunca dos fondos oscuros seguidos | Mirando la hoja de contacto |

@@ -24,7 +24,7 @@ posicion: "center 30%"
 
 ::foto::
 <!-- Foto real de la persona o de la escena, nunca de stock. En public/img/. -->
-<img src="/img/[foto].jpg" alt="[descripción]" />
+<div class="hueco-foto">FOTO: [descripción]. Sustitúyelo por <code>&lt;img src="/img/archivo.jpg" alt="…" /&gt;</code></div>
 
 ::default::
 

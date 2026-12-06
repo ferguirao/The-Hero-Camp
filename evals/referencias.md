@@ -40,3 +40,12 @@ Pendiente: no hay todavía un carrusel dado por perfecto. Mientras tanto, `carru
 ## Defecto conocido del listón
 
 En la página de curso van giradas las etiquetas de empresa de los formadores y la pegatina "Descuento últimas plazas". Es lo único de la web que no se da por bueno: manda `decisiones.md`, punto 16 (ningún texto se gira). Al juzgar, no se imita y la comprobación A9 se aplica entera.
+
+## Por decidir: la charla Voltron frente a la guía
+
+| Punto | La charla | La guía |
+| --- | --- | --- |
+| **Borde en el registro editorial** | El elemento activo va en verde claro con borde lima de 2 px (slides 44, 46, 48, 81) | `guia/06-elementos-graficos.md`: el registro editorial va sin bordes ni sombras |
+| **Rosa claro** | Las cajas de "problema" y "consecuencia" van en rosa claro (slide 37) | `decisiones.md`, punto 12: el rosa claro está fuera de la paleta |
+
+Mientras no se decida, al juzgar presentaciones manda la charla en estos dos puntos.
