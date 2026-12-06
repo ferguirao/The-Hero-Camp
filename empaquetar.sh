@@ -13,12 +13,28 @@ for d in marca/skills/*/; do
   n=$(basename "$d")
   mkdir -p "$tmp/$n/marca"
   cp -R "$d". "$tmp/$n/"
-  (cd marca && tar cf - --exclude=skills --exclude=.claude-plugin --exclude=referencia .) | (cd "$tmp/$n/marca" && tar xf -)
-  (cd "$tmp" && zip -qr "$raiz/dist/$n.zip" "$n")
+  (cd marca && tar cf - --exclude=skills --exclude=.claude-plugin --exclude=referencia --exclude=.DS_Store --exclude=__MACOSX .) | (cd "$tmp/$n/marca" && tar xf -)
+  (cd "$tmp" && zip -qr "$raiz/dist/$n.zip" "$n" -x '*.DS_Store' '*__MACOSX*')
 done
 
 for d in plugins/*/skills/*/; do
   n=$(basename "$d")
-  (cd "$(dirname "$d")" && zip -qr "$raiz/dist/$n.zip" "$n")
+  (cd "$(dirname "$d")" && zip -qr "$raiz/dist/$n.zip" "$n" -x '*.DS_Store' '*__MACOSX*')
 done
-ls -1 dist
+
+# claude.ai rechaza un zip con rutas que lleven caracteres fuera de [A-Za-z0-9._-]
+# (corchetes, comas, espacios, acentos...). Falla si queda alguna.
+malas=0
+for z in dist/*.zip; do
+  if rutas=$(zipinfo -1 "$z" | LC_ALL=C grep -vE '^[A-Za-z0-9._/-]+$'); then
+    echo "ERROR: $z tiene rutas con caracteres no válidos:" >&2
+    echo "$rutas" | sed 's/^/  /' >&2
+    malas=1
+  fi
+  if zipinfo -1 "$z" | grep -qE '(^|/)(__MACOSX|\.DS_Store)(/|$)'; then
+    echo "ERROR: $z lleva entradas de macOS (__MACOSX o .DS_Store)" >&2
+    malas=1
+  fi
+done
+[ "$malas" -eq 0 ] || { echo "Renombra esos archivos a minúsculas, cifras, puntos y guiones." >&2; exit 1; }
+ls -lh dist | awk 'NR>1 {print $5, $9}'
