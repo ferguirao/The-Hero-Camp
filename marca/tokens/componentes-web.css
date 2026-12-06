@@ -73,7 +73,7 @@
 }
 .thc-entrada::placeholder, .thc-area::placeholder { color: var(--thc-gris-oscuro, #5C7069); }
 .thc-entrada:hover, .thc-selector:hover, .thc-area:hover { box-shadow: 3px 3px 0 var(--thc-gris-claro, #C7D1CE); }
-.thc-entrada:focus, .thc-selector:focus, .thc-area:focus { outline: none; box-shadow: 4px 4px 0 var(--thc-lima, #98DA01); }
+.thc-entrada:focus, .thc-selector:focus, .thc-area:focus { outline: none; box-shadow: 4px 4px 0 var(--cw-foco); }
 .thc-area { min-height: 120px; resize: vertical; }
 .thc-selector {
   appearance: none; padding-right: 44px; cursor: pointer;
@@ -107,7 +107,7 @@
 /* Campo con botón dentro (newsletter, buscador): el borde es de la fila
    y el botón va dentro, compacto, con su borde y su sombra */
 .thc-fila { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 0; background: var(--thc-blanco, #fff); border: var(--cw-borde); transition: box-shadow var(--cw-rapido); }
-.thc-fila:focus-within { box-shadow: 4px 4px 0 var(--thc-lima, #98DA01); }
+.thc-fila:focus-within { box-shadow: 4px 4px 0 var(--cw-foco); }
 .thc-fila .thc-entrada { border: 0; min-height: 40px; box-shadow: none; }
 .thc-fila .thc-boton { flex: none; margin-right: 4px; }
 
