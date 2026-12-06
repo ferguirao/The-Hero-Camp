@@ -76,7 +76,7 @@ Reglas:
 - Una idea por slide. Si un slide necesita más de tres bloques de texto, son dos slides.
 - La frase manuscrita es Permanent Marker en MAYÚSCULAS y va encima del titular, nunca sola.
 - Alterna fondos (blanco manda; verde oscuro para abrir, cerrar y los momentos clave; lima en separadores y cifras), nunca dos oscuros seguidos.
-- Las fotos siguen `guia/09-fotografia.md` de la marca (estilo y los seis patrones de composición).
+- Las fotos siguen `guia/09-fotografia.md` de la marca (estilo, tratamientos, los diez patrones de composición y sus proporciones por formato).
 - Nada de chips, badges, degradados, sombras difuminadas, textos girados ni iconos decorativos de UI.
 
 `plantillas/presentacion.html` tiene estos tipos maquetados a 1920 × 1080 solo con los tokens de la marca (lleva dentro una copia de `tokens.css`, del logo y de los garabatos; no la edites, se regenera con `scripts/sincronizar-plantillas.py`). Es un catálogo, no una secuencia: úsala solo para piezas sueltas, nunca para una presentación completa.
