@@ -60,98 +60,107 @@ Lo que hace que funcione:
 | Cinco preguntas finales | 86 | Lista numerada en cajas gris sutil con número en círculo verde oscuro |
 | Cierre sobrio | 88 | `class: cierre-sobrio`: «Gracias», nombre y logos separados por una línea |
 
+## Qué es imagen y qué está hecho en HTML
+
+En las hojas de contacto todo parece imagen, pero no lo es. Solo **31 de las 88 slides** llevan una foto, una captura o una ilustración en archivo. Las otras 57 están hechas con HTML y SVG: texto, tarjetas, cajas de dato, stickies, tablas y visuales dibujados (curvas, loops, journeys, árbol de usuarios, matrices, escaleras y flujos). Algunas de esas llevan además un logo real.
+
+La columna **Imagen** de la tabla «Las 88 slides» dice cuál es cuál:
+
+- **foto o captura**: necesita material de quien da la charla. Sin él, se resuelve como dice «Sin fotos» en `SKILL.md`.
+- **HTML + SVG dibujado**, **HTML + logo** y **HTML**: se pueden hacer sin ningún material, con el tema y los estilos de esta carpeta (`estilos-slides.css` tiene los componentes dibujados). El logo de una empresa real sí hay que pedirlo.
+
 ## Las 88 slides
 
-| Nº | Layout | Clase | Título (o qué es) |
-| --- | --- | --- | --- |
-| 1 | portada | portada-logos | Cómo y cuándo construir un producto de productos |
-| 2 | lado-foto | | Nací en los **80** |
-| 3 | contenido | | De programar en BASIC a los videojuegos (capturas) |
-| 4 | lado-foto | | Aquella época **me marcó para siempre** |
-| 5 | contenido | | Quién soy: foto, logos y fotos de equipo |
-| 6 | contenido | | Voltron, el protagonista (foto recortada y nota a mano) |
-| 7 | contenido | a-sangre | Foto a sangre: el niño y los leones |
-| 8 | contenido | a-sangre | Foto a sangre: los leones forman el robot |
-| 9 | contenido | p-titulo-fino | Como una estrategia **multiproducto** |
-| 10 | contenido | | Stickies + dos imágenes con flecha |
-| 11 | contenido | p-titulo-fino | La foto con etiquetas de producto (Landbot) |
-| 12 | contenido | p-titulo-fino | ¿Pero de qué **hablaremos hoy**? |
-| 13 | separador | | 1. ¿Cuándo necesitamos otro producto? |
-| 14 | foto-mensaje | | Todo tiende a la entropía |
-| 15 | contenido | p-titulo-fino | Conseguir product-market fit es muy difícil. **Perderlo, muy fácil.** |
-| 16 | contenido | p-titulo-fino | Por eso nunca podemos dejar de **mejorar cada producto** |
-| 17 | contenido | olas-ejemplos | Olas de crecimiento de Grubhub, Pinterest y Eventbrite |
-| 18 | contenido | p-titulo-fino | Hay **tres formas** de mejorar un producto existente |
-| 19 | contenido | p-titulo-fino | Pero a veces, incluso con PMF, **no somos capaces de crecer** |
-| 20 | contenido | p-titulo-fino | En Landbot crecimos rápido… **hasta que nos empezó a costar crecer** |
-| 21 | contenido | p-titulo-fino | Nuestra empresa necesita crecer más rápido, y **otros productos pueden ayudarnos** |
-| 22 | lado-foto | | En los primeros años de internet, éxitos de **un único producto** |
-| 23 | contenido | p-titulo-fino | Pero el mercado **ha madurado** |
-| 24 | contenido | p-titulo-fino claude-full | Y hoy casi todas las IPO son **multiproducto** |
-| 25 | contenido | p-titulo-fino | Y el crecimiento **se ha complicado** para muchos productos |
-| 26 | pregunta | p-pregunta | Entonces, ¿cómo podemos saber si es el momento de construir otro producto? |
-| 27 | contenido | | Cuando nuestro producto solo **no puede con la amenaza** |
-| 28 | contenido | p-titulo-fino | Es decir, cuando tiene **carencias estructurales** |
-| 29 | contenido | p-titulo-fino | Cómo identificar esas carencias (tres pasos) |
-| 30 | contenido | p-titulo-fino | Modelo de **growth loop** |
-| 31 | contenido | p-titulo-fino | Cada nuevo usuario **atrae orgánicamente** a más usuarios |
-| 32 | contenido | p-titulo-fino arriba | **Cuellos de botella** en el loop |
-| 33 | contenido | p-titulo-fino arriba | ¿Hay **margen de mejora** en el cuello de botella? |
-| 34 | mensaje | | Si los cuellos de botella tienen **margen de mejora**… |
-| 35 | contenido | p-titulo-fino | …nos centraremos en **expandir el valor del producto** |
-| 36 | contenido | solo-titulo | A esto le llamamos **«product-market-fit expansion»** |
-| 37 | lado-foto | | Miro nació como una navaja suiza |
-| 38 | contenido | p-titulo-fino | Miro expandió su **product-market-fit** sin un segundo producto |
-| 39 | contenido | p-titulo-fino | A **más países** sin construir otro producto |
-| 40 | lado-foto | | Plytix: la activación costaba ~3 meses |
-| 41 | contenido | p-titulo-fino | Importar el catálogo de Shopify **bajó la activación a minutos** |
-| 42 | separador | | 2. El segundo producto |
-| 43 | pregunta | p-pregunta | Entonces, ¿cuándo sí construir nuevos productos? |
-| 44 | contenido | p-titulo-fino | Tres casos para un **segundo producto** |
-| 45 | contenido | p-titulo-fino | Teníamos un **serio problema de Net New MRR** |
-| 46 | contenido | p-titulo-fino | Con la generación de contenido, **el precio crecía con el catálogo** |
-| 47 | contenido | p-titulo-fino | Generar contenido era un problema distinto… **y justificaba otro producto** |
-| 48 | contenido | p-titulo-fino | La oportunidad apareció **hablando con clientes** |
-| 49 | contenido | p-titulo-fino | En Landbot, la oportunidad estaba en **lo que ya sabíamos hacer** |
-| 50 | contenido | p-titulo-fino | Elegimos el soporte por WhatsApp por tener **más retención** |
-| 51 | contenido | p-titulo-fino | En resumen: **cuándo no y cuándo sí** |
-| 52 | contenido | p-titulo-fino | Si se vende por el canal que ya tenemos, **hay mucha menos incertidumbre** |
-| 53 | caso | | HubSpot |
-| 54 | pregunta | p-pregunta | El producto nuevo debe resolver otra necesidad, clara y diferenciada |
-| 55 | contenido | p-titulo-fino | Figma y Canva: el producto nuevo **completa un trabajo** |
-| 56 | pregunta | p-pregunta | ¿Y si el segundo producto funciona, pero no ayuda al primero? |
-| 57 | separador | | 3. Construir el Voltron |
-| 58 | contenido | p-titulo-fino | Los productos pueden formar un ecosistema que genera **un valor compuesto** |
-| 59 | contenido | p-titulo-fino | Notion empezó con documentos. **Después se expandió** |
-| 60 | contenido | p-titulo-fino | Con este sistema buscamos **un crecimiento compuesto** |
-| 61 | pregunta | p-pregunta | ¿Pero cómo diseñamos ese producto de productos? |
-| 62 | contenido | p-titulo-fino | 1 Empecemos por el final: **la visión y el valor del ecosistema** |
-| 63 | contenido | p-titulo-fino | En Landbot: **la visión y el valor del ecosistema** |
-| 64 | contenido | p-titulo-fino | 2 Entended **de verdad** a vuestro cliente |
-| 65 | contenido | p-titulo-fino | En Landbot: **quién interviene en cada producto** |
-| 66 | contenido | p-titulo-fino | 3 Hay que visualizar **el espacio de cada producto** |
-| 67 | contenido | p-titulo-fino | Qué papel tiene cada producto en Plytix |
-| 68 | contenido | p-titulo-fino | 4 Se puede dibujar **un loop entre productos** |
-| 69 | contenido | p-titulo-fino | 5 Los relevos entre productos son **los eslabones críticos** |
-| 70 | contenido | p-titulo-fino | Para soldar esos eslabones hay **dos estrategias** |
-| 71 | contenido | p-titulo-fino | Pasamos de vender dos productos a **un modelo self-service** |
-| 72 | contenido | p-titulo-fino | 6 Se entra por **un caso de uso simple** y se evoluciona |
-| 73 | contenido | p-titulo-fino | La escalera de crecimiento de **Miro** |
-| 74 | contenido | solo-titulo | Un caso curioso: productos que **se pueden desacoplar a propósito** |
-| 75 | caso | | Intercom: Fin |
-| 76 | mensaje | | En un sistema multiproducto, **cada producto es más fuerte gracias al sistema** |
-| 77 | separador | | 4. Lo verdaderamente difícil |
-| 78 | contenido | solo-titulo con-foto | Crear un producto… es **realmente difícil** |
-| 79 | contenido | p-titulo-fino | Canibalizar **lo que ya funcionaba** |
-| 80 | lado-foto | | Grubhub Pickup |
-| 81 | contenido | p-titulo-fino | Construir **«demasiado» a la vez** |
-| 82 | contenido | p-titulo-fino | Un producto puede tener PMF y **ser un fracaso para la empresa** |
-| 83 | mensaje | | El error en Landbot: un segundo producto desconectado del primero |
-| 84 | contenido | p-titulo-fino | A veces hay que **desmontar un producto** |
-| 85 | contenido | p-titulo-fino | Con todo esto tenemos **los ingredientes** |
-| 86 | contenido | p-titulo-fino | Cinco preguntas **antes de construir vuestro próximo producto** |
-| 87 | contenido | final-foto final-largo | Cierre en texto sobre foto con velo |
-| 88 | contenido | cierre-sobrio | Gracias |
+| Nº | Layout | Clase | Título (o qué es) | Imagen |
+| --- | --- | --- | --- | --- |
+| 1 | portada | portada-logos | Cómo y cuándo construir un producto de productos | HTML + logo |
+| 2 | lado-foto | | Nací en los **80** | foto o captura |
+| 3 | contenido | | De programar en BASIC a los videojuegos (capturas) | foto o captura |
+| 4 | lado-foto | | Aquella época **me marcó para siempre** | foto o captura |
+| 5 | contenido | | Quién soy: foto, logos y fotos de equipo | foto o captura |
+| 6 | contenido | | Voltron, el protagonista (foto recortada y nota a mano) | foto o captura |
+| 7 | contenido | a-sangre | Foto a sangre: el niño y los leones | foto o captura |
+| 8 | contenido | a-sangre | Foto a sangre: los leones forman el robot | foto o captura |
+| 9 | contenido | p-titulo-fino | Como una estrategia **multiproducto** | foto o captura |
+| 10 | contenido | | Stickies + dos imágenes con flecha | foto o captura |
+| 11 | contenido | p-titulo-fino | La foto con etiquetas de producto (Landbot) | foto o captura |
+| 12 | contenido | p-titulo-fino | ¿Pero de qué **hablaremos hoy**? | HTML |
+| 13 | separador | | 1. ¿Cuándo necesitamos otro producto? | HTML + SVG dibujado |
+| 14 | foto-mensaje | | Todo tiende a la entropía | foto o captura |
+| 15 | contenido | p-titulo-fino | Conseguir product-market fit es muy difícil. **Perderlo, muy fácil.** | foto o captura |
+| 16 | contenido | p-titulo-fino | Por eso nunca podemos dejar de **mejorar cada producto** | HTML + SVG dibujado |
+| 17 | contenido | olas-ejemplos | Olas de crecimiento de Grubhub, Pinterest y Eventbrite | foto o captura |
+| 18 | contenido | p-titulo-fino | Hay **tres formas** de mejorar un producto existente | HTML + SVG dibujado |
+| 19 | contenido | p-titulo-fino | Pero a veces, incluso con PMF, **no somos capaces de crecer** | HTML + SVG dibujado |
+| 20 | contenido | p-titulo-fino | En Landbot crecimos rápido… **hasta que nos empezó a costar crecer** | foto o captura |
+| 21 | contenido | p-titulo-fino | Nuestra empresa necesita crecer más rápido, y **otros productos pueden ayudarnos** | HTML + SVG dibujado |
+| 22 | lado-foto | | En los primeros años de internet, éxitos de **un único producto** | foto o captura |
+| 23 | contenido | p-titulo-fino | Pero el mercado **ha madurado** | foto o captura |
+| 24 | contenido | p-titulo-fino claude-full | Y hoy casi todas las IPO son **multiproducto** | foto o captura |
+| 25 | contenido | p-titulo-fino | Y el crecimiento **se ha complicado** para muchos productos | HTML + SVG dibujado |
+| 26 | pregunta | p-pregunta | Entonces, ¿cómo podemos saber si es el momento de construir otro producto? | HTML |
+| 27 | contenido | | Cuando nuestro producto solo **no puede con la amenaza** | foto o captura |
+| 28 | contenido | p-titulo-fino | Es decir, cuando tiene **carencias estructurales** | HTML + logo |
+| 29 | contenido | p-titulo-fino | Cómo identificar esas carencias (tres pasos) | HTML |
+| 30 | contenido | p-titulo-fino | Modelo de **growth loop** | HTML + logo |
+| 31 | contenido | p-titulo-fino | Cada nuevo usuario **atrae orgánicamente** a más usuarios | HTML + logo |
+| 32 | contenido | p-titulo-fino arriba | **Cuellos de botella** en el loop | HTML + logo |
+| 33 | contenido | p-titulo-fino arriba | ¿Hay **margen de mejora** en el cuello de botella? | HTML + logo |
+| 34 | mensaje | | Si los cuellos de botella tienen **margen de mejora**… | HTML |
+| 35 | contenido | p-titulo-fino | …nos centraremos en **expandir el valor del producto** | HTML + logo |
+| 36 | contenido | solo-titulo | A esto le llamamos **«product-market-fit expansion»** | HTML |
+| 37 | lado-foto | | Miro nació como una navaja suiza | foto o captura |
+| 38 | contenido | p-titulo-fino | Miro expandió su **product-market-fit** sin un segundo producto | HTML + SVG dibujado |
+| 39 | contenido | p-titulo-fino | A **más países** sin construir otro producto | HTML + logo |
+| 40 | lado-foto | | Plytix: la activación costaba ~3 meses | HTML + logo |
+| 41 | contenido | p-titulo-fino | Importar el catálogo de Shopify **bajó la activación a minutos** | HTML + logo |
+| 42 | separador | | 2. El segundo producto | HTML + SVG dibujado |
+| 43 | pregunta | p-pregunta | Entonces, ¿cuándo sí construir nuevos productos? | HTML |
+| 44 | contenido | p-titulo-fino | Tres casos para un **segundo producto** | foto o captura |
+| 45 | contenido | p-titulo-fino | Teníamos un **serio problema de Net New MRR** | HTML + logo |
+| 46 | contenido | p-titulo-fino | Con la generación de contenido, **el precio crecía con el catálogo** | HTML + logo |
+| 47 | contenido | p-titulo-fino | Generar contenido era un problema distinto… **y justificaba otro producto** | HTML + SVG dibujado |
+| 48 | contenido | p-titulo-fino | La oportunidad apareció **hablando con clientes** | HTML + SVG dibujado |
+| 49 | contenido | p-titulo-fino | En Landbot, la oportunidad estaba en **lo que ya sabíamos hacer** | HTML + logo |
+| 50 | contenido | p-titulo-fino | Elegimos el soporte por WhatsApp por tener **más retención** | HTML + logo |
+| 51 | contenido | p-titulo-fino | En resumen: **cuándo no y cuándo sí** | HTML + SVG dibujado |
+| 52 | contenido | p-titulo-fino | Si se vende por el canal que ya tenemos, **hay mucha menos incertidumbre** | HTML |
+| 53 | caso | | HubSpot | foto o captura |
+| 54 | pregunta | p-pregunta | El producto nuevo debe resolver otra necesidad, clara y diferenciada | HTML |
+| 55 | contenido | p-titulo-fino | Figma y Canva: el producto nuevo **completa un trabajo** | foto o captura |
+| 56 | pregunta | p-pregunta | ¿Y si el segundo producto funciona, pero no ayuda al primero? | HTML |
+| 57 | separador | | 3. Construir el Voltron | HTML + SVG dibujado |
+| 58 | contenido | p-titulo-fino | Los productos pueden formar un ecosistema que genera **un valor compuesto** | HTML + SVG dibujado |
+| 59 | contenido | p-titulo-fino | Notion empezó con documentos. **Después se expandió** | foto o captura |
+| 60 | contenido | p-titulo-fino | Con este sistema buscamos **un crecimiento compuesto** | HTML + SVG dibujado |
+| 61 | pregunta | p-pregunta | ¿Pero cómo diseñamos ese producto de productos? | HTML |
+| 62 | contenido | p-titulo-fino | 1 Empecemos por el final: **la visión y el valor del ecosistema** | HTML |
+| 63 | contenido | p-titulo-fino | En Landbot: **la visión y el valor del ecosistema** | HTML + logo |
+| 64 | contenido | p-titulo-fino | 2 Entended **de verdad** a vuestro cliente | HTML + SVG dibujado |
+| 65 | contenido | p-titulo-fino | En Landbot: **quién interviene en cada producto** | HTML + logo |
+| 66 | contenido | p-titulo-fino | 3 Hay que visualizar **el espacio de cada producto** | HTML |
+| 67 | contenido | p-titulo-fino | Qué papel tiene cada producto en Plytix | HTML + logo |
+| 68 | contenido | p-titulo-fino | 4 Se puede dibujar **un loop entre productos** | HTML + SVG dibujado |
+| 69 | contenido | p-titulo-fino | 5 Los relevos entre productos son **los eslabones críticos** | HTML + SVG dibujado |
+| 70 | contenido | p-titulo-fino | Para soldar esos eslabones hay **dos estrategias** | foto o captura |
+| 71 | contenido | p-titulo-fino | Pasamos de vender dos productos a **un modelo self-service** | HTML + logo |
+| 72 | contenido | p-titulo-fino | 6 Se entra por **un caso de uso simple** y se evoluciona | HTML + SVG dibujado |
+| 73 | contenido | p-titulo-fino | La escalera de crecimiento de **Miro** | foto o captura |
+| 74 | contenido | solo-titulo | Un caso curioso: productos que **se pueden desacoplar a propósito** | HTML |
+| 75 | caso | | Intercom: Fin | foto o captura |
+| 76 | mensaje | | En un sistema multiproducto, **cada producto es más fuerte gracias al sistema** | foto o captura |
+| 77 | separador | | 4. Lo verdaderamente difícil | HTML + SVG dibujado |
+| 78 | contenido | solo-titulo con-foto | Crear un producto… es **realmente difícil** | foto o captura |
+| 79 | contenido | p-titulo-fino | Canibalizar **lo que ya funcionaba** | HTML + SVG dibujado |
+| 80 | lado-foto | | Grubhub Pickup | foto o captura |
+| 81 | contenido | p-titulo-fino | Construir **«demasiado» a la vez** | HTML + logo |
+| 82 | contenido | p-titulo-fino | Un producto puede tener PMF y **ser un fracaso para la empresa** | HTML + SVG dibujado |
+| 83 | mensaje | | El error en Landbot: un segundo producto desconectado del primero | HTML + logo |
+| 84 | contenido | p-titulo-fino | A veces hay que **desmontar un producto** | HTML + SVG dibujado |
+| 85 | contenido | p-titulo-fino | Con todo esto tenemos **los ingredientes** | HTML + SVG dibujado |
+| 86 | contenido | p-titulo-fino | Cinco preguntas **antes de construir vuestro próximo producto** | foto o captura |
+| 87 | contenido | final-foto final-largo | Cierre en texto sobre foto con velo | foto o captura |
+| 88 | contenido | cierre-sobrio | Gracias | HTML + logo |
 
 ## Lo que no se copia
 

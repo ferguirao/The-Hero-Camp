@@ -57,6 +57,7 @@ Con `guia/maquetacion.md` y `guia/diseno-elegante.md`: layouts del tema (`portad
 
 **Sin fotos.** Lo normal es que el material no traiga fotos, y la referencia se apoya mucho en ellas. Sin foto:
 
+- Muchas slides de la referencia que en las hojas parecen imagen están hechas en HTML y SVG: solo 31 de las 88 llevan foto o captura. La columna «Imagen» de la tabla de `referencia/README.md` dice cuáles se pueden copiar sin material; empieza por esas.
 - No dejes huecos grises de foto en la entrega. Una slide que pedía foto cambia de composición, y la foto se pide al entregar.
 - Persona sin retrato: el nombre como titular grande y su recorrido como visual (una línea de tiempo, una cifra de su historia), no un `lado-foto` vacío.
 - Las pausas de ritmo que en la referencia son fotos a sangre se hacen con una frase o una cifra a toda la slide sobre verde oscuro, lima o verde claro, o con una ilustración de línea grande de la marca en portada, separador o cierre.
