@@ -319,17 +319,17 @@ body { margin: 0; background: var(--fondo); color: var(--texto); font: 400 var(-
 a { color: inherit; }
 img { display: block; max-width: 100%; }
 h1, h2, h3 { margin: 0; color: var(--titular); text-wrap: balance; letter-spacing: var(--tracking-titular); }
-h1 { font-size: clamp(var(--texto-h1), 5.6vw, var(--texto-display)); font-weight: var(--peso-h1); line-height: var(--interlinea-titular); letter-spacing: -0.03em; }
-h2 { font-size: var(--texto-h2); font-weight: var(--peso-h2); line-height: 1.15; }
-h3 { font-size: var(--texto-h4); font-weight: var(--peso-h4); line-height: 1.25; }
+h1 { font-size: clamp(var(--texto-h1), 5.6vw, var(--texto-display)); font-weight: var(--peso-h1); line-height: var(--interlinea-display); letter-spacing: var(--tracking-display); }
+h2 { font-size: var(--texto-h2); font-weight: var(--peso-h2); line-height: var(--interlinea-h2); letter-spacing: var(--tracking-h2); }
+h3 { font-size: var(--texto-h4); font-weight: var(--peso-h4); line-height: var(--interlinea-h4); letter-spacing: var(--tracking-h4); }
 h1 .sub, h2 .sub { display: block; font-weight: 400; }      /* sub: mismo tamaño y color que el titular, en 400 */
 h2 b { font-weight: 700; }                                   /* la expresión destacada de un titular en 400 */
 .destacado { background: linear-gradient(transparent 62%, var(--thc-lima) 62% 92%, transparent 92%); }
 .oscuro .destacado { background: none; color: var(--thc-lima); }
 p { margin: 0; }
 .entradilla { font-size: var(--texto-body-l); max-width: 46ch; }
-.kicker { display: block; font-size: var(--texto-h6); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--texto-apoyo); }
-.manuscrito { display: block; font: 400 24px/1.2 var(--fuente-acento); /* rosa sobre claro: ≥ 24 px para 3:1 (guia/02-color.md) */ text-transform: uppercase; color: var(--manuscrito); margin-bottom: var(--espacio-3); }
+.kicker { display: block; font-size: var(--texto-h6); font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-h6); color: var(--texto-apoyo); }
+.manuscrito { display: block; font: 400 24px/var(--interlinea-acento) var(--fuente-acento); /* rosa sobre claro: ≥ 24 px para 3:1 (guia/02-color.md) */ text-transform: uppercase; color: var(--manuscrito); margin-bottom: var(--espacio-3); }
 
 .contenedor { width: min(1200px, 100% - 64px); margin-inline: auto; }
 .seccion { padding-block: var(--espacio-9); }
@@ -443,7 +443,7 @@ p { margin: 0; }
 }
 </style>
 </head>
-<body class="thc-web">
+<body class="thc-web registro-expresivo">
 
 <div class="franja-aviso">[Aviso corto: convocatoria o campaña y fecha de fin] · <a href="#">[Ver más]</a></div>
 

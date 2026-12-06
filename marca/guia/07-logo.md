@@ -32,7 +32,7 @@ En la web, el símbolo va acompañado de "The Hero / **Camp**" en DM Sans (500/7
 | Símbolo | `simbolo-{verde-oscuro,lima,blanco,currentcolor}.svg` | `simbolo-{negro,blanco}.png` |
 
 - **Usa SVG siempre que puedas.** `currentcolor` toma el color del texto donde se inserta: es el que hay que usar en HTML. Los PNG (negro y blanco) son para herramientas que no aceptan SVG.
-- **Bicolor:** símbolo lima y wordmark en verde oscuro (`bicolor-claro`, para fondos claros) o en blanco (`bicolor-oscuro`, para verde oscuro). Es como lo pinta el Figma en las portadas blancas (págs. 81-89) y verde oscuro (págs. 30, 34; `referencias/07-logo-bicolor-sobre-verde-oscuro.jpg`).
+- **Bicolor:** símbolo lima (`#98DA01`, el de la paleta; algunas láminas del Figma traen el lima antiguo `#ABF600`, que no se usa: `decisiones.md`, punto 27) y wordmark en verde oscuro (`bicolor-claro`, para fondos claros) o en blanco (`bicolor-oscuro`, para verde oscuro). Es como lo pinta el Figma en las portadas blancas (págs. 81-89) y verde oscuro (págs. 30, 34; `referencias/07-logo-bicolor-sobre-verde-oscuro.jpg`).
 - **Origen:** apilado y símbolo, vectores del Figma (iguales que los de la web). Horizontal y símbolo arriba están **reconstruidos** a partir de las letras del apilado, colocadas sobre los PNG de Course-Builder (coinciden en más de un 98 % del área); valen para cualquier uso, pero si aparece el original del Figma, se sustituyen (`decisiones.md`, "Pendiente de Figma").
 
 ## Color según el fondo
