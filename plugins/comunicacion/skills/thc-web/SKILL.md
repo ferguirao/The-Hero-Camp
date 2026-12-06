@@ -49,16 +49,17 @@ Aquí la composición sale del contenido. Las referencias siguen siendo el list�
 1. **Cuenta las ideas.** Una sección por cosa que la página tiene que decir o pedir, y ninguna más. Una cuenta atrás con un formulario es una pantalla, no una landing.
 2. **Decide qué domina.** Lo primero que se ve es lo que la página tiene que conseguir (la fecha, la cifra, la frase, el formulario), al tamaño de la escala que le corresponda: Display o H1 para lo que manda.
 3. **Elige un recurso por idea** entre los de las fichas y los componentes de la marca (ver "Cada sección, su recurso visual"), por la forma del contenido: una cantidad es una cifra grande, un proceso son pasos, una promesa es un titular con su expresión destacada, una persona es su retrato o, sin foto, su nombre como titular.
-4. **Fondo por su trabajo** (`guia/02-color.md`): blanco para leer, verde oscuro para el peso, lima para cambiar de ritmo, verde claro para la respuesta. Una página de una pantalla puede ir entera sobre verde oscuro o sobre blanco.
-5. **Cabecera y pie a la medida.** Una página de una pantalla lleva el logo y, como mucho, un enlace; no la navegación completa ni el pie de cuatro columnas.
-6. **Abre los recortes** de `referencias/secciones/` de los recursos que uses, para igualar su acabado.
-7. **Al terminar, compárala** con las láminas de la marca (`ejemplos/combinaciones-por-fondo.png`, `jerarquia-tipografica.png`, `si-y-no.png`) en escritorio y en móvil, y di al entregar qué composición has elegido y por qué.
+4. **Fondo por su trabajo** (`guia/02-color.md`): blanco para leer, verde oscuro para el peso, lima para cambiar de ritmo, verde claro para la respuesta. Aunque sea una sola pantalla, alterna fondos por bandas como la web (por ejemplo, hero blanco, la cifra en la banda lima y el formulario sobre verde claro) en lugar de ponerla entera sobre un solo color.
+5. **El trazo humano no se pierde.** Como en la web: manuscrito encima del titular, una expresión del titular subrayada en lima y, si encaja, un garabato o una ilustración de línea grande donde dice `guia/08-ilustraciones.md`. La composición ocupa el ancho (centrada o en dos columnas llenas), sin dejar media pantalla vacía en escritorio.
+6. **Cabecera y pie a la medida.** Una página de una pantalla lleva el logo y, como mucho, un enlace; no la navegación completa ni el pie de cuatro columnas.
+7. **Abre los recortes** de `referencias/secciones/` de los recursos que uses, para igualar su acabado.
+8. **Al terminar, compárala** con las láminas de la marca (`ejemplos/combinaciones-por-fondo.png`, `jerarquia-tipografica.png`, `si-y-no.png`) en escritorio y en móvil, y di al entregar qué composición has elegido y por qué.
 
 Lo que no vale en este camino: montar la landing completa para un encargo de una sola idea, ni mantener una sección de la plantilla rellenándola con cifras, testimonios o personas que no te han dado.
 
 ## Cada sección, su recurso visual
 
-Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los recursos son los de las fichas: lista de hitos con líneas, muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. En el camino A, cada sección abre con manuscrito y un titular con una expresión destacada, como en la web. En el camino B, el manuscrito va donde señala algo (uno por sección como mucho) y puede no ir.
+Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los recursos son los de las fichas: lista de hitos con líneas, muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. En el camino A, cada sección abre con manuscrito y un titular con una expresión destacada, como en la web. En el camino B también: cada bloque que se vea lleva manuscrito y titular con una expresión destacada.
 
 ## Sin foto
 
