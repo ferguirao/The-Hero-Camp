@@ -25,9 +25,10 @@ Lo que esta guía decide sin que lo diga el Figma, o donde el Figma se queda cor
 
 ## Pendiente de Figma (Fer o Jacobo)
 
-Lo único que falta no es una decisión, sino archivos que solo se pueden sacar del Figma original.
+Lo que falta no es una decisión, sino archivos o datos que solo tiene el Figma original (Fer o Jacobo).
 
 | Qué | Situación | Mientras tanto |
 | --- | --- | --- |
-| **Ilustraciones de línea en SVG** | La persona saliendo de una caja (`referencias/07-ejemplo-portada-ilustracion.jpg`) y las demás solo existen como imagen. | No se usan; en su lugar, un garabato de `ilustraciones/`. |
-| **Logo horizontal y logo con símbolo arriba en SVG** | Solo hay SVG del apilado y del símbolo; estas dos versiones están en PNG negro y blanco. | PNG, o como máscara (CSS `mask-image`) para otro color (`07-logo.md`). |
+| **Persona saliendo de la caja en SVG original** | Sol, ovillo, collar de bucles, rizo con flecha y los 9 garabatos de contorno ya están en vector (sacados del PDF). La persona solo existe como JPEG de 400 px; en `ilustraciones/linea/` hay un trazado provisional. | Se usa el trazado, solo sobre blanco o gris sutil y hasta ~1000 px de ancho (`08-ilustraciones.md`). |
+| **Origen y licencia de las ilustraciones de línea y de contorno** | El Figma cita The Doodle Library y Open Doodles, sin decir de dónde sale cada una. | Solo en piezas de THC; no se redistribuyen sueltas. |
+| **Logo horizontal y con símbolo arriba, originales** | Están reconstruidos en SVG con las letras del apilado (coinciden >98 % con los PNG). | Se usan los reconstruidos; si aparece el original del Figma, se sustituyen. |

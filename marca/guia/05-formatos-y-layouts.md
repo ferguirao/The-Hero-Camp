@@ -38,8 +38,8 @@ Para abrir algo importante (curso, sesión, campaña).
 Para lo mismo cuando la serie es clara o el contenido es más cercano.
 - Fondo blanco o verde claro (el rosa muy claro que prueba el Figma está fuera de la paleta: `decisiones.md`).
 - Título en verde oscuro abajo a la izquierda, kicker en rosa o gris oscuro.
-- Un garabato (sol, flecha) en verde oscuro o lima arriba a la derecha; o una ilustración de línea a la derecha.
-- Ejemplo: `07-ejemplo-portada-clara.jpg`, `07-ejemplo-portada-ilustracion.jpg`.
+- Un garabato (flecha) en verde oscuro o lima arriba a la derecha; o una ilustración de línea (`ilustraciones/linea/`: persona saliendo de la caja o sol a la derecha, rizo con flecha encima del kicker; `08-ilustraciones.md`).
+- Ejemplo: `07-ejemplo-portada-clara.jpg`, `07-ejemplo-portada-ilustracion.jpg`, `08-linea-*.jpg`.
 
 ### Apertura de capítulo
 Para numerar partes de algo largo.

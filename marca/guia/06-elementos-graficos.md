@@ -48,4 +48,4 @@ Recuadro a mano alrededor de un retrato o una captura, en lima o rosa, ligeramen
 
 ## Garabatos e ilustraciones
 
-En `07-ilustraciones.md`.
+En `08-ilustraciones.md` (garabatos, garabatos de contorno e ilustraciones de línea).
