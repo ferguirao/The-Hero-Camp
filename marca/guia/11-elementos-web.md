@@ -1,6 +1,6 @@
 # 11. Elementos web
 
-> Fuente: la web en producción (`the-hero-camp-website`, rama `main`: `public/styles.css`, `interactions.css`, `refinements.css`, `forms-access.css`), pasada a los tokens de la marca. El Figma no define componentes web. Lo que no estaba en la web (interruptor, avisos, migas, estados de error) se añade aquí y está decidido igual que lo demás (`decisiones.md`).
+> Fuente: la web en producción (`the-hero-camp-website`, rama `main`: `public/styles.css`, `interactions.css`, `refinements.css`, `forms-access.css`), pasada a los tokens de la marca. Lo que no estaba en la web (interruptor, avisos, migas, estados de error) se añade aquí y está decidido igual que lo demás (`decisiones.md`).
 
 Todos los elementos son del **registro expresivo** (`06-elementos-graficos.md`): borde de 2 px verde oscuro, sombra sólida desplazada y esquinas rectas. El CSS de referencia está en `tokens/componentes-web.css` (clases `thc-*`, necesita `tokens.css`). Lámina: `ejemplos/elementos-web.png`.
 

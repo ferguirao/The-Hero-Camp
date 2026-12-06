@@ -73,7 +73,7 @@ tiles = [
 <div style="position:absolute;left:28px;bottom:34px;right:28px;color:#fff">
 <div class="mk" style="color:var(--thc-lima);font-size:18px;margin-bottom:6px">Bloque 2</div>
 <div style="font-size:30px;font-weight:600;line-height:1.1;letter-spacing:-.02em">Prioriza qué problema atacar</div></div>
-<div style="position:absolute;right:24px;top:22px;width:34px;color:var(--thc-lima)">{logo()}</div>''', 'Figma: 07-ejemplo-separador-foto'),
+<div style="position:absolute;right:24px;top:22px;width:34px;color:var(--thc-lima)">{logo()}</div>''', 'Portadas y separadores'),
      '1 · Foto a sangre con velo verde oscuro',
      'Portadas, separadores y mensajes con foto. Foto en B/N, velo verde oscuro al 70–85 %, texto blanco y un acento en lima. Documental o bodegón.'),
     (t5(f'''<div style="display:grid;grid-template-columns:1fr 1fr;height:100%">
@@ -91,12 +91,12 @@ tiles = [
 <div style="position:relative;padding:10px">
 <svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible"><path d="M3 4 L97 2 L98 97 L2 98 Z" fill="none" stroke="var(--thc-lima)" stroke-width="1.2" vector-effect="non-scaling-stroke" transform="rotate(-2 50 50)"/></svg>
 <img src="{FOTO}retrato-brazos-cruzados.jpg" class="bn" style="width:100%;aspect-ratio:1;object-fit:cover;object-position:70% 30%;position:relative">
-<div style="position:absolute;left:-30px;top:-22px;width:40px;color:var(--thc-lima)">{svg('rayo-contorno')}</div></div></div>''', 'Figma: 07-ejemplo-ponente'),
+<div style="position:absolute;left:-30px;top:-22px;width:40px;color:var(--thc-lima)">{svg('rayo-contorno')}</div></div></div>''', 'Ponentes y profesores'),
      '3 · Retrato B/N con marco dibujado',
      'Ponentes, profesores, testimonios. Retrato en B/N, marco a mano y un garabato en lima o rosa. Nombre en manuscrito, una vez.'),
     (t5(f'''<img src="{FOTO}bodegon-portatil.jpg" class="bn" style="width:100%;height:100%;object-fit:cover">
 <div style="position:absolute;left:46%;top:16%;width:70px;color:var(--thc-lima);transform:rotate(-8deg)">{svg('espiral-grande')}</div>
-<div class="mk" style="position:absolute;left:26px;bottom:30px;background:var(--thc-lima);color:var(--thc-verde-oscuro);font-size:20px;padding:6px 12px">El café de antes de lanzar</div>''', 'Figma: 05-foto-ejemplos'),
+<div class="mk" style="position:absolute;left:26px;bottom:30px;background:var(--thc-lima);color:var(--thc-verde-oscuro);font-size:20px;padding:6px 12px">El café de antes de lanzar</div>''', 'Redes y campañas'),
      '4 · Bodegón B/N intervenido',
      'Redes y fondos. Bodegón en B/N como lienzo; encima un garabato y, si hace falta, un texto corto sobre una caja de color. Solo en zonas lisas de la foto.'),
     (t5(f'''<div style="height:100%;background:var(--thc-gris-sutil);display:flex;align-items:center;justify-content:center;gap:24px;padding:20px">
@@ -131,7 +131,7 @@ body5 = ('<div class="lamina-t">Fotografía · la imagen en la composición</div
          '<div class="grid">' + ''.join(card(*x) for x in tiles) + '</div>'
          '<h3 class="sec">Lo que no se hace</h3>'
          '<div class="grid">' + ''.join(card(*x, no=True) for x in nos) + '</div>'
-         '<div class="nota" style="margin-top:28px">Fotos de ejemplo tomadas de la web actual (<b>fotografia/</b>), solo para ilustrar los tratamientos. Estilos de foto y criterios: <b>guia/09-fotografia.md</b>. Referencias del Figma: <b>referencias/05-foto-*.jpg</b>, <b>07-ejemplo-separador-foto.jpg</b>, <b>07-ejemplo-ponente.jpg</b>.</div>')
+         '<div class="nota" style="margin-top:28px">Fotos de ejemplo tomadas de la web actual (<b>fotografia/</b>), solo para ilustrar los tratamientos. Estilos de foto y criterios: <b>guia/09-fotografia.md</b>.</div>')
 
 (F / 'imagenes-en-composicion.html').write_text(page('Imágenes en la composición', css5, body5,
     '\n<link rel="stylesheet" href="../../tokens/componentes-web.css">'))

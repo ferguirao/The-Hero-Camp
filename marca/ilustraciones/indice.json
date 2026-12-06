@@ -1960,7 +1960,7 @@
   "ancho": 1243,
   "alto": 1380,
   "ratio": 0.9,
-  "fuente": "Figma págs. 82-90 (portadas claras). Trazado provisional del JPEG de 400 px: pendiente el SVG original del Figma."
+  "fuente": "Trazado provisional de un JPEG de 400 px: pendiente el SVG original."
  },
  {
   "nombre": "sol",
@@ -1982,8 +1982,7 @@
   "tamano": "grande",
   "ancho": 469,
   "alto": 479,
-  "ratio": 0.98,
-  "fuente": "Figma págs. 62-71 (portadas sobre verde claro y blanco)."
+  "ratio": 0.98
  },
  {
   "nombre": "ovillo",
@@ -2003,8 +2002,7 @@
   "tamano": "grande",
   "ancho": 831,
   "alto": 858,
-  "ratio": 0.97,
-  "fuente": "Figma pág. 49 (separador lima)."
+  "ratio": 0.97
  },
  {
   "nombre": "collar-de-bucles",
@@ -2025,8 +2023,7 @@
   "tamano": "grande",
   "ancho": 718,
   "alto": 729,
-  "ratio": 0.98,
-  "fuente": "Figma pág. 50 (separador rosa)."
+  "ratio": 0.98
  },
  {
   "nombre": "rizo-con-flecha",
@@ -2047,8 +2044,7 @@
   "tamano": "grande",
   "ancho": 215,
   "alto": 238,
-  "ratio": 0.9,
-  "fuente": "Figma págs. 81, 83, 85, 87, 89 (portadas blancas)."
+  "ratio": 0.9
  },
  {
   "nombre": "calavera",
@@ -2067,8 +2063,7 @@
   "tamano": "medio",
   "ancho": 162,
   "alto": 201,
-  "ratio": 0.81,
-  "fuente": "Figma pág. 56"
+  "ratio": 0.81
  },
  {
   "nombre": "torbellino",
@@ -2087,8 +2082,7 @@
   "tamano": "medio",
   "ancho": 216,
   "alto": 194,
-  "ratio": 1.11,
-  "fuente": "Figma pág. 56"
+  "ratio": 1.11
  },
  {
   "nombre": "ee-manuscrita",
@@ -2107,8 +2101,7 @@
   "tamano": "medio",
   "ancho": 261,
   "alto": 270,
-  "ratio": 0.97,
-  "fuente": "Figma págs. 55-56"
+  "ratio": 0.97
  },
  {
   "nombre": "trebol",
@@ -2125,8 +2118,7 @@
   "tamano": "medio",
   "ancho": 179,
   "alto": 214,
-  "ratio": 0.84,
-  "fuente": "Figma pág. 56"
+  "ratio": 0.84
  },
  {
   "nombre": "corona",
@@ -2146,8 +2138,7 @@
   "tamano": "medio",
   "ancho": 213,
   "alto": 202,
-  "ratio": 1.05,
-  "fuente": "Figma pág. 56"
+  "ratio": 1.05
  },
  {
   "nombre": "rayo",
@@ -2166,8 +2157,7 @@
   "tamano": "medio",
   "ancho": 209,
   "alto": 202,
-  "ratio": 1.03,
-  "fuente": "Figma pág. 56"
+  "ratio": 1.03
  },
  {
   "nombre": "flecha-sinuosa",
@@ -2186,8 +2176,7 @@
   "tamano": "medio",
   "ancho": 229,
   "alto": 282,
-  "ratio": 0.81,
-  "fuente": "Figma pág. 56"
+  "ratio": 0.81
  },
  {
   "nombre": "corazon-doble",
@@ -2206,8 +2195,7 @@
   "tamano": "medio",
   "ancho": 205,
   "alto": 231,
-  "ratio": 0.89,
-  "fuente": "Figma pág. 56"
+  "ratio": 0.89
  },
  {
   "nombre": "flecha-triple",
@@ -2226,7 +2214,6 @@
   "tamano": "medio",
   "ancho": 269,
   "alto": 120,
-  "ratio": 2.24,
-  "fuente": "Figma pág. 56"
+  "ratio": 2.24
  }
 ]

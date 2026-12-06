@@ -1,6 +1,6 @@
 # 5. Formatos y layouts
 
-> Los layouts salen de los ejemplos del Figma (`referencias/07-ejemplo-*`). Los tamaños por formato no están en el Figma; están decididos así: la escala del Figma multiplicada por un factor por formato (`decisiones.md`).
+> Fuente de verdad: este repositorio. Los tamaños por formato son la escala de `03-tipografia.md` multiplicada por un factor por formato (`decisiones.md`). Láminas: `ejemplos/secuencia.png` y `referencia/THC-Referencia-Marca.pdf`.
 
 Esta guía no depende del soporte: los mismos layouts sirven para una slide, un post, una cabecera web o la portada de un PDF. Cambia el lienzo; la lógica es la misma.
 
@@ -34,14 +34,14 @@ Para abrir algo importante (curso, sesión, campaña).
 - Abajo a la izquierda: kicker (Overline en lima o H6 en gris medio), un trazo corto lima o rosa encima, y el título en DM Sans blanco.
 - Logo (símbolo o apilado pequeño) arriba a la derecha.
 - Opcional: un garabato grande en lima en la mitad derecha.
-- Ejemplo: `referencias/07-ejemplo-portada-oscura.jpg`, `00-portada-rebranding.jpg`.
+- Ejemplo: `ejemplos/secuencia.png`.
 
 ### Portada clara
 Para lo mismo cuando la serie es clara o el contenido es más cercano.
-- Fondo blanco o verde claro (el rosa muy claro que prueba el Figma está fuera de la paleta: `decisiones.md`).
+- Fondo blanco o verde claro (nunca un rosa muy claro: está fuera de la paleta, `decisiones.md`).
 - Título en verde oscuro abajo a la izquierda, kicker en rosa o gris oscuro.
 - Un garabato (flecha) en verde oscuro o lima arriba a la derecha; o una ilustración de línea (`ilustraciones/linea/`: persona saliendo de la caja o sol a la derecha, rizo con flecha encima del kicker; `08-ilustraciones.md`).
-- Ejemplo: `07-ejemplo-portada-clara.jpg`, `07-ejemplo-portada-ilustracion.jpg`, `08-linea-*.jpg`.
+- Ejemplo: `ejemplos/secuencia.png`, `ejemplos/ilustraciones-de-linea.png`.
 
 ### Apertura de capítulo
 Para numerar partes de algo largo.

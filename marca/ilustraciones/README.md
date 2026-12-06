@@ -1,12 +1,12 @@
 # Ilustraciones de la marca (garabatos)
 
-Dibujos vectoriales de The Hero Camp, separados del archivo de Figma "Recursos visuales". Un SVG por ilustración, con el recuadro ajustado.
+Dibujos vectoriales de The Hero Camp. Un SVG por ilustración, con el recuadro ajustado.
 
 - `*.svg`: 93 ilustraciones. Vista general: `_hoja-principal.png`.
 - `confeti/*.svg`: 12 figuras de confeti (gotas, rayitas, puntos, acentos, un camino de trazos...). Vista general: `_hoja-confeti.png`.
-- `linea/*.svg`: 5 ilustraciones de línea grandes (persona saliendo de la caja, sol, ovillo, collar de bucles, rizo con flecha). `contorno/*.svg`: 9 garabatos de trazo doble y `_racimo.svg`, su composición en el Figma. Vista general: `_hoja-linea.png`. Uso: `../guia/08-ilustraciones.md` y `../ejemplos/ilustraciones-de-linea.png`.
+- `linea/*.svg`: 5 ilustraciones de línea grandes (persona saliendo de la caja, sol, ovillo, collar de bucles, rizo con flecha). `contorno/*.svg`: 9 garabatos de trazo doble y `_racimo.svg`, su composición en racimo. Vista general: `_hoja-linea.png`. Uso: `../guia/08-ilustraciones.md` y `../ejemplos/ilustraciones-de-linea.png`.
 
-`linea/` y `contorno/` están sacadas en vector del PDF del Figma (págs. 49-56, 62-71, 81) con los mismos criterios de un solo color (`currentColor`). La persona saliendo de la caja es la excepción: en el PDF solo hay un JPEG de 400 px (`linea/persona-saliendo-de-la-caja-original.jpg`) y el SVG es un trazado automático provisional hasta tener el original.
+`linea/` y `contorno/` siguen el mismo criterio de un solo color (`currentColor`). La persona saliendo de la caja es la excepción: solo hay un JPEG de 400 px (`linea/persona-saliendo-de-la-caja-original.jpg`) y el SVG es un trazado automático provisional hasta tener el original.
 
 `indice.json` describe cada ilustración (significado, roles, tamaño) para elegirla por lo que dice la slide; las reglas de uso están en `../guia/08-ilustraciones.md`.
 
@@ -20,7 +20,7 @@ Todas las ilustraciones usan `fill="currentColor"` y llevan en la etiqueta `<svg
 
 ## Como se hizo (y limites)
 
-El archivo de Figma venia **plano**: 271 elementos sueltos, sin grupos ni nombres de capa. Se agruparon por cercania y se revisaron contra la composicion completa: los conjuntos que forman una figura (la constelacion, el camino de trazos, la hilera de acentos, "xoxo", la espiral grande con sus marcas, las gotas de cada zona...) estan unidos en un solo archivo. Los **nombres son descriptivos, puestos a ojo** y se pueden renombrar. Algun conjunto puede estar partido o unido de forma distinta a la del disenador.
+El archivo de origen venia **plano**: 271 elementos sueltos, sin grupos ni nombres de capa. Se agruparon por cercania y se revisaron contra la composicion completa: los conjuntos que forman una figura (la constelacion, el camino de trazos, la hilera de acentos, "xoxo", la espiral grande con sus marcas, las gotas de cada zona...) estan unidos en un solo archivo. Los **nombres son descriptivos, puestos a ojo** y se pueden renombrar. Algun conjunto puede estar partido o unido de forma distinta a la del disenador.
 
 ## Lista
 

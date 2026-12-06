@@ -79,7 +79,7 @@ def jer(bg,head,sub,body,call,foot,kick,callc,label):
 <div class="tt" style="color:{head};font-weight:600;margin-top:6px">De cursos a un ecosistema</div>
 <div class="tt" style="color:{sub};font-weight:400">de crecimiento</div>
 <div style="color:{body};font-size:20px;line-height:var(--interlinea-body-l);margin-top:30px;max-width:520px">Cada programa se entiende como parte de una hoja de ruta, conectado con el valor real que el alumno aporta a su empresa.</div>
-<div style="color:{foot};font-size:13px;line-height:var(--interlinea-body-xs);margin-top:40px">Nota al pie · Body XS · fuente: Figma del rebranding</div>
+<div style="color:{foot};font-size:13px;line-height:var(--interlinea-body-xs);margin-top:40px">Nota al pie · Body XS</div>
 <div class="lab">{label}</div></div>'''
 css2='''<style>.row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.j{position:relative;padding:40px;height:540px}
 .k{font-size:13px;font-weight:600;letter-spacing:var(--tracking-h6);line-height:var(--interlinea-h6)}
@@ -130,7 +130,7 @@ escala=[
 fe=''
 for n,est,w,mv,sl in escala:
     fe+=f'''<div class="ef"><b>{n}</b><div class="em" style="{est};font-size:{w}px;color:var(--thc-verde-oscuro)">Aprende haciendo</div><span>{w}</span><span{' class="ig"' if mv==w else ''}>{mv}</span><span>{sl}</span></div>'''
-tabla+=f'''<div class="lamina-t" style="margin-top:56px">Escala · web en escritorio (Figma), móvil y slide</div>
+tabla+=f'''<div class="lamina-t" style="margin-top:56px">Escala · web en escritorio, móvil y slide</div>
 <div class="ec"><span></span><span>Muestra a tamaño web</span><span>Web</span><span>Móvil ≤ 760</span><span>Slide ×2</span></div>{fe}
 <div class="nota">En móvil solo bajan los titulares; cuerpo, botones y manuscrito se quedan igual. El interletrado y el interlineado de cada nivel no cambian con el tamaño. Botón L / M: 16 / 14 px en 700.</div>'''
 css2+='''<style>.ec,.ef{display:grid;grid-template-columns:120px 1fr 90px 110px 90px;gap:24px;align-items:center}

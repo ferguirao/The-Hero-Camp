@@ -1,6 +1,6 @@
 # 1. Concepto
 
-> Fuente: Figma del rebranding, sección "01. Concepto" (`referencias/01-*`).
+> Fuente de verdad: este repositorio. Lámina de referencia: `referencia/THC-Referencia-Marca.pdf`.
 
 ## Mismo ADN, nueva energía
 

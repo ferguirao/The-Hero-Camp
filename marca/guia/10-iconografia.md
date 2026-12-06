@@ -1,13 +1,13 @@
 # 10. Iconografía
 
-> Fuente: Figma, sección "06. Iconografía" (`referencias/06-*`), con la librería cambiada por decisión de Fer (6 dic 2026): el Figma usa Material Symbols, que se ve ya en todas partes. Se mantiene lo que el Figma pide (outlined, trazo fino, solo para función) con **Phosphor**.
+> Fuente de verdad: este repositorio. Librería: **Phosphor** (decisión de Fer, 6 dic 2026), en lugar de Material Symbols, que se ve ya en todas partes. Iconos outlined, de trazo fino y solo para función.
 > Láminas: `ejemplos/iconografia.png` (uso) e `iconos/_hoja.png` (subconjunto de marca).
 
 Los iconos aportan la estructura y el rigor que se espera de expertos en producto digital. Como DM Sans, garantizan una ejecución limpia, y son el lienzo sobre el que destacan los garabatos: **los iconos aseguran que el sistema funcione; los garabatos, que la marca emocione.**
 
 ## Librería: Phosphor, peso light
 
-- **[Phosphor Icons](https://phosphoricons.com)**: unos 1.500 iconos, cada uno en seis pesos (thin, light, regular, bold, fill, duotone). Geometría redonda y abierta, terminaciones redondeadas: la misma familia visual que DM Sans y lo más cercano al "outlined 300" del Figma.
+- **[Phosphor Icons](https://phosphoricons.com)**: unos 1.500 iconos, cada uno en seis pesos (thin, light, regular, bold, fill, duotone). Geometría redonda y abierta, terminaciones redondeadas: la misma familia visual que DM Sans, outlined y de trazo fino.
 - **Licencia MIT**: uso comercial libre, se puede modificar y redistribuir sin atribución visible. Solo hay que conservar el aviso de licencia al redistribuir los archivos (`iconos/LICENSE-Phosphor.txt`).
 - **Peso de marca: light.** Regular solo en tamaños pequeños (ver tabla). Nunca thin, bold ni duotone. Fill solo para el estado "activo" de un control (una estrella marcada, una pestaña seleccionada).
 
