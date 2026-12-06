@@ -1,6 +1,6 @@
 # 1. Concepto
 
-> Referencias visuales: `referencias/01-*`.
+> Lámina de referencia: `referencia/THC-Referencia-Marca.pdf`.
 
 ## Mismo ADN, nueva energía
 

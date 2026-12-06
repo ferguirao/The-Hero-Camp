@@ -1,6 +1,6 @@
 # 3. Tipografía
 
-> Archivos en `fuentes/`. Referencias visuales: `referencias/02-*`.
+> Archivos en `fuentes/`.
 
 La combinación busca aportar criterio, reforzar la profesionalidad y equilibrar lo técnico con lo humano.
 
@@ -27,11 +27,11 @@ Es lo que más se estropea por abuso.
 
 ## Escala
 
-Medida en el Figma (`referencias/02-tipografia-escala.jpg`, página 131 del PDF exportado). Es la escala de **web en escritorio** (Body M = 16 px). Móvil y slides se derivan de ella (abajo y en `05-formatos-y-layouts.md`); el interletrado y el interlineado de cada nivel están en la sección siguiente y no cambian con el tamaño.
+Es la escala de **web en escritorio** (Body M = 16 px). Móvil y slides se derivan de ella (abajo y en `05-formatos-y-layouts.md`); el interletrado y el interlineado de cada nivel están en la sección siguiente y no cambian con el tamaño.
 
-| Estilo | Fuente | Web escritorio (Figma) | Móvil (≤ 760 px) | Slide 1920 (×2) | Peso | Notas |
+| Estilo | Fuente | Web escritorio | Móvil (≤ 760 px) | Slide 1920 (×2) | Peso | Notas |
 | --- | --- | --- | --- | --- | --- | --- |
-| Display | DM Sans | 80 px | 44 px | 160 px | 600–700 | Solo el titular de portada (hero, portada de slide o de campaña). No está en la lámina del Figma: sale de sus portadas (160 px en slide) |
+| Display | DM Sans | 80 px | 44 px | 160 px | 600–700 | Solo el titular de portada (hero, portada de slide o de campaña); 160 px en slide |
 | H1 | DM Sans | 66 px | 40 px | 132 px | 600 | Un H1 por pieza |
 | H2 | DM Sans | 40 px | 32 px | 80 px | 400 | Titular de sección; la expresión clave puede ir en 700 |
 | H3 | DM Sans | 32 px | 26 px | 64 px | 600 | |
@@ -47,15 +47,15 @@ Medida en el Figma (`referencias/02-tipografia-escala.jpg`, página 131 del PDF 
 
 **Móvil.** Solo bajan los titulares; el texto de lectura, los botones y el manuscrito se quedan igual (16 px es el mínimo cómodo en móvil y Body XS ya está en el suelo de 12). Los titulares bajan menos cuanto más pequeños son (H1 ×0,6, H3 ×0,8, H5 ×0,9) para que la jerarquía siga leyéndose en una pantalla de 375 px: un H1 de 66 px no cabe ni con dos palabras por línea. En código, los tokens `--texto-*` ya cambian a estos valores por debajo de 760 px (`tokens/tokens.css`); entre 760 px y escritorio se puede interpolar con `clamp(móvil, vw, escritorio)`.
 
-**Slides.** Toda la escala ×2 sobre 1920 × 1080, el factor de `05-formatos-y-layouts.md`. Cuadra con las slides del Figma: portada a 160 px (Display), titulares de portada y separador a 104–140 px (entre H1 y Display), titulares de contenido a 80 px (H2), entradillas a 36 px (Body L) y cuerpo a 30–32 px (Body M).
+**Slides.** Toda la escala ×2 sobre 1920 × 1080, el factor de `05-formatos-y-layouts.md`. En la práctica: portada a 160 px (Display), titulares de portada y separador a 104–140 px (entre H1 y Display), titulares de contenido a 80 px (H2), entradillas a 36 px (Body L) y cuerpo a 30–32 px (Body M).
 
 ## Interletrado e interlineado
 
-Cada nivel tiene su interletrado (tracking, `letter-spacing`) y su interlineado (`line-height`). Se dan en **em** y **sin unidad**, así que valen igual al multiplicar la escala para slides, redes o papel: no hay que recalcularlos por formato. En Figma, el tracking en em × 100 es el porcentaje del panel de texto (−0.02em = −2 %); el interlineado sin unidad × 100, el porcentaje de *line height* (1.1 = 110 %).
+Cada nivel tiene su interletrado (tracking, `letter-spacing`) y su interlineado (`line-height`). Se dan en **em** y **sin unidad**, así que valen igual al multiplicar la escala para slides, redes o papel: no hay que recalcularlos por formato. En herramientas de diseño (Figma, Canva…), el tracking en em × 100 es el porcentaje del panel de texto (−0.02em = −2 %); el interlineado sin unidad × 100, el porcentaje de *line height* (1.1 = 110 %).
 
 La regla de fondo: **cuanto más grande el texto, más apretado** (tracking más negativo, interlineado más corto); el texto de lectura va a 0 y con aire; las mayúsculas pequeñas se abren.
 
-Hay dos columnas porque hay dos registros (`06-elementos-graficos.md`). El **editorial** (slides, documentos, materiales de sesión) es el del Figma: titulares casi sin apretar y con algo más de aire. El **expresivo** (web, campañas, redes) aprieta más los titulares grandes en 700, como la portada de la web. El texto de lectura, el manuscrito y las etiquetas son iguales en los dos.
+Hay dos columnas porque hay dos registros (`06-elementos-graficos.md`). El **editorial** (slides, documentos, materiales de sesión) lleva titulares casi sin apretar y con algo más de aire. El **expresivo** (web, campañas, redes) aprieta más los titulares grandes en 700, como la portada de la web. El texto de lectura, el manuscrito y las etiquetas son iguales en los dos.
 
 | Nivel | Tracking editorial | Tracking expresivo | Interlineado editorial | Interlineado expresivo |
 | --- | --- | --- | --- | --- |
@@ -79,19 +79,19 @@ Hay dos columnas porque hay dos registros (`06-elementos-graficos.md`). El **edi
 
 Cómo aplicarla:
 
-- **Texto de lectura grande.** En slides y redes el cuerpo sube a 30–40 px; ahí el interlineado baja a **1.35** (el Figma usa 1.3 en el cuerpo de sus slides a 30–36 px). Large text se queda en 1.5 porque son una o dos líneas.
+- **Texto de lectura grande.** En slides y redes el cuerpo sube a 30–40 px; ahí el interlineado baja a **1.35**. Large text se queda en 1.5 porque son una o dos líneas.
 - **Titular de varias líneas.** Con el interlineado de la tabla; si el titular lleva el sub debajo, van en el mismo bloque y con el mismo interlineado, sin margen entre ellos.
-- **Permanent Marker en mayúsculas.** Nunca tracking negativo: las mayúsculas manuscritas se empastan. 0 por defecto (es lo que usa el Figma); +0.01em a +0.02em si va pequeño (18–24 px) o sobre fondo oscuro. Interlineado 1.1: como va en mayúsculas no tiene descendentes y aguanta apretado; si un acento ocupa dos líneas, revisa antes si sobra texto.
+- **Permanent Marker en mayúsculas.** Nunca tracking negativo: las mayúsculas manuscritas se empastan. 0 por defecto; +0.01em a +0.02em si va pequeño (18–24 px) o sobre fondo oscuro. Interlineado 1.1: como va en mayúsculas no tiene descendentes y aguanta apretado; si un acento ocupa dos líneas, revisa antes si sobra texto.
 - **Etiquetas en mayúsculas** (H6, kicker, chips, rótulos del pie): siempre abiertas, nunca a 0. Cuanto más pequeñas, más tracking.
 - **Cifras.** Interlineado 1 porque van solas en su línea; con `font-variant-numeric: tabular-nums`.
 - **Botones** de una línea: interlineado 1.2 (o 1 si el alto lo da el relleno).
 - **Lo que no se hace:** tracking positivo en minúsculas, tracking negativo en texto de lectura o en Permanent Marker, interlineado por debajo de 1 en texto de varias líneas, o "a ojo" fuera de esta tabla.
 
-De dónde salen los valores: el Figma (medido en el PDF exportado) pone el cuerpo a tracking 0, los titulares de sus slides entre 0 y −0.02em con interlineado 1.1–1.2, el Large text a 1.5, el cuerpo de las slides a 1.3, la cita a 1.25 y la prueba de DM Sans en display a unos −0.045em; la web (`the-hero-camp-website`, portada) usa −0.045 / −0.04 / −0.03em en H1 / H2 / H3 en 700 con interlineado 1.04 / 1.08 / 1.15, cuerpo a 1.45–1.55 (aquí se fija en 1.5), etiquetas a +0.06–0.09em y el manuscrito a +0.01em. Tokens: `--tracking-*` e `--interlinea-*` en `tokens/tokens.css` (la clase `.registro-expresivo` cambia a la columna expresiva).
+Coherencia con la web: la web (`the-hero-camp-website`, portada) usa −0.045 / −0.04 / −0.03em en H1 / H2 / H3 en 700 con interlineado 1.04 / 1.08 / 1.15, cuerpo a 1.45–1.55 (aquí se fija en 1.5), etiquetas a +0.06–0.09em y el manuscrito a +0.01em. Tokens: `--tracking-*` e `--interlinea-*` en `tokens/tokens.css` (la clase `.registro-expresivo` cambia a la columna expresiva).
 
 ### Niveles de una composición
 
-Las piezas del Figma (slides, portadas) se leen en estos niveles; su color depende del fondo (`02-color.md`):
+Las piezas (slides, portadas, posts) se leen en estos niveles; su color depende del fondo (`02-color.md`):
 
 | Nivel | Estilo | Sobre claro | Sobre verde oscuro | Sobre verde claro |
 | --- | --- | --- | --- | --- |

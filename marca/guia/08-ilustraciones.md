@@ -1,6 +1,6 @@
 # 8. Ilustraciones y garabatos
 
-> Librería en `ilustraciones/`, con `indice.json`. Referencias visuales: `referencias/04-*` y `referencias/08-*`.
+> Librería en `ilustraciones/`, con `indice.json`.
 
 Reflejamos el rastro del pensamiento creativo y la impronta humana que transforma la estrategia en impacto real. Los garabatos son la parte "manos manchadas" de la marca: **acompañan o señalan; nunca dominan**.
 
@@ -27,17 +27,17 @@ Las tres están en `ilustraciones/indice.json` (campo `coleccion`: `principal`, 
 
 ## Ilustraciones de línea
 
-Dibujos grandes de trazo continuo, en un solo color, que ocupan media pieza. Son la versión "protagonista" del trazo humano: donde un garabato acompaña, una ilustración de línea **es** la imagen de la pieza. En el Figma aparecen en las portadas (págs. 62-71 y 81-90) y en los separadores (págs. 49-50).
+Dibujos grandes de trazo continuo, en un solo color, que ocupan media pieza. Son la versión "protagonista" del trazo humano: donde un garabato acompaña, una ilustración de línea **es** la imagen de la pieza. Van en portadas y separadores.
 
 ![Cómo se usan las ilustraciones de línea](../ejemplos/ilustraciones-de-linea.png)
 
-| Ilustración | Archivo | Idea | Dónde y cómo (Figma) | Color |
+| Ilustración | Archivo | Idea | Dónde y cómo | Color |
 | --- | --- | --- | --- | --- |
-| Persona saliendo de la caja | `linea/persona-saliendo-de-la-caja.svg` | Salir de la zona de confort, transformarse, celebrar un logro | Portada blanca: a la derecha, 25–35 % del ancho, título abajo a la izquierda (`referencias/08-linea-persona-portada-derecha.jpg`); o grande, ~40 %, al lado de un titular a tres líneas con kicker manuscrito (`08-linea-persona-con-titular-grande.jpg`) | Verde oscuro (en el Figma, negro). Solo sobre blanco o gris sutil |
-| Sol | `linea/sol.svg` | Energía, buen arranque, optimismo | Portada sobre verde claro: pequeño, ~20 % del ancho, arriba a la derecha (`08-linea-sol-verde-claro.jpg`). Portada blanca: enorme, recortado por el borde, como marca de agua al 10 % (`08-linea-sol-marca-de-agua.jpg`). O pequeño arriba a la izquierda, bajo el logo (`08-linea-sol-pequeno-degradado.jpg`) | Verde oscuro; marca de agua, verde oscuro al 10 % |
-| Ovillo | `linea/ovillo.svg` | Un lío por desenredar: complejidad, priorizar | Separador lima: ~40 % del ancho, sangrando por la esquina superior derecha; título abajo a la izquierda (`08-linea-ovillo-separador-lima.jpg`) | Verde oscuro sobre lima; lima sobre verde oscuro |
-| Collar de bucles | `linea/collar-de-bucles.svg` | Pasos, hitos, un calendario, iterar | Separador rosa: grande, sangrando por arriba a la derecha (`08-linea-collar-separador-rosa.jpg`) | Blanco o verde oscuro sobre rosa (el Figma usa un rosa claro fuera de paleta: `decisiones.md`, punto 12) |
-| Rizo con flecha | `linea/rizo-con-flecha.svg` | Empezamos aquí, bajar a tierra, el siguiente paso | Portada blanca: pequeño, ~8 % del ancho, justo encima del kicker y apuntando al título (`08-linea-rizo-portada-blanca.jpg`) | Lima sobre blanco o verde oscuro |
+| Persona saliendo de la caja | `linea/persona-saliendo-de-la-caja.svg` | Salir de la zona de confort, transformarse, celebrar un logro | Portada blanca: a la derecha, 25–35 % del ancho, título abajo a la izquierda; o grande, ~40 %, al lado de un titular a tres líneas con kicker manuscrito | Verde oscuro. Solo sobre blanco o gris sutil |
+| Sol | `linea/sol.svg` | Energía, buen arranque, optimismo | Portada sobre verde claro: pequeño, ~20 % del ancho, arriba a la derecha. Portada blanca: enorme, recortado por el borde, como marca de agua al 10 %. O pequeño arriba a la izquierda, bajo el logo | Verde oscuro; marca de agua, verde oscuro al 10 % |
+| Ovillo | `linea/ovillo.svg` | Un lío por desenredar: complejidad, priorizar | Separador lima: ~40 % del ancho, sangrando por la esquina superior derecha; título abajo a la izquierda | Verde oscuro sobre lima; lima sobre verde oscuro |
+| Collar de bucles | `linea/collar-de-bucles.svg` | Pasos, hitos, un calendario, iterar | Separador rosa: grande, sangrando por arriba a la derecha | Blanco o verde oscuro sobre rosa |
+| Rizo con flecha | `linea/rizo-con-flecha.svg` | Empezamos aquí, bajar a tierra, el siguiente paso | Portada blanca: pequeño, ~8 % del ancho, justo encima del kicker y apuntando al título | Lima sobre blanco o verde oscuro |
 
 **Reglas**
 
@@ -46,12 +46,12 @@ Dibujos grandes de trazo continuo, en un solo color, que ocupan media pieza. Son
 - **Tamaño:** grande (25–45 % del ancho) y en la mitad opuesta al título; puede sangrar por el borde (ovillo, collar, sol como marca de agua). El rizo con flecha es la excepción: pequeño, señalando el título.
 - **En una serie,** la misma ilustración puede repetirse en la portada y el cierre; en los separadores, alterna ovillo y collar (o un garabato grande).
 - **Sin giro, sin deformar, sin cambiar el grosor del trazo.** Escala proporcional.
-- **Persona saliendo de la caja:** su interior es transparente en el SVG, así que va solo sobre blanco o gris sutil (sobre color o foto se ve el fondo a través de la camiseta y la caja). Es un **trazado provisional** del JPEG de 400 px del Figma: sirve hasta ~1000 px de ancho; para impresión grande hace falta el SVG original (`decisiones.md`, "Pendiente de Figma"). El JPEG original está al lado (`persona-saliendo-de-la-caja-original.jpg`).
-- Las otras cuatro están extraídas en vector del propio PDF del Figma: se pueden usar a cualquier tamaño.
+- **Persona saliendo de la caja:** su interior es transparente en el SVG, así que va solo sobre blanco o gris sutil (sobre color o foto se ve el fondo a través de la camiseta y la caja). Es un **trazado provisional** de un JPEG de 400 px: sirve hasta ~1000 px de ancho; para impresión grande hace falta el SVG original (`decisiones.md`, "Pendiente"). El JPEG original está al lado (`persona-saliendo-de-la-caja-original.jpg`).
+- Las otras cuatro son vectoriales: se pueden usar a cualquier tamaño.
 
 ## Garabatos de contorno
 
-Nueve dibujos de trazo doble (huecos por dentro), con más presencia que los garabatos de la librería principal. En el Figma aparecen juntos, como un **racimo**, en un separador rosa (pág. 56, `referencias/08-contorno-racimo-separador-rosa.jpg`; composición original en `contorno/_racimo.svg`), y la "Ee" suelta sobre una foto con velo (pág. 55, `08-linea-ee-sobre-foto.jpg`).
+Nueve dibujos de trazo doble (huecos por dentro), con más presencia que los garabatos de la librería principal. Pueden ir juntos, como un **racimo**, en un separador rosa (composición en `contorno/_racimo.svg`), o la "Ee" suelta sobre una foto con velo.
 
 | Garabato | Archivo | Para decir |
 | --- | --- | --- |
@@ -103,4 +103,4 @@ Nueve dibujos de trazo doble (huecos por dentro), con más presencia que los gar
 
 Los garabatos tienen licencia y se pueden usar en cualquier pieza de THC (confirmado por Fer, 5 dic 2026).
 
-Las ilustraciones de línea y los garabatos de contorno salen del mismo Figma, pero su origen no está documentado: la página de librerías del Figma cita The Doodle Library y Open Doodles. Hasta que Jacobo confirme de dónde sale cada una, se usan solo en piezas de THC y no se redistribuyen sueltas (`decisiones.md`, "Pendiente de Figma").
+El origen de las ilustraciones de línea y los garabatos de contorno no está documentado (posiblemente The Doodle Library y Open Doodles). Hasta confirmar de dónde sale cada una, se usan solo en piezas de THC y no se redistribuyen sueltas (`decisiones.md`, "Pendiente").

@@ -1,6 +1,6 @@
 # 9. Fotografía
 
-> Referencias visuales: `referencias/05-*`. Fotos de ejemplo en `fotografia/`.
+> Fotos de ejemplo en `fotografia/`.
 
 Capturamos la verdad del proceso y el factor humano que impulsa cada decisión de producto.
 
@@ -84,10 +84,10 @@ Diez patrones. Del 1 al 6, lámina `ejemplos/imagenes-en-composicion.png`; del 7
 
 | Patrón | Cómo | Cuándo | Referencia |
 | --- | --- | --- | --- |
-| **1. Foto a sangre con velo** | Foto en B/N, velo verde oscuro al 70–85 %, texto blanco y un acento en lima. Logo en lima | Portadas, separadores y mensajes con foto | `referencias/07-ejemplo-separador-foto.jpg`, `05-foto-ejemplos.jpg` (abajo) |
+| **1. Foto a sangre con velo** | Foto en B/N, velo verde oscuro al 70–85 %, texto blanco y un acento en lima. Logo en lima | Portadas, separadores y mensajes con foto | `ejemplos/imagenes-en-composicion.png` |
 | **2. Foto al lado del texto** | Mitad o tercio de la pieza, a sangre por su lado. Color natural. El texto va en la otra parte, sobre blanco | Contenido que la foto prueba: método, casos, testimonios | La web (bloques de método y empresas) |
-| **3. Retrato B/N con marco dibujado** | Retrato en B/N sobre verde oscuro, marco a mano en lima o rosa algo torcido y un garabato (rayo, chispa). Nombre en manuscrito, una vez | Ponentes, profesores, invitados | `referencias/07-ejemplo-ponente.jpg` |
-| **4. Bodegón B/N intervenido** | Bodegón en B/N como lienzo; encima un garabato en lima y, si hace falta, un texto corto sobre una caja de color | Redes, fondos, piezas de campaña | `referencias/05-foto-ejemplos.jpg` (taza con espiral) |
+| **3. Retrato B/N con marco dibujado** | Retrato en B/N sobre verde oscuro, marco a mano en lima o rosa algo torcido y un garabato (rayo, chispa). Nombre en manuscrito, una vez | Ponentes, profesores, invitados | `ejemplos/imagenes-en-composicion.png` |
+| **4. Bodegón B/N intervenido** | Bodegón en B/N como lienzo; encima un garabato en lima y, si hace falta, un texto corto sobre una caja de color | Redes, fondos, piezas de campaña | `ejemplos/imagenes-en-composicion.png` |
 | **5. Foto en tarjeta** | La foto dentro de la tarjeta, con el mismo borde de 2 px y sombra sólida. Proporción fija (16:10) para toda la rejilla | Web: programas, eventos, artículos | `11-elementos-web.md`, lámina `elementos-web.png` |
 | **6. Retrato en círculo sobre color** | Retrato en B/N recortado en círculo, sobre un cuadrado de color de marca (verde claro, lima o gris sutil). Mismo encuadre para todos | Rejillas de equipo y profesores | La web (equipo) |
 | **7. Pausa a sangre** | La foto sola, a sangre, en color natural, sin texto ni logo | Descanso o cambio de ritmo en un deck; como mucho una por bloque | Course-Builder, layout de pausa |

@@ -12,7 +12,7 @@ La marca tiene dos maneras de construir superficies. Una pieza usa una, no las m
 | Bordes | 2 px sólidos verde oscuro (1,5 px en elementos pequeños) | Ninguno; separación por color de fondo y espacio |
 | Sombras | Sólidas desplazadas, sin difuminado: `5px 5px 0` verde oscuro; lima para destacar; rosa para lo elegido | Ninguna |
 | Esquinas | Rectas (radio 0) | Rectas o 16 px en cajas y fotos |
-| Origen | La web (no está en el Figma) | Ejemplos del Figma y tema de slides |
+| Origen | La web | Tema de slides |
 
 En ningún registro: sombras difuminadas, degradados de color, efectos de cristal o brillo.
 
@@ -28,7 +28,7 @@ Una o dos palabras del titular llevan una franja lima detrás, como un rotulador
 
 ## Trazo corto
 
-Un trazo de rotulador de ~40 px (lima o rosa) encima del kicker o del título de una portada. Ver `referencias/07-ejemplo-portada-oscura.jpg`.
+Un trazo de rotulador de ~40 px (lima o rosa) encima del kicker o del título de una portada. Ver `ejemplos/secuencia.png`.
 
 ## Manuscrito
 

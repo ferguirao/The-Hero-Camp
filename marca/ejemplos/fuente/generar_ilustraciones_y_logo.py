@@ -91,37 +91,42 @@ css_uso = '''<style>
 .mock .pr{position:absolute;right:8px;bottom:8px;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff;color:var(--thc-verde-oscuro);padding:2px 6px;border-radius:3px}
 .cab{display:grid;grid-template-columns:200px 1fr 1fr 330px;gap:20px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--thc-gris-oscuro)}
 </style>'''
+VO, LI, RO = 'var(--thc-verde-oscuro)', 'var(--thc-lima)', 'var(--thc-rosa)'
 REF = {
-    'persona-saliendo-de-la-caja': ('08-linea-persona-portada-derecha', '08-linea-persona-con-titular-grande',
+    'persona-saliendo-de-la-caja': (('#fff', VO, VO, 'Sal de la caja', 'right:7%;bottom:8%;width:28%'),
+                                    ('var(--thc-gris-sutil)', VO, VO, 'Tu primer<br>producto<br>con IA', 'right:5%;top:8%;width:40%'),
                                     'Blanco o gris sutil. A la derecha, ~25–35 % del ancho, con el título abajo a la izquierda; o grande (~40 %) junto a un titular a tres líneas.',
                                     'Su color, verde oscuro; nunca sobre foto ni sobre lima o rosa (las zonas blancas del dibujo se transparentan).'),
-    'sol': ('08-linea-sol-verde-claro', '08-linea-sol-marca-de-agua',
+    'sol': (('var(--thc-verde-claro)', VO, VO, 'Arranca el programa', 'right:6%;top:8%;width:20%'),
+            ('#fff', VO, VO, 'Arranca el programa', 'right:-20%;top:-35%;width:80%;opacity:.1'),
             'Verde claro o blanco. Pequeño arriba a la derecha (~20 % del ancho), o enorme y recortado como marca de agua (opacidad 10 %).',
             'Verde oscuro. Como marca de agua, verde oscuro al 10 %; nada encima salvo el título.'),
-    'ovillo': ('08-linea-ovillo-separador-lima', ('var(--thc-verde-oscuro)', 'var(--thc-lima)', '#fff', '4. Prioriza qué problema atacar', 'right:-6%;top:-14%;width:46%'),
+    'ovillo': ((LI, VO, VO, '4. Prioriza qué problema atacar', 'right:-6%;top:-14%;width:46%'),
+               (VO, LI, '#fff', '4. Prioriza qué problema atacar', 'right:-6%;top:-14%;width:46%'),
                'Separador lima: grande (~40 % del ancho), sangrando por la esquina superior derecha; título abajo a la izquierda.',
                'Verde oscuro sobre lima. Sobre verde oscuro, lima.'),
-    'collar-de-bucles': ('08-linea-collar-separador-rosa', ('var(--thc-rosa)', '#fff', '#fff', '4. Calendario y metodología', 'right:4%;top:-12%;width:36%'),
+    'collar-de-bucles': ((RO, '#fff', '#fff', '4. Calendario y metodología', 'right:4%;top:-12%;width:36%'),
+                         (RO, VO, '#fff', '4. Calendario y metodología', 'right:4%;top:-12%;width:36%'),
                          'Separador rosa: grande, sangrando por arriba a la derecha; título abajo a la izquierda.',
-                         'Blanco o verde oscuro sobre rosa. El Figma lo pinta en rosa claro, fuera de paleta (decisiones, punto 12).'),
-    'rizo-con-flecha': ('08-linea-rizo-portada-blanca', ('var(--thc-verde-oscuro)', 'var(--thc-lima)', '#fff', 'Sesión estratégica', 'left:5%;top:48%;width:9%'),
+                         'Blanco o verde oscuro sobre rosa.'),
+    'rizo-con-flecha': (('#fff', LI, VO, 'Sesión estratégica', 'left:5%;top:48%;width:9%'),
+                        (VO, LI, '#fff', 'Sesión estratégica', 'left:5%;top:48%;width:9%'),
                         'Portada blanca: pequeño (~8 % del ancho) justo encima del kicker, señalando el título.',
                         'Lima sobre blanco o verde oscuro (es decorativo, no lleva texto).'),
 }
-b = '<div class="lamina-t">Ilustraciones de línea · cómo se usan en el Figma</div>'
+b = '<div class="lamina-t">Ilustraciones de línea · cómo se usan</div>'
 b += '<div class="lamina-h">Una por pieza, <b>en portadas, separadores y cierres</b>. Nunca en una pieza de contenido.</div>'
-b += '<div class="cab"><div>Ilustración</div><div>En el Figma</div><div>Otra variante (Figma o propuesta)</div><div>Regla</div></div>'
+b += '<div class="cab"><div>Ilustración</div><div>Uso principal</div><div>Variante</div><div>Regla</div></div>'
 
 
 def mock(n, fondo, color, texto, titulo, pos):
-    return (f'<div class="mock" style="background:{fondo}"><div class="pi" style="color:{color};{pos}">{svg(f"ilustraciones/linea/{n}.svg")}</div>'
-            f'<div class="ti" style="color:{texto}">{titulo}</div><span class="pr">Propuesta</span></div>')
+    return (f'<div class="mock" style="background:{fondo};border:1px solid var(--thc-gris-claro)"><div class="pi" style="color:{color};{pos}">{svg(f"ilustraciones/linea/{n}.svg")}</div>'
+            f'<div class="ti" style="color:{texto}">{titulo}</div></div>')
 for n, nombre, idea, donde in LINEA:
     r1, r2, comp, color = REF[n]
     b += (f'<div class="fila"><div><div class="ilu">{svg(f"ilustraciones/linea/{n}.svg")}</div>'
           f'<div class="nombre" style="margin-top:8px">{nombre}</div><code>linea/{n}.svg</code></div>'
-          f'<img src="../../referencias/{r1}.jpg">'
-          + (f'<img src="../../referencias/{r2}.jpg">' if isinstance(r2, str) else mock(n, *r2)) +
+          + mock(n, *r1) + mock(n, *r2) +
           f'<div class="x"><p><b>Idea:</b> {idea}</p><p><b>Dónde:</b> {comp}</p><p><b>Color:</b> {color}</p></div></div>')
 (F / 'ilustraciones-de-linea.html').write_text(page('Ilustraciones de línea', 1536, css_uso, b))
 
@@ -185,7 +190,7 @@ b += '</div>'
 b += '<h3>Zona libre, tamaño y posición</h3><div class="dos"><div class="zona">'
 b += f'<div class="caja"><span class="cota" style="top:10px;left:50%;transform:translateX(-50%)">½ S</span><span class="cota" style="left:8px;top:50%">½ S</span>{svg(ap, "lg")}</div>'
 b += ('<ul class="r"><li><b>Zona libre:</b> media altura del símbolo (S) por cada lado. Ahí no entra texto, borde ni garabato.</li>'
-      '<li><b>Posición:</b> arriba, a la izquierda o a la derecha; la misma en toda la serie. En el Figma (1920×1080), apilado de 192 px de ancho a 100 px de los bordes.</li>'
+      '<li><b>Posición:</b> arriba, a la izquierda o a la derecha; la misma en toda la serie. En una portada de 1920×1080, apilado de 192 px de ancho a 100 px de los bordes.</li>'
       '<li><b>Una vez por pieza.</b></li></ul></div>')
 b += '<div class="zona"><div class="tams">'
 for ruta, w, et in [(ap, 80, 'Apilado<br>mín. 80 px · 20 mm'), ('logos/svg/logo-horizontal-currentcolor.svg', 120, 'Horizontal<br>mín. 120 px · 30 mm'), ('logos/svg/simbolo-currentcolor.svg', 24, 'Símbolo<br>mín. 24 px · 8 mm')]:

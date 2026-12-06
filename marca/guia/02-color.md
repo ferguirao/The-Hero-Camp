@@ -1,6 +1,6 @@
 # 2. Color
 
-> Tokens en `tokens/tokens.css` y `tokens/tokens.json`. Referencias visuales: `referencias/03-*`.
+> Tokens en `tokens/tokens.css` y `tokens/tokens.json`.
 
 Partimos del verde lima de siempre, pero más cómodo, más legible y más flexible; lo acompañan colores más cálidos y contemporáneos que aportan solidez. Los acentos dan el contraste y el dinamismo.
 
@@ -27,13 +27,13 @@ Partimos del verde lima de siempre, pero más cómodo, más legible y más flexi
 | Gris sutil | `#F4F6F5` | Fondo secundario: áreas o cajas |
 | Blanco | `#FFFFFF` | Fondo principal |
 
-No uses otros grises ni negros (`#000`, `#242424`, `#666`…), ni variantes del lima "a ojo" (los ejemplos del Figma tienen algunas: `#9FE501`, `#A0E600`, `#71A300`, y el lima antiguo `#ABF600`), ni un rosa oscurecido para texto: si el rosa no llega al contraste, el texto va en verde oscuro.
+No uses otros grises ni negros (`#000`, `#242424`, `#666`…), ni variantes del lima "a ojo" (`#9FE501`, `#A0E600`, `#71A300` o el lima antiguo `#ABF600`), ni un rosa oscurecido para texto: si el rosa no llega al contraste, el texto va en verde oscuro.
 
 **Única excepción fuera de la paleta:** el amarillo pálido `#FFF3B0` del sticky (`06-elementos-graficos.md`), solo para ese elemento y en el registro editorial. Con texto verde oscuro da 12,6:1.
 
 ## Proporción
 
-De más a menos presencia en el conjunto de una pieza o campaña (`referencias/03-color-proporcion.jpg`):
+De más a menos presencia en el conjunto de una pieza o campaña:
 
 | Blanco | Verde oscuro | Verde claro | Lima | Neutros | Rosa | Amarillo |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -113,17 +113,15 @@ Calculado con la fórmula de WCAG 2.2 sobre los hex de la paleta (revisado el 6 
 | Negro | Verde oscuro | 1,2 | Sobre oscuro, todo en claro |
 | Gris claro | Blanco | 1,6 | Solo líneas y divisores decorativos; el borde de un campo o control va en verde oscuro |
 
-> El Figma muestra el "Callout" en lima sobre fondo claro. Con 1,7:1 no se lee, así que sobre claro el manuscrito va en **rosa** (como en la web y en las slides). Ver `decisiones.md`, punto 2.
+> El manuscrito (callout) en lima sobre fondo claro da 1,7:1 y no se lee, así que sobre claro va en **rosa** (como en la web y en las slides). Ver `decisiones.md`, punto 2.
 >
-> La lámina "Anterior / Nuevo" del Figma dice que el nuevo lima "admite texto sobre fondo blanco". No es así: 1,7:1 está muy por debajo de 3:1. Lo que sí admite es **texto verde oscuro encima** (8,3:1), algo que el lima antiguo `#ABF600` también permitía. Ver `decisiones.md`, punto 17.
+> El lima **no** admite texto sobre fondo blanco: 1,7:1 está muy por debajo de 3:1. Lo que sí admite es **texto verde oscuro encima** (8,3:1). Ver `decisiones.md`, punto 17.
 
-## Errores del Figma en los valores
+## Valores exactos
 
-Los colores que pinta el Figma coinciden con los hex de esta guía (comprobado en los rellenos del PDF). Hay tres despistes de rotulación que no cambian nada:
-
-- **Gris oscuro**: la ficha dice `RGB 92 102 105`, pero el relleno y el HSL (160 10 40) son `#5C7069` = **RGB 92 112 105**. Vale el hex.
-- **Nombres de los neutros**: la ficha de neutros los llama negro, gris oscuro, medio, claro y sutil; la lámina de proporción, "neutral oscuro, medio, suave y claro". Son los mismos cuatro grises (`#5C7069`, `#9DAFA9`, `#C7D1CE`, `#F4F6F5`); en THC se usan los nombres de la ficha.
-- **Verde claro distinto en la última página**: la última lámina de proporción del PDF pinta el verde claro como `#F4FAF1`. Es un boceto; vale `#EAFFBF`.
+- **Gris oscuro**: `#5C7069` = RGB 92 112 105 (HSL 160 10 40). Si ves otro RGB en algún material antiguo, vale el hex.
+- **Neutros**: se llaman negro, gris oscuro, medio, claro y sutil (`#1C2125`, `#5C7069`, `#9DAFA9`, `#C7D1CE`, `#F4F6F5`).
+- **Verde claro**: siempre `#EAFFBF`.
 
 ## Degradados y efectos
 

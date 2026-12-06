@@ -1,13 +1,13 @@
 # 10. Iconografía
 
-> Librería: Phosphor Icons (MIT), peso light, en `iconos/`. Referencias de uso: `referencias/06-*`.
+> Librería: Phosphor Icons (MIT), peso light, en `iconos/`.
 > Láminas: `ejemplos/iconografia.png` (uso) e `iconos/_hoja.png` (subconjunto de marca).
 
 Los iconos aportan la estructura y el rigor que se espera de expertos en producto digital. Como DM Sans, garantizan una ejecución limpia, y son el lienzo sobre el que destacan los garabatos: **los iconos aseguran que el sistema funcione; los garabatos, que la marca emocione.**
 
 ## Librería: Phosphor, peso light
 
-- **[Phosphor Icons](https://phosphoricons.com)**: unos 1.500 iconos, cada uno en seis pesos (thin, light, regular, bold, fill, duotone). Geometría redonda y abierta, terminaciones redondeadas: la misma familia visual que DM Sans y lo más cercano al "outlined 300" del Figma.
+- **[Phosphor Icons](https://phosphoricons.com)**: unos 1.500 iconos, cada uno en seis pesos (thin, light, regular, bold, fill, duotone). Geometría redonda y abierta, terminaciones redondeadas: la misma familia visual que DM Sans, outlined y de trazo fino.
 - **Licencia MIT**: uso comercial libre, se puede modificar y redistribuir sin atribución visible. Solo hay que conservar el aviso de licencia al redistribuir los archivos (`iconos/LICENSE-Phosphor.txt`).
 - **Peso de marca: light.** Regular solo en tamaños pequeños (ver tabla). Nunca thin, bold ni duotone. Fill solo para el estado "activo" de un control (una estrella marcada, una pestaña seleccionada).
 

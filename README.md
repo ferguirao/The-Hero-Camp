@@ -4,7 +4,7 @@ Skills para que Claude trabaje con el estilo, los formatos y el contenido de The
 
 El repo separa dos cosas:
 
-- **`marca/`: el branding.** La guía de estilos completa (empieza por [`marca/DESIGN.md`](marca/DESIGN.md)), los tokens, logos, fuentes, ilustraciones y referencias del Figma, y la skill `thc-estilos` para aplicarla a cualquier pieza. Es la fuente de verdad de colores, fuentes y recursos.
+- **`marca/`: el branding.** La guía de estilos completa (empieza por [`marca/DESIGN.md`](marca/DESIGN.md)), los tokens, logos, fuentes, ilustraciones, el PDF de referencia (`marca/referencia/THC-Referencia-Marca.pdf`) y la skill `thc-estilos` para aplicarla a cualquier pieza. **Este repositorio es la fuente de verdad** de colores, fuentes y recursos.
 - **`plugins/`: las aplicaciones.** Skills de un formato concreto (web, presentaciones, carruseles) que toman la marca de `marca/`.
 
 | Plugin | Skill | Para qué |

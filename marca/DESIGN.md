@@ -2,7 +2,9 @@
 
 Esta es la guía de la marca de The Hero Camp y el punto de partida para crear cualquier pieza con ella: web, slide, post, documento, email o vídeo. Lee esta página entera y baja a `guia/` cuando necesites el detalle.
 
-**Antes de crear nada, mira las láminas de [`ejemplos/`](ejemplos/README.md)**: combinaciones por fondo, jerarquía tipográfica, fotografía, iconos, ilustraciones, logo, elementos web, sí y no, y una secuencia completa. Los valores exactos están en `tokens/` y los archivos en `logos/`, `ilustraciones/`, `iconos/`, `fuentes/` y `fotografia/`.
+**Antes de crear nada, mira las láminas de [`ejemplos/`](ejemplos/README.md)**: combinaciones por fondo, jerarquía tipográfica, fotografía, iconos, ilustraciones, logo, elementos web, sí y no, y una secuencia completa. Los valores exactos están en `tokens/` y los archivos en `logos/`, `ilustraciones/`, `iconos/`, `fuentes/` y `fotografia/`. Todo junto, en un PDF: [`referencia/THC-Referencia-Marca.pdf`](referencia/THC-Referencia-Marca.pdf).
+
+**La fuente de verdad es este repositorio.** Si una captura, un PDF o un diseño anterior dice otra cosa, manda lo que está aquí. Las decisiones están cerradas en `guia/decisiones.md`.
 
 ## Esencia
 
@@ -64,7 +66,7 @@ Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios 
 - [ ] Como mucho un garabato o una ilustración de línea por pieza, elegido por significado y sin tapar texto.
 - [ ] Fotos reales y con permiso; iconos solo Phosphor light, sueltos y en el color del texto.
 - [ ] Un solo registro (expresivo o editorial).
-- [ ] Comparada con la lámina o la referencia del Figma que le toca (`ejemplos/README.md`).
+- [ ] Comparada con la lámina que le toca (`ejemplos/README.md`).
 
 ## Qué hay en esta carpeta
 
@@ -80,7 +82,7 @@ marca/
   iconos/light|regular      subconjunto de iconos Phosphor con indice.json y licencia MIT
   fotografia/               fotos de ejemplo para los patrones de imagen
   ejemplos/                 láminas hechas con los tokens (qué va con qué) y su fuente
-  referencias/              páginas del Figma del rebranding
+  referencia/               PDF de referencia con todas las láminas y su generador
   skills/thc-estilos/       skill para que Claude aplique esta guía a cualquier pieza
   .claude-plugin/           esta carpeta es también el plugin "marca"
 ```
@@ -89,15 +91,15 @@ marca/
 
 | Carpeta | Viene de |
 | --- | --- |
-| `logos/svg/logo-apilado-*` | Skill `thc-marca` (retirada; estaba en `plugins/comunicacion`), mismos vectores que el Figma |
+| `logos/svg/logo-apilado-*` | Skill `thc-marca` (retirada; estaba en `plugins/comunicacion`), mismos vectores que la web |
 | `logos/svg/logo-horizontal-*`, `logo-simbolo-arriba-*`, `*-bicolor-*` | Reconstruidos con las letras del apilado sobre los PNG de Course-Builder (ver `guia/07-logo.md`) |
 | `logos/svg/simbolo-*` | Web, `src/components/BrandMark.astro` |
 | `logos/png/` | Course-Builder, `compartido/marca/logo/` |
-| `ilustraciones/` | Course-Builder, `compartido/marca/ilustraciones/` (extraídas del Figma "Recursos visuales") |
-| `ilustraciones/linea/`, `ilustraciones/contorno/` | Extraídas en vector del PDF "THC - Website" (págs. 49-56, 62-71, 81); la persona, trazada del JPEG del PDF (págs. 82-90) |
+| `ilustraciones/` | Course-Builder, `compartido/marca/ilustraciones/` |
+| `ilustraciones/linea/`, `ilustraciones/contorno/` | Vectores del diseño de marca; la persona es un trazado provisional de un JPEG (ver `guia/08-ilustraciones.md`) |
 | `iconos/` | Phosphor Icons 2.1 (`@phosphor-icons/core`, MIT), renombrados en español |
 | `fuentes/web/` | Web, `public/assets/*.woff2` |
 | `fuentes/escritorio/` y licencias | Repositorio de Google Fonts |
-| `referencias/` | PDF "THC - Website" exportado del Figma |
+| `referencia/` | Generado con `referencia/fuente/generar.py` a partir de los tokens, los logos, las ilustraciones y las láminas de `ejemplos/` |
 | `fotografia/` | Web, `public/assets/` (fotos y retratos del equipo) |
 | `tokens/componentes-web.css` | Web, `public/styles.css`, `interactions.css`, `refinements.css`, `forms-access.css`, pasados a los tokens |
