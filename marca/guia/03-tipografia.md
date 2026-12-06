@@ -27,22 +27,62 @@ Es lo que más se estropea por abuso.
 
 ## Escala
 
-Del Figma (`referencias/02-tipografia-escala.jpg`). Los px son para web con Body M = 16 px; para slides, redes o papel se multiplica (ver `05-formatos-y-layouts.md`).
+Del Figma (`referencias/02-tipografia-escala.jpg`). Los px son para web con Body M = 16 px; para slides, redes o papel se multiplica (ver `05-formatos-y-layouts.md`). El interletrado (tracking) y el interlineado de cada nivel están en la sección siguiente.
 
-| Estilo | Fuente | Tamaño base | Peso | Interlínea | Notas |
-| --- | --- | --- | --- | --- | --- |
-| H1 | DM Sans | 48 px | 600 | 1.1 | Un H1 por pieza |
-| H2 | DM Sans | 36 px | 400 | 1.15 | Titular de sección; la expresión clave puede ir en 700 |
-| H3 | DM Sans | 28 px | 600 | 1.2 | |
-| H4 | DM Sans | 24 px | 600 | 1.25 | |
-| H5 | DM Sans | 18 px | 600 | 1.3 | |
-| H6 / etiqueta | DM Sans | 14 px | 600 | 1.3 | MAYÚSCULAS, tracking +0.06em |
-| Body L | DM Sans | 18 px | 400 | 1.5 | Entradillas |
-| Body M | DM Sans | 16 px | 400 | 1.5 | Texto por defecto |
-| Body S | DM Sans | 14 px | 400 | 1.45 | Texto secundario |
-| Body XS | DM Sans | 12 px | 400 | 1.4 | Notas al pie, créditos. Nunca menos |
-| Botón L / M | DM Sans | 18 / 16 px | 700 | 1.2 | |
-| Overline | Permanent Marker | 18 px | 400 | 1.2 | El kicker manuscrito encima del titular |
+| Estilo | Fuente | Tamaño base | Peso | Notas |
+| --- | --- | --- | --- | --- |
+| H1 | DM Sans | 48 px | 600 | Un H1 por pieza |
+| H2 | DM Sans | 36 px | 400 | Titular de sección; la expresión clave puede ir en 700 |
+| H3 | DM Sans | 28 px | 600 | |
+| H4 | DM Sans | 24 px | 600 | |
+| H5 | DM Sans | 18 px | 600 | |
+| H6 / etiqueta | DM Sans | 14 px | 600 | MAYÚSCULAS |
+| Body L | DM Sans | 18 px | 400 | Entradillas |
+| Body M | DM Sans | 16 px | 400 | Texto por defecto |
+| Body S | DM Sans | 14 px | 400 | Texto secundario |
+| Body XS | DM Sans | 12 px | 400 | Notas al pie, créditos. Nunca menos |
+| Botón L / M | DM Sans | 18 / 16 px | 700 | |
+| Overline | Permanent Marker | 18 px | 400 | El kicker manuscrito encima del titular, en MAYÚSCULAS |
+
+## Interletrado e interlineado
+
+Cada nivel tiene su interletrado (tracking, `letter-spacing`) y su interlineado (`line-height`). Se dan en **em** y **sin unidad**, así que valen igual al multiplicar la escala para slides, redes o papel: no hay que recalcularlos por formato. En Figma, el tracking en em × 100 es el porcentaje del panel de texto (−0.02em = −2 %); el interlineado sin unidad × 100, el porcentaje de *line height* (1.1 = 110 %).
+
+La regla de fondo: **cuanto más grande el texto, más apretado** (tracking más negativo, interlineado más corto); el texto de lectura va a 0 y con aire; las mayúsculas pequeñas se abren.
+
+Hay dos columnas porque hay dos registros (`06-elementos-graficos.md`). El **editorial** (slides, documentos, materiales de sesión) es el del Figma: titulares casi sin apretar y con algo más de aire. El **expresivo** (web, campañas, redes) aprieta más los titulares grandes en 700, como la portada de la web. El texto de lectura, el manuscrito y las etiquetas son iguales en los dos.
+
+| Nivel | Tracking editorial | Tracking expresivo | Interlineado editorial | Interlineado expresivo |
+| --- | --- | --- | --- | --- |
+| Display (titular de portada; en web, ≥ 64 px) | −0.03em | −0.045em | 1.05 | 1.02 |
+| H1 | −0.02em | −0.04em | 1.1 | 1.05 |
+| H2 | −0.02em | −0.04em | 1.15 | 1.1 |
+| H3 | −0.01em | −0.03em | 1.2 | 1.15 |
+| H4 | −0.01em | −0.02em | 1.25 | 1.2 |
+| H5 | 0 | −0.01em | 1.3 | 1.3 |
+| Sub | El del titular al que acompaña | | El del titular | |
+| H6 / etiqueta / kicker (MAYÚSCULAS) | +0.06em | +0.06em | 1.3 | 1.3 |
+| Etiqueta ≤ 12 px (MAYÚSCULAS, pie de web, chips) | +0.08em | +0.08em | 1.3 | 1.3 |
+| Cita destacada (DM Sans 400–500 grande) | −0.02em | −0.025em | 1.25 | 1.2 |
+| Cifra grande (700, números tabulares) | −0.04em | −0.05em | 1 | 1 |
+| Body L / Large text | 0 | 0 | 1.5 | 1.5 |
+| Body M | 0 | 0 | 1.5 | 1.5 |
+| Body S | 0 | 0 | 1.45 | 1.45 |
+| Body XS / footnotes | 0 | 0 | 1.4 | 1.4 |
+| Botón L / M | 0 | 0 | 1.2 | 1.2 |
+| Permanent Marker (overline, callout, pegatina) | 0 (hasta +0.02em) | 0 (hasta +0.02em) | 1.1 | 1.1 |
+
+Cómo aplicarla:
+
+- **Texto de lectura grande.** En slides y redes el cuerpo sube a 30–40 px; ahí el interlineado baja a **1.35** (el Figma usa 1.3 en el cuerpo de sus slides a 30–36 px). Large text se queda en 1.5 porque son una o dos líneas.
+- **Titular de varias líneas.** Con el interlineado de la tabla; si el titular lleva el sub debajo, van en el mismo bloque y con el mismo interlineado, sin margen entre ellos.
+- **Permanent Marker en mayúsculas.** Nunca tracking negativo: las mayúsculas manuscritas se empastan. 0 por defecto (es lo que usa el Figma); +0.01em a +0.02em si va pequeño (18–24 px) o sobre fondo oscuro. Interlineado 1.1: como va en mayúsculas no tiene descendentes y aguanta apretado; si un acento ocupa dos líneas, revisa antes si sobra texto.
+- **Etiquetas en mayúsculas** (H6, kicker, chips, rótulos del pie): siempre abiertas, nunca a 0. Cuanto más pequeñas, más tracking.
+- **Cifras.** Interlineado 1 porque van solas en su línea; con `font-variant-numeric: tabular-nums`.
+- **Botones** de una línea: interlineado 1.2 (o 1 si el alto lo da el relleno).
+- **Lo que no se hace:** tracking positivo en minúsculas, tracking negativo en texto de lectura o en Permanent Marker, interlineado por debajo de 1 en texto de varias líneas, o "a ojo" fuera de esta tabla.
+
+De dónde salen los valores: el Figma (medido en el PDF exportado) pone el cuerpo a tracking 0, los titulares de sus slides entre 0 y −0.02em con interlineado 1.1–1.2, el Large text a 1.5, el cuerpo de las slides a 1.3, la cita a 1.25 y la prueba de DM Sans en display a unos −0.045em; la web (`the-hero-camp-website`, portada) usa −0.045 / −0.04 / −0.03em en H1 / H2 / H3 en 700 con interlineado 1.04 / 1.08 / 1.15, cuerpo a 1.45–1.55 (aquí se fija en 1.5), etiquetas a +0.06–0.09em y el manuscrito a +0.01em. Tokens: `--tracking-*` e `--interlinea-*` en `tokens/tokens.css` (la clase `.registro-expresivo` cambia a la columna expresiva).
 
 ### Niveles de una composición
 
@@ -86,7 +126,7 @@ Lámina con la jerarquía aplicada en blanco/gris sutil, verde oscuro y verde cl
 ## Reglas generales
 
 - Titulares en minúscula normal (*sentence case*), nunca TODO MAYÚSCULAS salvo H6/etiquetas y los acentos en Permanent Marker.
-- Tracking ligeramente negativo en titulares (−0.02em); en display muy grande (≥ 64 px) se puede apretar hasta −0.04em.
+- Interletrado e interlineado por nivel y registro: tabla de "Interletrado e interlineado". Titulares apretados, texto de lectura a 0, mayúsculas abiertas, Permanent Marker nunca en negativo.
 - Destaca **una** expresión por titular: en 700 si el titular va en 400, o con el subrayado lima (`06-elementos-graficos.md`).
 - Líneas de texto de 45–75 caracteres. Sin justificar.
 - Alineación a la izquierda por defecto; centrado solo en titulares cortos y piezas simétricas (portadas de redes, citas).

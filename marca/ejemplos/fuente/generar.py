@@ -71,23 +71,56 @@ open(f'{M}/ejemplos/fuente/combinaciones-por-fondo.html','w').write(page('Combin
  '<div class="lamina-t">Color · combinaciones por fondo</div><div class="lamina-h">El fondo decide <b>todo lo demás</b>: titular, texto, apoyo, manuscrito, acción, garabato y logo.</div><div class="grid">'+cards+'</div>'))
 
 # ---------- 2. Jerarquía tipográfica ----------
+# Usa los tokens de interletrado e interlineado (guia/03-tipografia.md); la tarjeta va en registro editorial.
 def jer(bg,head,sub,body,call,foot,kick,callc,label):
     return f'''<div class="j" style="background:{bg}">
 <div style="color:{kick}" class="k">CONCEPTO · H6 kicker</div>
-<div class="mk" style="color:{callc};font-size:24px;margin-top:28px">Mismo ADN, nueva energía</div>
-<div style="color:{head};font-size:46px;font-weight:600;line-height:1.05;letter-spacing:-.025em;margin-top:6px">De cursos a un ecosistema</div>
-<div style="color:{sub};font-size:46px;font-weight:400;line-height:1.05;letter-spacing:-.025em">de crecimiento</div>
-<div style="color:{body};font-size:20px;line-height:1.5;margin-top:30px;max-width:520px">Cada programa se entiende como parte de una hoja de ruta, conectado con el valor real que el alumno aporta a su empresa.</div>
-<div style="color:{foot};font-size:13px;margin-top:40px">Nota al pie · Body XS · fuente: Figma del rebranding</div>
+<div class="mk" style="color:{callc};font-size:24px;margin-top:28px">Mismo ADN</div>
+<div class="tt" style="color:{head};font-weight:600;margin-top:6px">De cursos a un ecosistema</div>
+<div class="tt" style="color:{sub};font-weight:400">de crecimiento</div>
+<div style="color:{body};font-size:20px;line-height:var(--interlinea-body-l);margin-top:30px;max-width:520px">Cada programa se entiende como parte de una hoja de ruta, conectado con el valor real que el alumno aporta a su empresa.</div>
+<div style="color:{foot};font-size:13px;line-height:var(--interlinea-body-xs);margin-top:40px">Nota al pie · Body XS · fuente: Figma del rebranding</div>
 <div class="lab">{label}</div></div>'''
-css2='<style>.row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.j{position:relative;padding:40px;height:560px}.k{font-size:13px;font-weight:600;letter-spacing:.08em}.lab{position:absolute;bottom:16px;right:20px;font-size:12px;opacity:.6;color:inherit}</style>'
+css2='''<style>.row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.j{position:relative;padding:40px;height:540px}
+.k{font-size:13px;font-weight:600;letter-spacing:var(--tracking-h6);line-height:var(--interlinea-h6)}
+.mk{letter-spacing:var(--tracking-acento);line-height:var(--interlinea-acento)}
+.tt{font-size:46px;letter-spacing:var(--tracking-h1);line-height:var(--interlinea-h1)}
+.lab{position:absolute;bottom:16px;right:20px;font-size:12px;opacity:.6;color:inherit}</style>'''
 b2=jer('#F4F6F5','var(--thc-verde-oscuro)','var(--thc-verde-oscuro)','var(--thc-negro)','','var(--thc-gris-oscuro)','var(--thc-gris-oscuro)','var(--thc-rosa)','')
 b2+=jer('#003133','#fff','#fff','#fff','','var(--thc-gris-medio)','var(--thc-gris-medio)','var(--thc-lima)','')
 b2+=jer('#EAFFBF','var(--thc-verde-oscuro)','var(--thc-verde-oscuro)','var(--thc-negro)','','var(--thc-gris-oscuro)','var(--thc-gris-oscuro)','var(--thc-verde-oscuro)','')
 leg='''<div class="leg"><span><b>Kicker</b> H6 mayúsculas o Permanent Marker</span><span><b>Callout</b> Permanent Marker, ≤30 caracteres, uno</span><span><b>Headline</b> DM Sans 600</span><span><b>Sub</b> mismo tamaño y color que el titular, en 400</span><span><b>Body</b> DM Sans 400, negro o blanco</span><span><b>Footnote</b> Body XS, gris oscuro o gris medio</span></div>'''
-css2+='<style>.leg{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:24px;font-size:14px;color:var(--thc-gris-oscuro)}.leg b{color:var(--thc-verde-oscuro)}</style>'
+css2+='''<style>.leg{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:24px;font-size:14px;color:var(--thc-gris-oscuro)}.leg b{color:var(--thc-verde-oscuro)}</style>'''
+# Interletrado e interlineado: cada nivel escrito con sus valores, editorial y expresivo
+niveles=[
+ # nombre, estilo de muestra, texto, tracking ed, lh ed, tracking ex, lh ex, nota
+ ('Display','font-size:64px;font-weight:600','Del curso<br>al impacto','display','−0.03em','1.05','−0.045em','1.02','portadas; en web ≥ 64 px'),
+ ('H1','font-size:48px;font-weight:600','Un ecosistema<br>de crecimiento','h1','−0.02em','1.1','−0.04em','1.05',''),
+ ('H2','font-size:36px;font-weight:400','Lo que te llevas <b>a tu equipo</b>','h2','−0.02em','1.15','−0.04em','1.1','la expresión clave en 700'),
+ ('H3','font-size:28px;font-weight:600','Sesiones en directo','h3','−0.01em','1.2','−0.03em','1.15',''),
+ ('H6 · kicker','font-size:14px;font-weight:600;text-transform:uppercase','Programa · 12 semanas','h6','+0.06em','1.3','+0.06em','1.3','+0.08em si va a 12 px'),
+ ('Body M','font-size:16px;font-weight:400;max-width:420px','Cada programa es parte de una hoja de ruta, conectado con el valor real que el alumno aporta a su empresa.','body-m','0','1.5','0','1.5','1.35 si el cuerpo va a 30–40 px'),
+ ('Permanent Marker','font-size:24px;font-family:var(--fuente-acento);text-transform:uppercase','¿Y ahora qué?','acento','0','1.1','0','1.1','nunca negativo; hasta +0.02em'),
+ ('Cifra','font-size:56px;font-weight:700;font-variant-numeric:tabular-nums','+1.200','cifra','−0.04em','1','−0.05em','1','números tabulares'),
+]
+filas=''
+for n,est,txt,tok,te,le,tx,lx,nota in niveles:
+    trk=f'var(--tracking-{tok})' if tok not in ('body-m',) else 'var(--tracking-texto)'
+    lh=f'var(--interlinea-{tok})'
+    muestra=lambda cls: f'<div class="{cls}"><div style="{est};letter-spacing:{trk};line-height:{lh};color:var(--thc-verde-oscuro)">{txt}</div></div>'
+    filas+=f'''<div class="fila"><div class="nv"><b>{n}</b><span>{nota}</span></div>
+{muestra('m')}<div class="v">{te}<br><small>{le}</small></div>
+{muestra('m registro-expresivo')}<div class="v">{tx}<br><small>{lx}</small></div></div>'''
+tabla=f'''<div class="lamina-t" style="margin-top:56px">Interletrado e interlineado por nivel</div>
+<div class="cab"><span></span><span>Editorial · slides y documentos</span><span>tracking<br>interlínea</span><span>Expresivo · web y redes</span><span>tracking<br>interlínea</span></div>{filas}'''
+css2+='''<style>.cab,.fila{display:grid;grid-template-columns:200px 1fr 110px 1fr 110px;gap:24px;align-items:center}
+.cab{font-size:12px;font-weight:600;letter-spacing:var(--tracking-etiqueta-xs);text-transform:uppercase;color:var(--thc-gris-oscuro);padding:12px 0;border-bottom:2px solid var(--thc-verde-oscuro)}
+.fila{padding:18px 0;border-bottom:1px solid var(--thc-gris-claro)}
+.nv b{display:block;font-size:15px;color:var(--thc-verde-oscuro)}.nv span{font-size:13px;color:var(--thc-gris-oscuro);line-height:1.4}
+.m b{font-weight:700}.m{background:var(--thc-gris-sutil);padding:16px 20px}
+.v{font-size:15px;font-weight:600;color:var(--thc-verde-oscuro);font-variant-numeric:tabular-nums}.v small{font-size:15px;font-weight:400;color:var(--thc-gris-oscuro)}</style>'''
 open(f'{M}/ejemplos/fuente/jerarquia-tipografica.html','w').write(page('Jerarquía tipográfica',1440,css2,
- '<div class="lamina-t">Tipografía · jerarquía en los tres fondos principales</div><div class="lamina-h">Seis niveles, <b>dos fuentes</b>. El color de cada nivel cambia con el fondo; el tamaño y el peso no.</div><div class="row">'+b2+'</div>'+leg))
+ '<div class="lamina-t">Tipografía · jerarquía en los tres fondos principales</div><div class="lamina-h">Seis niveles, <b>dos fuentes</b>. El color de cada nivel cambia con el fondo; el tamaño, el peso, el interletrado y el interlineado no.</div><div class="row">'+b2+'</div>'+leg+tabla))
 
 # ---------- 3. Sí / No ----------
 pairs=[

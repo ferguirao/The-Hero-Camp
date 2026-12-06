@@ -31,7 +31,8 @@ Proporción: blanco ≈ verde oscuro (30 % cada uno) > verde claro (23 %) > lima
 - **DM Sans** para todo. Pesos 400, 600 y 700.
 - **Permanent Marker** solo para acentos y siempre en MAYÚSCULAS: ≤ 30 caracteres, ≤ 20 % de la superficie, una vez por bloque, siempre recto (ningún texto se gira).
 - Escala base (×2 en slides 1920, ×2,25 en redes 1080): H1 48/600 · H2 36/400 · H3 28/600 · H4 24/600 · H5 18/600 · H6 14/600 mayúsculas · Body 18/16/14/12 · Botón 18/16 en 700.
-- Titulares en minúscula normal, tracking −0.02em, una expresión destacada.
+- Titulares en minúscula normal, una expresión destacada.
+- Interletrado e interlineado por nivel (en em y sin unidad, valen en cualquier formato). Editorial (slides, documentos) / expresivo (web, redes): H1 −0.02em·1.1 / −0.04em·1.05 · H2 −0.02em·1.15 / −0.04em·1.1 · H3 −0.01em·1.2 / −0.03em·1.15 · display de portada −0.03em·1.05 / −0.045em·1.02. En los dos: cuerpo a 0 con 1.5 (1.35 si va a 30–40 px en slides o redes), etiquetas en mayúsculas +0.06em (+0.08em a 12 px), Permanent Marker a 0 (nunca negativo) con 1.1, cifras grandes con interlineado 1.
 → [guia/03-tipografia.md](guia/03-tipografia.md)
 
 ## Espacio y formatos
@@ -58,6 +59,7 @@ Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios 
 - [ ] Solo colores de la paleta; ningún gris ni lima "a ojo".
 - [ ] El texto respeta la tabla de color por fondo (nada oscuro sobre verde oscuro, nada de lima como texto sobre claro).
 - [ ] DM Sans en todo salvo los acentos en Permanent Marker, cortos y uno por bloque.
+- [ ] Interletrado e interlineado de la tabla de `guia/03-tipografia.md` para cada nivel y el registro de la pieza.
 - [ ] Una idea por pieza o pantalla, mucho blanco, todo alineado a la retícula.
 - [ ] Logo desde `logos/`, con su zona libre y en el color que toca.
 - [ ] Como mucho un garabato por pieza, elegido por significado y sin tapar texto.
