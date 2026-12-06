@@ -2,7 +2,7 @@
 
 Mira estas láminas antes de crear cualquier pieza. Están hechas con los tokens y archivos de esta carpeta, así que enseñan el diseño vigente: la fuente de verdad es este repositorio.
 
-- **Láminas (`ejemplos/*.png`)**: qué va con qué. Sus fuentes HTML están en `ejemplos/fuente/`: si cambias un token, vuelve a renderizarlas.
+- **Láminas (`ejemplos/*.png`)**: qué va con qué. Sus fuentes HTML están en `ejemplos/fuente/` (solo en el repositorio, no en el `.zip`): si cambias un token, vuelve a renderizarlas.
 - **PDF de referencia (`referencia/THC-Referencia-Marca.pdf`)**: todas las láminas juntas, con portada, paleta, contrastes, familias y escala tipográfica. Se regenera con `referencia/fuente/generar.py`.
 
 ## Qué mirar según lo que vayas a hacer

@@ -32,6 +32,7 @@ Comparadas con los mismos 12 iconos junto a DM Sans y un garabato (6 dic 2026). 
   <i class="ph-light ph-calendar-blank" aria-hidden="true"></i>
   ```
   O pega el SVG de `iconos/light/` en línea: usa `fill="currentColor"`, así que toma el color del texto.
+  En el `.zip` de la skill `thc-estilos` no hay carpetas `light/` y `regular/`: cada peso es un sprite (`iconos/light.svg`, `iconos/regular.svg`) con un `<symbol id="nombre">` por icono. En web, pega el sprite oculto y usa `<svg width="24" height="24"><use href="#acuerdo"/></svg>`; para el SVG suelto, `python3 extraer-svg.py marca/iconos/light.svg acuerdo`.
 - **React**: `npm i @phosphor-icons/react` → `<CalendarBlank weight="light" />`.
 - **Astro, Slidev, Vue (Iconify)**: `npm i -D @iconify-json/ph` → nombre `ph:calendar-blank-light` (`<Icon name="ph:calendar-blank-light" />` con astro-icon; `<ph-calendar-blank-light />` en Slidev).
 - **Documentos y presentaciones fuera de código** (Google Slides, Keynote, PowerPoint): inserta el SVG de `iconos/light/` y cámbiale el color.

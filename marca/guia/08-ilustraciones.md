@@ -12,6 +12,8 @@ Reflejamos el rastro del pensamiento creativo y la impronta humana que transform
 | **Ilustraciones de línea** | 5 dibujos grandes de trazo continuo, protagonistas de una portada o un separador | `ilustraciones/linea/` | Solo portadas, separadores y cierres |
 | **Garabatos de contorno** | 9 dibujos huecos de trazo doble (calavera, corona, rayo, trébol…) | `ilustraciones/contorno/` | Como un garabato, o en racimo en un separador |
 
+En el `.zip` de la skill `thc-estilos` los 93 garabatos de `ilustraciones/*.svg` van en un solo sprite, `ilustraciones/principal.svg` (un `<symbol id="nombre">` por archivo), por el límite de 200 archivos de claude.ai; `extraer-svg.py` saca cualquiera como SVG suelto. Confeti, contorno y línea siguen sueltos.
+
 Las tres están en `ilustraciones/indice.json` (campo `coleccion`: `principal`, `confeti`, `linea`, `contorno`).
 
 ## Qué hay
