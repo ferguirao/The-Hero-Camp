@@ -97,7 +97,7 @@ Nueve dibujos de trazo doble (huecos por dentro), con más presencia que los gar
 - **Posición:** en las esquinas, sangrando si es grande. Que no tape texto.
 - **Giro:** entre −10° y 10°.
 - **Con foto:** un garabato encima de una foto (rayo, flecha, destello) en lima o blanco, pequeño, señalando el sujeto. Nunca tapando una cara.
-- **Iconos ≠ garabatos:** si hace falta explicar una función o un estado, es un icono (`09-iconografia.md`); si hace falta emoción o énfasis, es un garabato.
+- **Iconos ≠ garabatos:** si hace falta explicar una función o un estado, es un icono (`10-iconografia.md`); si hace falta emoción o énfasis, es un garabato.
 
 ## Licencia
 

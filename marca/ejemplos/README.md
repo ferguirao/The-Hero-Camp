@@ -26,7 +26,7 @@ Dos tipos de imagen, para mirar antes de crear cualquier pieza:
 | Cómo tratar una foto (color, B/N, velo, caja, silueta, círculo) y encuadrarla | `ejemplos/fotografia-tratamiento.png` |
 | Qué layout de foto usar en cada formato (slides, web, email, redes) y con qué proporción | `ejemplos/fotografia-layouts.png` |
 | Botones, formularios, cabecera, pestañas, tarjetas, acordeón, avisos | `ejemplos/elementos-web.png` |
-| Los iconos | `referencias/06-iconos-uso.jpg` |
+| Qué icono usar, a qué tamaño y color, y cuándo es un garabato | `ejemplos/iconografia.png`, `iconos/_hoja.png` (el Figma, `referencias/06-iconos-uso.jpg`, enseña Material: toma de él el uso, no la librería) |
 | El concepto | `referencias/01-concepto-mismo-adn.jpg`, `01-concepto-bases.jpg`, `01-concepto-posicionamiento.jpg` |
 
 > Ojo con los ejemplos del Figma: algunos usan un lila y un rosa muy claro que no están en la paleta (`guia/decisiones.md`, punto 12). Toma de ellos la composición, no esos colores.
@@ -38,5 +38,6 @@ python3 -I ejemplos/fuente/generar.py                  # láminas 1-4
 python3 -I ejemplos/fuente/generar_web_e_imagen.py     # imágenes en la composición y elementos web
 python3 -I ejemplos/fuente/generar_fotografia.py       # fotografía: tratamiento y layouts por formato
 python3 -I ejemplos/fuente/generar_ilustraciones_y_logo.py  # ilustraciones de línea, hoja de línea y logo
+python3 -I ejemplos/fuente/generar_iconos.py           # iconografía y hoja de iconos/
 node ejemplos/fuente/capturar.js           # los convierte en PNG (necesita Playwright)
 ```
