@@ -25,7 +25,7 @@
 - **Marca:** colores, tipografías, fuente de acento solo donde toca, logo bien puesto.
 - **Datos:** nada inventado; lo que falta es `TODO(autor)` o `UNKNOWN`; las cifras ajenas llevan fuente.
 - **Imágenes:** crédito visible, nota de uso interno, memes marcados.
-- **Voz:** frases que explican qué pasó o qué muestra el dato; nada de eslóganes ni de muletillas de IA (`stop-slop` si está instalada).
+- **Voz:** frases que explican qué pasó o qué muestra el dato; nada de eslóganes ni de muletillas de IA (`guia/12-voz-y-escritura.md` de la marca; `stop-slop` si está instalada).
 - **Hilo:** test de las slides fantasma (solo los títulos cuentan el argumento).
 - **Ejercicios:** cada hands on trae duración, herramienta y enunciado de una frase.
 

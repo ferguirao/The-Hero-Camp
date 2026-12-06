@@ -47,6 +47,10 @@ Sigue los pasos en orden. Cada uno estrecha las opciones del siguiente.
 
 Las skills de un formato concreto (`thc-web`, `thc-presentaciones`, `thc-carrusel-caso`) deciden estructura y componentes de su formato. Los colores, las fuentes, el logo y los garabatos salen siempre de esta guía; si una skill de aplicación da otro valor, manda esta guía (ver `guia/decisiones.md`, punto 1).
 
+## El texto también es marca
+
+Si escribes o retocas el texto de la pieza (titulares, botones, un post, el cuerpo de un email), lee antes `guia/12-voz-y-escritura.md`: voz, reglas, lo que no se escribe y cómo es cada tipo de texto. Si el texto te lo dan literal, se respeta tal cual.
+
 ## No inventes
 
 - Ningún color fuera de la paleta, ningún gris "parecido", ninguna fuente nueva.

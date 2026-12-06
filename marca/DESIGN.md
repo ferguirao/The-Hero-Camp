@@ -55,6 +55,10 @@ Dos registros que no se mezclan: **expresivo** (web, redes: bordes 2 px verde os
 
 Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios (etiqueta encima, borde 2 px, foco con sombra rosa, error en rosa), cabecera, pestañas, tarjetas, acordeón, chips, pegatina y avisos, todos del registro expresivo. CSS de referencia en `tokens/componentes-web.css`. → [guia/11-elementos-web.md](guia/11-elementos-web.md), lámina `ejemplos/elementos-web.png`
 
+## Voz y escritura
+
+La voz tiene los mismos dos polos que el diseño: sabe de producto y habla como gente como tú, y manda lo primero. Frases concretas (un nombre, un ejemplo, un número), titulares que afirman, explicación en lugar de eslóganes y nada inventado. Hay una lista de palabras y estructuras que no se escriben. → [guia/12-voz-y-escritura.md](guia/12-voz-y-escritura.md)
+
 ## Comprobación antes de entregar
 
 - [ ] Solo colores de la paleta; ningún gris ni lima "a ojo".
@@ -66,6 +70,7 @@ Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios 
 - [ ] Como mucho un garabato o una ilustración de línea por pieza, elegido por significado y sin tapar texto.
 - [ ] Fotos reales y con permiso; iconos solo Phosphor light, sueltos y en el color del texto.
 - [ ] Un solo registro (expresivo o editorial).
+- [ ] El texto pasa la comprobación de `guia/12-voz-y-escritura.md`: titulares que afirman, nada genérico, nada inventado.
 - [ ] Comparada con la lámina que le toca (`ejemplos/README.md`).
 
 ## Qué hay en esta carpeta

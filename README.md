@@ -66,6 +66,7 @@ plugins/
       thc-carrusel-caso/          una carpeta por skill: SKILL.md y plantillas/
       thc-web/
       thc-presentaciones/         tema/ (Slidev), plantilla-charla/, guia/, referencia/
+evals/                            casos de prueba y rúbrica para medir lo que generan las skills (no va en los .zip)
 dist/                             un .zip por skill, para claude.ai (generado)
 empaquetar.sh                     sincroniza las plantillas con marca/ y regenera dist/
 scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentro de las plantillas y del tema de Slidev (--check para comprobar)
@@ -86,6 +87,7 @@ scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentr
    Debajo, las instrucciones. Plantillas, imágenes o datos van en la misma carpeta.
 3. Nombres en minúsculas y con guiones, empezando por `thc-`.
 4. Si usa la marca, di en el `SKILL.md` que use `thc-estilos` y toma colores, fuentes, logos e ilustraciones de `marca/`. No los copies: en el `SKILL.md`, ningún hex ni tamaño propio. Si lleva una plantilla HTML, pon bloques `/* >>> marca:tokens/tokens.css */ … /* <<< marca */` (o `<!-- >>> marca:logos/svg/… --> … <!-- <<< marca -->`) y deja que `scripts/sincronizar-plantillas.py` los rellene.
-5. Ejecuta `./empaquetar.sh` para regenerar los `.zip`, sube la versión en el `plugin.json` del plugin y haz commit con `dist/` incluido.
+5. Añade al menos un caso en `evals/casos/` con un encargo real de esa skill (ver [`evals/README.md`](evals/README.md)).
+6. Ejecuta `./empaquetar.sh` para regenerar los `.zip`, sube la versión en el `plugin.json` del plugin y haz commit con `dist/` incluido.
 
 Quien ya tenga las skills en claude.ai tiene que volver a subir el `.zip` de la que haya cambiado.

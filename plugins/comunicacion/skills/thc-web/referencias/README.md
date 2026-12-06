@@ -1,6 +1,6 @@
 # Referencias de la web de The Hero Camp
 
-Capturas de la web real (`the-hero-camp-website`) y de sus mockups de diseño. Son el listón de calidad de `thc-web`: antes de maquetar, elige la página que más se parezca a lo que te piden y adapta su estructura. La plantilla (`plantillas/pagina.html`) da el código; estas capturas enseñan cómo debe quedar.
+Capturas de la web real (`the-hero-camp-website`) y de sus mockups de diseño. Son el listón de calidad de `thc-web`: antes de maquetar, elige la página que más se parezca a lo que te piden y adapta su estructura. Si el encargo no se parece a ninguna (una cuenta atrás, una página de una sola idea), las capturas siguen marcando el acabado de cada recurso, pero la estructura sale del contenido (camino B de `SKILL.md`). La plantilla (`plantillas/pagina.html`) da el código; estas capturas enseñan cómo debe quedar.
 
 - `paginas/`: páginas enteras, `-escritorio.jpg` (1280 px, reducida a 960) y `-movil.jpg` (390 px).
 - `secciones/`: cada sección recortada, a 1280 px. El prefijo dice de qué página sale.

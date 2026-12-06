@@ -95,19 +95,7 @@ En primera persona, como lo diría el formador: directo, normal, con alguna fras
 
 Vale para el post y los slides. Si una frase podría estar en el post de cualquier otra consultora, se reescribe.
 
-Palabras prohibidas: potenciar, impulsar, desbloquear, transformar, transformador, clave (como adjetivo), sinergia, ecosistema, viaje, en el mundo actual, en un entorno cada vez más…, marcar la diferencia, llevar al siguiente nivel, sin duda, en definitiva, fascinante, apasionante, increíble, game changer, un antes y un después.
-
-Estructuras prohibidas:
-
-- Enumeraciones de tres por defecto. Si son dos cosas, dos.
-- "No es X, es Y."
-- Preguntas retóricas para abrir o "¿El resultado?".
-- La moraleja final ("Porque al final, lo importante es…").
-- Frases abstractas sin un nombre, un ejemplo, una situación o un número.
-- Guiones largos encadenando ideas.
-- Todas las frases con el mismo ritmo.
-
-Antes de entregar, léelo como si lo hubiera escrito otro y quita lo que suene a esto.
+Las palabras y estructuras que no se escriben están en `guia/12-voz-y-escritura.md` de la marca ("Lo que no se escribe"): léela antes de redactar y pásale su comprobación al terminar. Antes de entregar, lee el texto como si lo hubiera escrito otro y quita lo que suene a eso.
 
 ## 7. Qué entregas
 

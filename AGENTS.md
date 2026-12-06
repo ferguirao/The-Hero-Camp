@@ -30,7 +30,9 @@ Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf
 | Una regla de uso | `marca/guia/<tema>.md` y su resumen en `DESIGN.md`; si cierra una duda, `decisiones.md` | `./empaquetar.sh` |
 | Un logo, garabato o icono | `marca/logos/`, `marca/ilustraciones/` (+ `indice.json`), `marca/iconos/` (+ `indice.json`) | Láminas si salen en ellas, `./empaquetar.sh` |
 | Cómo se aplica la marca a cualquier pieza | `marca/skills/thc-estilos/SKILL.md` | `./empaquetar.sh` |
-| Una skill de formato (web, presentaciones, carrusel) | `plugins/comunicacion/skills/<skill>/` | `./empaquetar.sh` |
+| Una skill de formato (web, presentaciones, carrusel) | `plugins/comunicacion/skills/<skill>/` | Los casos de `evals/` de esa skill, antes y después (`evals/README.md`), y `./empaquetar.sh` |
+| Cómo se escribe (voz, titulares, lo que no se escribe) | `marca/guia/12-voz-y-escritura.md` y su resumen en `DESIGN.md` | `./empaquetar.sh` |
+| Un caso de prueba o la rúbrica | `evals/` | Nada: no va en los `.zip` |
 | Una skill nueva | ver "Añadir una skill" en el [README](README.md) | `./empaquetar.sh` y `marketplace.json` si es un plugin nuevo |
 
 ## Reglas
