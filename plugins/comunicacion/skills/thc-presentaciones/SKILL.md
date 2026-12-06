@@ -19,9 +19,16 @@ description: "Cómo hacer presentaciones de formación y charlas de The Hero Cam
 
 ## Presentaciones de formación y charlas (16:9)
 
-### 1. Mira la referencia
+### 1. Mira la referencia, lo justo para el encargo
 
-Abre `referencia/hojas/hoja-1.jpg` … `hoja-8.jpg` y lee `referencia/README.md` entero. De ahí salen la forma de ordenar el contenido (una pregunta por bloque, afirmación → prueba, una metáfora que vuelve, métodos numerados, caso propio en dos tiempos) y el catálogo de recursos visuales con el número de slide donde se ve cada uno. Cuando vayas a hacer una slide de un tipo, busca su número en el README, mira `referencia/slides/NNN.jpg` y copia su construcción de `referencia/secciones/*.md`.
+Lee siempre de `referencia/README.md` las secciones «Cómo está ordenado el contenido» y «Cómo se ve: los recursos y dónde están». El resto, según el tamaño del encargo:
+
+| Encargo | Qué abres |
+| --- | --- |
+| Hasta 10 slides (una presentación personal, una apertura, unas pocas slides sueltas) | `referencia/hojas/hoja-1.jpg` (la apertura de la charla) y, de la tabla de recursos, solo las slides de los recursos que vayas a usar |
+| Una charla o formación completa | Las ocho hojas (`hoja-1.jpg` … `hoja-8.jpg`) y la tabla «Las 88 slides» del README |
+
+Para ver cómo se construyó una slide concreta: su imagen en `referencia/slides/NNN.jpg` si está, y su frontmatter y su HTML en `referencia/secciones/`. **No abras esos archivos enteros** (algunos pasan de 100 KB): busca la slide y lee solo sus líneas, por ejemplo `grep -n "diapositiva 37 ·" referencia/secciones/*.md` y unas 8 líneas desde ahí. Lo mismo con `referencia/estilos-charla.css` y `estilos-slides.css`: busca la clase o el componente con `grep`.
 
 ### 2. Esqueleto y plan
 
@@ -53,39 +60,30 @@ Con `guia/maquetacion.md` y `guia/diseno-elegante.md`: layouts del tema (`portad
 - Web para compartir: `npm run build` (`slidev build --base ./`) y publica la carpeta `dist/` como artifact; quita `404.html` y `_redirects`. Un artifact admite como mucho 512 archivos.
 - Si `slidev build` falla por el minificador, entrega el PDF y dilo.
 
-**Cómo se trabaja con Fer una charla:**
+**Cuando quien pide la charla itera contigo:**
 
-- Fer itera slide a slide y manda notas "en feo" (número de slide + texto o captura). Procesa todos los mensajes aunque lleguen mientras trabajas.
+- Suele ir slide a slide, con notas rápidas (número de slide + texto o captura). Procesa todos los mensajes aunque lleguen mientras trabajas.
 - Los números de slide pueden desfasarse en uno cuando has insertado slides: identifica cada slide por su contenido antes de tocarla.
-- Si Fer da el texto literal, úsalo tal cual. Si das tú la vuelta al texto: frases que explican qué pasó o qué muestra el dato, nunca eslóganes.
+- Si te da el texto literal, úsalo tal cual. Si das tú la vuelta al texto: frases que explican qué pasó o qué muestra el dato, nunca eslóganes.
 - Todo lo que aportes tú (ejemplos, etiquetas, cifras, frases, imágenes que quitas o añades) se dice explícitamente al final de la respuesta.
 - Tras cada cambio, exporta a PNG solo las slides tocadas (`npx slidev export slides.md --format png --range N`) y míralas antes de publicar: desbordes, solapes, títulos que parten una expresión (arréglalo con `<span class="nb">`).
 - PDF cuando lo pidan: PNG de cada slide unidos en un PDF de imágenes, sin números de página.
 
-### Patrones visuales de la referencia (resumen)
+### Lo esencial del estilo de la referencia
 
-- **Sin marca THC en las slides de contenido:** se oculta el símbolo de arriba a la derecha y la cabecera vacía, y el contenido va centrado en vertical. Sin kicker gris en mono: el contexto lo da el logo.
-- **Logo de la empresa del caso arriba a la izquierda, encima del título:** icono de app a 34 px con esquinas de 9 px, o wordmark a 24 px. Nunca en la esquina derecha ni con texto debajo.
-- **Título de contenido en H2 (peso 400) con 700 solo en la expresión clave.** Slides de "solo una frase" a 2,6 rem peso 400, máximo 85 % de ancho.
-- **Permanent Marker en rosa** para preguntas al público ("¿Es un caso para multiproducto?"), transiciones ("Veamos otro ejemplo") y anotaciones sobre un visual ("← ACCIÓN"). Siempre en MAYÚSCULAS. En lima o amarillo sobre fondo oscuro. Siempre recto; uno por slide.
-- **Pasos de un método numerados en el título** con un círculo rosa y el número en Permanent Marker blanco (`.paso-n`). El subtítulo de la slide que abre el método dice cuántos pasos son.
-- **Stickies** rectangulares `#FFF3B0` (el sticky de la marca), sombra suave mínima y rectos, para barreras, soluciones o ideas sueltas. Un hueco sin resolver es un sticky con "?" en rosa y más grande.
-- **Caso en dos slides, problema → solución.** Problema: `lado-foto` con una captura real del producto, logo arriba a la izquierda, el problema en una frase y una pregunta en marker. Solución: un visual dibujado (pasos + una comparación antes/después con cifra), no una lista.
-- **Visuales dibujados como componentes Vue**, uno por idea: loops con una bola que recorre el ciclo, árboles de crecimiento, journeys con una barra por producto sobre las etapas, comparaciones con monedas o fichas. Lo que el ponente cuenta en dos tiempos se revela con clicks (`$clicks` de `useSlideContext` y `clicks: N` en el frontmatter).
-- **Cajas de dato**: el problema o el "antes" sobre gris sutil (con un manuscrito rosa si hace falta marcarlo), la solución sobre verde claro. Sin rosas claros ni otros colores fuera de la paleta.
-- **Separadores** con un garabato de la librería de la marca (`marca/ilustraciones/indice.json`) elegido por significado, en un color de marca.
-- **Fotos personales del equipo** como polaroid pegada al tablón: marco blanco, cinta amarilla, recta, y el logo de la empresa como pegatina redonda.
-- **Cierre:** foto a sangre en B/N con velo verde oscuro al 78 % (70–85 %, sin degradados) y el texto en blanco encima.
-- **Logos reales siempre** (SVG oficial o icono de la app), no nombres escritos. Nada de fotos de personajes públicos descargadas de la web.
+El detalle y las recetas están en `guia/diseno-elegante.md` y en la tabla de recursos de `referencia/README.md`. Lo que no puede faltar:
 
-**Cómo se ven** (de `diseno-elegante.md`):
-
-- Títulos de contenido en H2 (peso 400) con 700 solo en la parte clave. Los titulares grandes en 600, solo en portada, separadores, mensajes y preguntas.
-- Mucho blanco. Elementos repetidos sobre gris sutil con esquinas de 16 px, sin bordes ni sombras.
-- Jerarquía dentro de cada tarjeta: kicker H6 (DM Sans 600 en mayúsculas, gris oscuro) → título en 600 → texto en negro. Sin DM Mono: no es fuente de marca.
-- Verde claro solo para un elemento activo o un fondo de pregunta; verde oscuro para mensajes y separadores; lima para separadores y cifras.
-- Permanent Marker, siempre en MAYÚSCULAS y recto, en kicker de portada, preguntas, citas, callouts, números de paso y anotaciones sobre visuales (máx. 20 % de la slide, uno por slide). Si se cambian las `fonts` del headmatter, incluye `serif: Permanent Marker`. El tema ya carga las fuentes en local.
-- Imágenes reales (capturas, logos, fotos) por slot (`::foto::`, `::pantalla::`, `::cuerpo::`); visuales dibujados cuando el contenido tiene forma.
+- **Títulos de contenido en H2 (peso 400) con 700 solo en la expresión clave.** Los titulares grandes, en 600, solo en portada, separadores, mensajes y preguntas. Slides de "solo una frase" a 2,6 rem peso 400, máximo 85 % de ancho.
+- **Sin marca THC en las slides de contenido:** se oculta el símbolo de arriba a la derecha y la cabecera vacía, y el contenido va centrado en vertical. El contexto lo da el logo de la empresa del caso, arriba a la izquierda y encima del título (icono de app a 34 px con esquinas de 9 px, o wordmark a 24 px), nunca en la esquina derecha ni con texto debajo. Logos reales siempre (SVG oficial o icono de la app), no nombres escritos.
+- **Mucho blanco.** Elementos repetidos sobre gris sutil con esquinas de 16 px, sin bordes ni sombras. Dentro de cada tarjeta: kicker H6 (DM Sans 600 en mayúsculas, gris oscuro) → título en 600 → texto en negro.
+- **Color con trabajo:** verde claro solo para un elemento activo o un fondo de pregunta; verde oscuro para mensajes y separadores; lima para separadores y cifras. Cajas de dato: el problema o el "antes" sobre gris sutil, la solución sobre verde claro. Ningún color fuera de la paleta.
+- **Permanent Marker** en MAYÚSCULAS, recto y uno por slide (máx. 20 % de la slide): en rosa sobre claro para preguntas al público, transiciones y anotaciones sobre un visual; en lima o amarillo sobre oscuro. Si se cambian las `fonts` del headmatter, incluye `serif: Permanent Marker` (el tema ya carga las fuentes en local).
+- **Métodos numerados en el título** con un círculo rosa y el número en Permanent Marker blanco (`.paso-n`). La slide que abre el método dice cuántos pasos son.
+- **Stickies** rectangulares con el amarillo pálido del sticky, rectos, para barreras, soluciones o ideas sueltas. Un hueco sin resolver es un sticky con "?" en rosa y más grande.
+- **Caso en dos slides, problema → solución.** Problema: `lado-foto` con una captura real del producto, el problema en una frase y una pregunta en marker. Solución: un visual dibujado (pasos + antes/después con cifra), no una lista.
+- **Visuales dibujados como componentes Vue**, uno por idea (loops, árboles, journeys, comparaciones), cuando el contenido tiene forma; imágenes reales por slot (`::foto::`, `::pantalla::`, `::cuerpo::`) en el resto. Lo que se cuenta en dos tiempos se revela con clicks (`$clicks` de `useSlideContext` y `clicks: N` en el frontmatter).
+- **Separadores** con un garabato de la librería de la marca elegido por significado. **Cierre:** foto a sangre en B/N con velo verde oscuro al 78 % (70–85 %, sin degradados) y el texto en blanco encima.
+- **Fotos personales del equipo** como polaroid pegada al tablón: marco blanco, cinta amarilla, recta, y el logo de la empresa como pegatina redonda. Nada de fotos de personajes públicos descargadas de la web.
 - Historias, citas largas y fuentes de la persona ponente, en las notas del orador.
 
 ### Tipos de slide de la marca (piezas fuera de Slidev)

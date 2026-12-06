@@ -8,7 +8,7 @@ Qué hay en esta carpeta:
 | --- | --- |
 | `hojas/hoja-1.jpg` … `hoja-8.jpg` | Las 88 slides en hojas de contacto de 12, numeradas. Ábrelas primero |
 | `slides/NNN.jpg` | Las 32 slides que mejor enseñan cada patrón, a 960 px |
-| `secciones/*.md` | Cada slide con su frontmatter real (layout, clases) y el HTML que se renderizó. Es el «cómo se hizo» de cada slide: búscalo por número |
+| `secciones/*.md` | Cada slide con su frontmatter real (layout, clases) y el HTML que se renderizó. Es el «cómo se hizo» de cada slide. Son archivos grandes (hasta 120 KB): no los abras enteros, busca la slide con `grep -n "diapositiva N ·" secciones/*.md` y lee unas 8 líneas desde ahí |
 | `estilos-charla.css` | El `style.css` de la charla: el vocabulario de clases que se usó encima del tema (frases, cajas de dato, stickies, foto a sangre, cierre…) |
 | `estilos-slides.css` | Los `<style>` de cada slide y de los componentes dibujados (curvas, loops, journeys, árbol de usuarios), sin ámbito |
 

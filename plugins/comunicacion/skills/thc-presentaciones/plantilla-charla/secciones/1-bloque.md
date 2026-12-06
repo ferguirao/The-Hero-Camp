@@ -18,7 +18,7 @@ caja: false
 ---
 
 ::foto::
-<img src="/img/[foto].jpg" alt="[descripción]" />
+<div class="hueco-foto">FOTO: [descripción]. Sustitúyelo por <code>&lt;img src="/img/archivo.jpg" alt="…" /&gt;</code></div>
 
 ::default::
 

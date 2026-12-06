@@ -9,7 +9,7 @@ Los números de slide de la tabla son de aquel deck, que no viene con la skill; 
 | Slide | Qué es | Por qué funciona |
 |---|---|---|
 | **72** «Bien entendido, un MVP…» | `contenido` con título pequeño y dos tarjetas grises con icono | Título de 1,7 rem en **peso 400** y negrita solo en la frase que importa. Fondo de tarjeta **gris sutil** (nada de verde). Cada tarjeta tiene una jerarquía de cuatro niveles: etiqueta diminuta en gris → icono de trazo → título en negrita → texto en gris, regular. La negrita funciona porque debajo hay texto más ligero que la sostiene. Mucho aire, solo verde oscuro y grises. |
-| **65** «Landbot quería reducir…» | `lado-foto`, `lado: der`, foto en blanco y negro a sangre | Rompe la monotonía: una foto a sangre al lado de una slide de texto. Kicker mono arriba, título de 2 líneas, checklist con **solo la etiqueta en negrita** y el resto en regular. |
+| **65** «Landbot quería reducir…» | `lado-foto`, `lado: der`, foto en blanco y negro a sangre | Rompe la monotonía: una foto a sangre al lado de una slide de texto. Kicker H6 arriba (en aquel deck iba en DM Mono, que no es de marca), título de 2 líneas, checklist con **solo la etiqueta en negrita** y el resto en regular. |
 | **59** «Tenemos un roadmap con prioridades…» | `pregunta` sobre **verde claro**, frase de 3 rem en peso normal | El acento se usa como **fondo completo**, no como cajita, y el verde claro + verde oscuro dan una slide distinta de las blancas y las oscuras. Una sola palabra (o dos) con **subrayado de rotulador lima** a media altura de las letras, en mitad de la frase. Pie diminuto con una raya. |
 | **49** «¿Para qué sirve el mapa?» | `figura` con un SVG: camino con tramos, destino, ramas descartadas con ✕ y notas a mano | Cuenta con un dibujo lo que con palabras sería un párrafo («decidimos qué hacer, qué no y en qué orden»). Pocos elementos, una línea gruesa que manda, el rosa solo en lo descartado, texto a mano muy corto. |
 | **27** (y todas las de `pasos`) | `pasos` con menú persistente a la izquierda | El alumno ve siempre **dónde está** en el método; el paso activo en negrita, los demás atenuados sobre una foto difuminada. El contenido de cada slide queda a la derecha con su kicker y el paso actual. |
@@ -26,7 +26,7 @@ Las recetas buenas están como clases **nuevas y aditivas** en `tema/styles/patr
 | `.p-chips` + `.p-chip` / `.p-activo` | Filas de chips grises, con uno solo activo |
 | `layout: pregunta` + `class: p-pregunta`, `.p-resalte`, `.p-pie` | Pregunta con fondo de acento y subrayado de rotulador |
 | `class: p-visual` en `figura` + `.p-nota` | SVG dibujado y notas a mano (texto del SVG con `style`, no con atributos) |
-| `.p-sub`, `.p-aviso`, `.p-ico-s` | Subtítulo gris, aviso discreto, icono pequeño |
+| `.p-sub`, `.p-aviso`, `.p-ico-s` | Subtítulo, aviso discreto, icono pequeño. El sub de un titular va en el mismo color que el titular y en 400 (`marca/guia/decisiones.md`, punto 15) |
 
 ## Recetas
 
@@ -52,7 +52,7 @@ kicker: "MVP · La idea central"
 </div>
 ```
 
-Receta general para **cualquier grupo de 2 a 4 conceptos**: etiqueta → icono de trazo → título en negrita → texto regular en gris. Sustituye a las `.tarjeta` verdes.
+Receta general para **cualquier grupo de 2 a 4 conceptos**: etiqueta (H6, gris oscuro) → icono de trazo → título en 600 → texto regular en negro. Sustituye a las `.tarjeta` verdes.
 
 ### 2. Título fino con negrita solo en lo clave
 
@@ -102,7 +102,7 @@ Antes de dar un bloque por terminado, lee la columna de layouts del plan y compr
 ## Patrones a evitar
 
 1. **Todo en negrita.** Tarjetas, chips, «thumbs», eslabones o títulos con **todo** el texto en negrita y nada más a su lado quedan feos. La negrita funciona como **cabeza de una jerarquía**: debajo o al lado hay texto de menos peso. Un elemento suelto lleva peso 500 como mucho . Una cadena de cajas con una palabra cada una va en peso 500 y sin relleno de color.
-2. **Verde claro (`#EAFFBF`) en muchos elementos.** Diez chips verdes (slide 62) cansan y se ven de «plantilla». Para elementos repetidos usa el **gris sutil** (`.tarjeta.sutil`, `--thc-gris-sutil`). El verde claro es un **acento puntual**: el elemento activo entre varios grises, la caja de la conclusión, un fondo completo de slide (receta 3). Si hay verde, que haya otro color alrededor (grises, verde oscuro, blanco) y que no cubra más del 20 % de la slide.
+2. **Verde claro (`--thc-verde-claro`) en muchos elementos.** Diez chips verdes (slide 62) cansan y se ven de «plantilla». Para elementos repetidos usa el **gris sutil** (`.tarjeta.sutil`, `--thc-gris-sutil`). El verde claro es un **acento puntual**: el elemento activo entre varios grises, la caja de la conclusión, un fondo completo de slide (receta 3). Si hay verde, que haya otro color alrededor (grises, verde oscuro, blanco) y que no cubra más del 20 % de la slide.
 3. **Gris dentro del verde.** El texto gris sobre verde claro se lee mal. Dentro de una caja verde, texto en verde oscuro.
 4. **Elementos con solo un título.** Una tarjeta o una caja con una sola etiqueta y nada más se ve vacía. O le sobra el contenedor (texto suelto) o le falta la segunda línea (descripción o dato).
 5. **Títulos grandes en slides de contenido.** Hasta 1,7 rem, peso 400 con negrita en lo clave. El tamaño del tema (2,4 rem, negrita) es para portadas, separadores, mensajes y preguntas, donde el título **es** el contenido.
@@ -114,5 +114,5 @@ Antes de dar un bloque por terminado, lee la columna de layouts del plan y compr
 - **Atributos SVG de fuente:** Slidev (UnoCSS en modo atributos) interpreta `font-size="15"` como una clase y lo convierte en `3,75rem`. En un SVG, pon el tamaño y el peso en `style="font-size:15px;font-weight:700"`; `fill`, `stroke` y `text-anchor` sí valen como atributos.
 - **`figura`:** lo que va tras `::cuerpo::` comparte fila con el resto del `marco`; el pie va con `::pie::` (se renderiza en `.resto`) y el marco con `alto` suficiente para no tapar el pie.
 - **`hide: true`** en el frontmatter oculta una slide sin borrarla; el export no la numera.
-- **Slidev (dev) se queda con la lista antigua de slides** cuando cambia su número. Tras añadir o quitar slides, reiniciar `npm run slides` y recargar; si no, se ven slides mezcladas.
-- Los estilos de sesión se cargan solo desde `sesion-N/style.css` (el que está junto al `slides.md` que se ejecuta), no desde la carpeta superior.
+- **Slidev (dev) se queda con la lista antigua de slides** cuando cambia su número. Tras añadir o quitar slides, reiniciar `npm run dev` y recargar; si no, se ven slides mezcladas.
+- Los estilos propios se cargan solo desde el `style.css` que está junto al `slides.md` que se ejecuta, no desde una carpeta superior.

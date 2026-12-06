@@ -6,3 +6,6 @@
 .preguntas-finales ol { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; gap: 0.6rem; }
 .preguntas-finales li { display: flex; align-items: center; gap: 0.9rem; background: var(--thc-gris-sutil); border-radius: 14px; padding: 0.65rem 1rem; font-size: 1rem; color: var(--thc-negro); }
 .preguntas-finales .num { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--thc-verde-oscuro); color: var(--thc-lima); display: grid; place-items: center; font-weight: 700; font-size: 0.9rem; }
+
+/* Hueco de foto de la plantilla: se ve en el export y no rompe el build. No debe quedar en una charla entregada. */
+.hueco-foto { width: 100%; height: 100%; min-height: 12rem; display: grid; place-items: center; padding: 2rem; text-align: center; background: var(--thc-gris-sutil); color: var(--thc-gris-oscuro); font-size: 0.9rem; }
