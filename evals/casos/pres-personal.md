@@ -1,6 +1,6 @@
 # pres-personal · Presentación personal de seis slides
 
-**Skill:** `thc-presentaciones` (con `thc-estilos`) · **Referencia para juzgar:** `marca/ejemplos/secuencia.png` y `referencia/hojas/hoja-1.jpg` de `thc-presentaciones`
+**Skill:** `thc-presentaciones` (con `thc-estilos`) · **Listón (resultado bueno):** La apertura de la charla Voltron, slides 1–12 (`referencia/hojas/hoja-1.jpg`): cómo se presenta quien habla y cómo eso lleva al tema. Ver [`../referencias.md`](../referencias.md)
 
 ## Encargo
 

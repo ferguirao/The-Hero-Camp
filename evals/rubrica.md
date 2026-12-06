@@ -2,7 +2,7 @@
 
 Una pieza se juzga en dos partes. La parte A dice si cumple la marca; la parte B, si es buena. Una pieza puede pasar entera la parte A y no parecerse a The Hero Camp: por eso hacen falta las dos.
 
-Se juzga siempre la pieza **renderizada** (capturas o PNG), con la referencia que indica el caso al lado.
+Se juzga siempre la pieza **renderizada** (capturas o PNG), con la pieza del listón que indica el caso al lado (`referencias.md`: la nueva web y la charla Voltron).
 
 ## Veredicto
 
@@ -43,7 +43,7 @@ Pasa o no pasa. Todas se pueden medir sobre el HTML renderizado o la imagen; las
 
 ## B. Criterios de calidad
 
-De 1 a 4. El 3 es "se puede entregar"; el 4 es "podría ser una lámina de `marca/ejemplos/`". Antes de poner la nota, escribe los defectos que ves.
+De 1 a 4. El 3 es "se puede entregar"; el 4 es "podría estar al lado de las piezas del listón sin desentonar" (la nueva web, la charla Voltron). Antes de poner la nota, escribe los defectos que ves.
 
 ### B1. Se reconoce como The Hero Camp
 

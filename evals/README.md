@@ -9,6 +9,7 @@ Esta carpeta no viaja en los `.zip` ni en los plugins: es para quien mantiene el
 | Archivo | Qué es |
 | --- | --- |
 | [`rubrica.md`](rubrica.md) | Cómo se juzga una pieza: comprobaciones objetivas (pasa o no pasa) y criterios de calidad (1 a 4, con descripción de cada nota) |
+| [`referencias.md`](referencias.md) | El listón: las piezas que THC da por perfectas (la nueva web y la charla Voltron) y cómo se usan al juzgar |
 | [`casos/`](casos/) | Ocho encargos: cuatro de web, tres de presentaciones y uno de carrusel. Cada uno dice qué pone a prueba y qué fallo se espera ver si la skill no lo resuelve |
 | [`resultados/`](resultados/README.md) | El registro de cada pasada: fecha, versión de las skills, modelo y notas |
 
@@ -32,8 +33,8 @@ Cada caso se pasa con **dos modelos generadores** (hoy, Sonnet y Opus). Si la pi
 
 - Las **comprobaciones objetivas** se pueden automatizar (colores, fuentes cargadas, contraste, desbordes): está pendiente el script; mientras tanto se hacen a mano con la lista de la rúbrica.
 - Los **criterios de calidad** los puntúa un modelo juez distinto del generador, con las imágenes y las láminas de `marca/ejemplos/` delante, y una persona de THC revisa al menos las piezas que el juez aprueba por la mínima y las que suspende.
-- Un juez que solo ve la pieza tiende a aprobar. Dale siempre la referencia al lado (la lámina o la captura que le toca al caso) y pídele primero los defectos y después la nota.
+- Un juez que solo ve la pieza tiende a aprobar. Dale siempre al lado la pieza del listón que indica el caso (`referencias.md`) y pídele primero los defectos y después la nota.
 
 ## Añadir un caso
 
-Un caso nuevo entra cuando una pieza real ha salido mal y ninguno de los que hay lo habría detectado. Copia la estructura de cualquiera de `casos/`: encargo literal, material, qué pone a prueba, criterios propios y fallos esperados. El material de prueba inventado se marca como ficticio dentro del caso.
+Un caso nuevo entra cuando una pieza real ha salido mal y ninguno de los que hay lo habría detectado. Copia la estructura de cualquiera de `casos/`: encargo literal, listón, material, qué pone a prueba, criterios propios y fallos esperados. El material de prueba inventado se marca como ficticio dentro del caso.

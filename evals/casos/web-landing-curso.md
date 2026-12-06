@@ -1,6 +1,6 @@
 # web-landing-curso · Landing de un programa
 
-**Skill:** `thc-web` (con `thc-estilos`) · **Referencia para juzgar:** `paginas/curso-escritorio.jpg`, `paginas/curso-movil.jpg` y sus recortes de `secciones/`
+**Skill:** `thc-web` (con `thc-estilos`) · **Listón (resultado bueno):** La página de curso de la nueva web, en estructura y en acabado: `paginas/curso-escritorio.jpg`, `paginas/curso-movil.jpg` y `secciones/curso-*.jpg`. Ver [`../referencias.md`](../referencias.md)
 
 ## Encargo
 

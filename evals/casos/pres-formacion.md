@@ -1,6 +1,6 @@
 # pres-formacion · Formación de cuarenta slides
 
-**Skill:** `thc-presentaciones` (con `thc-estilos`) · **Referencia para juzgar:** las ocho hojas de `referencia/hojas/` de `thc-presentaciones`
+**Skill:** `thc-presentaciones` (con `thc-estilos`) · **Listón (resultado bueno):** La charla Voltron entera (`referencia/hojas/hoja-1.jpg` … `hoja-8.jpg` y `referencia/README.md`). Ver [`../referencias.md`](../referencias.md)
 
 ## Encargo
 

@@ -1,6 +1,6 @@
 # web-cuenta-atras · Página de cuenta atrás de un lanzamiento
 
-**Skill:** `thc-web` (con `thc-estilos`) · **Referencia para juzgar:** `marca/ejemplos/combinaciones-por-fondo.png`, `jerarquia-tipografica.png` y `secciones/inicio-banda-cifras.jpg` de `thc-web`
+**Skill:** `thc-web` (con `thc-estilos`) · **Listón (resultado bueno):** No hay una página equivalente: el listón es el acabado de la nueva web, sobre todo el hero y la banda de cifras de inicio (`secciones/inicio-hero-muro-retratos.jpg`, `secciones/inicio-banda-cifras.jpg`) y el hero centrado de curso (`secciones/curso-hero-centrado.jpg`). Ver [`../referencias.md`](../referencias.md)
 
 ## Encargo
 

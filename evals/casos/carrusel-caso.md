@@ -1,6 +1,6 @@
 # carrusel-caso · Carrusel de una formación in-company
 
-**Skill:** `thc-carrusel-caso` (con `thc-estilos`) · **Referencia para juzgar:** `plantillas/carrusel.html` renderizada y `marca/ejemplos/secuencia.png`
+**Skill:** `thc-carrusel-caso` (con `thc-estilos`) · **Listón (resultado bueno):** Pendiente: no hay un carrusel dado por perfecto. Se juzga solo con la rúbrica. Ver [`../referencias.md`](../referencias.md)
 
 ## Encargo
 

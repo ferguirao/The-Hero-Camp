@@ -1,6 +1,6 @@
 # web-landing-personal · Página personal de una formadora
 
-**Skill:** `thc-web` (con `thc-estilos`) · **Referencia para juzgar:** `paginas/quienes-somos-escritorio.jpg` y `secciones/quienes-somos-hero-foto-recortada.jpg` de `thc-web`; `marca/ejemplos/imagenes-en-composicion.png` (persona)
+**Skill:** `thc-web` (con `thc-estilos`) · **Listón (resultado bueno):** No hay una página equivalente: el listón es el acabado de la nueva web (inicio y curso) y, para presentar a una persona, la sección de formadores de curso (`secciones/curso-formadores-pegatina.jpg`). Ver [`../referencias.md`](../referencias.md)
 
 ## Encargo
 

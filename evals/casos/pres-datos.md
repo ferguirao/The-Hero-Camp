@@ -1,6 +1,6 @@
 # pres-datos · Presentación con gráficos y datos
 
-**Skill:** `thc-presentaciones` (con `thc-estilos`) · **Referencia para juzgar:** `marca/ejemplos/secuencia.png` (cifras) y `guia/diseno-elegante.md` de `thc-presentaciones`
+**Skill:** `thc-presentaciones` (con `thc-estilos`) · **Listón (resultado bueno):** Las curvas dibujadas de la charla Voltron (slides 15, 16, 19, 20, 21, 60 y 82) y sus cajas de dato (37, 40, 45, 46 y 80), en `referencia/slides/` y `referencia/hojas/`. Ver [`../referencias.md`](../referencias.md)
 
 ## Encargo
 
