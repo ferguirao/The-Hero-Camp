@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Plantillas sincronizadas con marca/
+        run: python3 -I scripts/sincronizar-plantillas.py --check
+
+      - name: Sin valores de marca fuera de marca/
+        run: python3 -I scripts/comprobar-hex.py
+
+      - name: Versiones de los plugins a la par
+        run: |
+          python3 -I - <<'PY'
+          import json, glob, sys
+          v = {p: json.load(open(p))["version"] for p in glob.glob("*/.claude-plugin/plugin.json") + glob.glob("plugins/*/.claude-plugin/plugin.json")}
+          for p, x in v.items(): print(x, p)
+          sys.exit(0 if len(set(v.values())) == 1 else "Las versiones de los plugins no coinciden")
+          PY
+
+      - name: Empaquetar (máx. 200 archivos y rutas válidas por zip)
+        run: ./empaquetar.sh
+
+      - name: Subir los zips para descargarlos desde el PR
+        uses: actions/upload-artifact@v4
+        with:
+          name: skills-zip
+          path: dist/*.zip
+          retention-days: 14

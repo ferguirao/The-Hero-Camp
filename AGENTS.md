@@ -18,7 +18,7 @@ Este repositorio es la **fuente de verdad de la marca de The Hero Camp** y el hu
 | `plugins/comunicacion/skills/thc-web/referencias/{paginas,secciones}/*.jpg` | La web (`the-hero-camp-website`) compilada y servida | `python3 -I scripts/capturar-referencias-web.py URL RUTA-A-LA-WEB` |
 | `plugins/comunicacion/skills/thc-presentaciones/tema/{fuentes/*,ilustraciones.svg}` y el bloque de tokens de `tema/styles/base.css` | `marca/fuentes/web`, `marca/ilustraciones/`, `marca/tokens/tokens.css` | `python3 scripts/sincronizar-plantillas.py` |
 | `plugins/comunicacion/skills/thc-presentaciones/referencia/` | La charla «Cómo y cuándo construir un producto de productos» publicada (artifact de Fer) | A mano: hojas y slides capturadas del build, frontmatter y HTML de cada slide, estilos compilados |
-| `dist/*.zip` | `marca/` y `plugins/*/skills/*` | `./empaquetar.sh` (sincroniza las plantillas, mete iconos y garabatos en sprites con `scripts/hacer-sprite.py` y falla si un zip pasa de 200 archivos o tiene rutas con caracteres fuera de `A-Z a-z 0-9 . _ - /`) |
+| `dist/*.zip` (no se versiona: se publica en Releases) | `marca/` y `plugins/*/skills/*` | `./empaquetar.sh` (sincroniza las plantillas, mete iconos y garabatos en sprites con `scripts/hacer-sprite.py` y falla si un zip pasa de 200 archivos o tiene rutas con caracteres fuera de `A-Z a-z 0-9 . _ - /`) |
 
 Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf`.
 
@@ -38,7 +38,8 @@ Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf
 ## Reglas
 
 - **Ningún valor de marca fuera de `marca/`.** Las skills de `plugins/` no llevan hex ni tamaños propios: remiten a `thc-estilos` y a `marca/`. Las plantillas HTML los reciben por los bloques sincronizados.
-- **`dist/` va en el mismo commit que el cambio que lo provoca.** Comprueba antes de cerrar: `python3 scripts/sincronizar-plantillas.py --check`.
+- **`dist/` no se versiona.** Los `.zip` los genera el CI en cada PR (artefacto descargable) y se publican en Releases al empujar una etiqueta `vX.Y.Z` igual a la versión de los `plugin.json`. Comprueba antes de cerrar lo mismo que el CI: `python3 scripts/sincronizar-plantillas.py --check`, `python3 -I scripts/comprobar-hex.py` y `./empaquetar.sh`.
+- **El CI** (`.github/workflows/ci.yml`) falla si las plantillas no están sincronizadas, si una skill lleva hex propios (salvo el sticky, decisión 20), si las versiones de los plugins no coinciden o si un zip pasa de 200 archivos o tiene rutas inválidas.
 - **Versión**: si cambia algo que llega a quien usa los plugins, sube la versión en `marca/.claude-plugin/plugin.json` y `plugins/<area>/.claude-plugin/plugin.json` (hoy van a la par).
 - **No muevas carpetas** de `marca/` ni de `plugins/`: las rutas las usan `empaquetar.sh`, `sincronizar-plantillas.py`, los generadores, `marketplace.json` y los `SKILL.md`. Si hace falta, propónlo antes.
 - **No inventes recursos**: si falta un SVG, una foto o una licencia, márcalo como pendiente en `decisiones.md` o en el README de la carpeta.
@@ -47,4 +48,5 @@ Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf
 ## Límites
 
 - No hagas push a `main` ni merge sin autorización de Fer. Trabaja en una rama y abre un PR.
-- Quien tenga las skills subidas en claude.ai debe volver a subir el `.zip` que cambie: dilo en el PR.
+- No crees etiquetas `v*` ni releases sin autorización de Fer: publican los `.zip`.
+- Quien tenga las skills subidas en claude.ai debe volver a subir el `.zip` que cambie (se baja de Releases): dilo en el PR.

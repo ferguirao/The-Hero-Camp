@@ -1,0 +1,28 @@
+name: Release
+
+# Se publica al empujar una etiqueta vX.Y.Z (la versión de plugin.json).
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: La etiqueta coincide con la versión de los plugins
+        run: |
+          v=$(python3 -I -c 'import json;print(json.load(open("marca/.claude-plugin/plugin.json"))["version"])')
+          [ "v$v" = "$GITHUB_REF_NAME" ] || { echo "La etiqueta $GITHUB_REF_NAME no coincide con la versión $v"; exit 1; }
+
+      - name: Empaquetar
+        run: ./empaquetar.sh
+
+      - name: Crear la release con los zips
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
