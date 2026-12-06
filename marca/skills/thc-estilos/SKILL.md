@@ -12,7 +12,7 @@ Esta skill no es de un formato: dice cómo usar la guía de estilos para cualqui
 - Si junto a este archivo hay una carpeta `marca/`, es esa (instalación desde `.zip`).
 - Si no, es la raíz del plugin, dos niveles arriba (`../../`), que en el repo `ferguirao/The-Hero-Camp` es `marca/`.
 
-Rutas, relativas a esa carpeta: `DESIGN.md` (resumen), `guia/` (detalle), `ejemplos/` (láminas de uso), `tokens/tokens.css` y `tokens/tokens.json`, `logos/`, `fuentes/`, `ilustraciones/` (con `indice.json`), `iconos/` y `referencia/THC-Referencia-Marca.pdf` (todas las láminas en un PDF). Esta carpeta es la fuente de verdad: si otro material (capturas, PDFs o diseños antiguos) dice otra cosa, manda esta carpeta.
+Rutas, relativas a esa carpeta: `DESIGN.md` (resumen), `guia/` (detalle), `ejemplos/` (láminas de uso), `tokens/tokens.css` y `tokens/tokens.json`, `logos/`, `fuentes/`, `ilustraciones/` (con `indice.json`), `iconos/` y, solo en el repositorio, `referencia/THC-Referencia-Marca.pdf` (todas las láminas en un PDF para personas; no va en el .zip). Esta carpeta es la fuente de verdad: si otro material (capturas, PDFs o diseños antiguos) dice otra cosa, manda esta carpeta.
 
 **Lee siempre `DESIGN.md` entero antes de empezar, y mira las láminas de `ejemplos/`** (`combinaciones-por-fondo.png`, `jerarquia-tipografica.png`, `si-y-no.png`, `secuencia.png`; y `logo.png` e `ilustraciones-de-linea.png` cuando la pieza lleve logo o ilustración). `ejemplos/README.md` dice qué lámina mirar para cada tipo de pieza (portada, separador, persona, cita…): ábrela antes de componer esa pieza. Abre el archivo de `guia/` que toque cuando lo necesites; no los cargues todos de golpe.
 
