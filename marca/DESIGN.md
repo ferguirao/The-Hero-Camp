@@ -47,7 +47,7 @@ Dos registros que no se mezclan: **expresivo** (web, redes: bordes 2 px verde os
 
 - **Logo** en `logos/` (apilado, horizontal, símbolo arriba, símbolo). Verde oscuro sobre claro, lima o blanco sobre oscuro. Nunca como texto. → [guia/07-logo.md](guia/07-logo.md)
 - **Garabatos** en `ilustraciones/` (93 + 12 de confeti, un color, `indice.json` para elegir por significado). Uno por pieza, en una esquina, que acompañe. → [guia/08-ilustraciones.md](guia/08-ilustraciones.md)
-- **Fotos**: documental, retratos con actitud, bodegones. Reales antes que stock. Seis patrones de composición (a sangre con velo verde oscuro, al lado del texto, retrato B/N con marco, bodegón intervenido, en tarjeta, retrato en círculo); una foto protagonista por pieza y el texto nunca encima sin velo. → [guia/09-fotografia.md](guia/09-fotografia.md), lámina `ejemplos/imagenes-en-composicion.png`
+- **Fotos**: documental, retratos con actitud, bodegones. Reales antes que stock. Color natural si va limpia; B/N si lleva algo encima; el único velo es verde oscuro al 78 %. Diez patrones de composición (a sangre con velo, al lado del texto, retrato B/N con marco, bodegón intervenido, en tarjeta, retrato en círculo, pausa a sangre, silueta recortada con garabatos, mosaico, foto enmarcada) con proporciones fijas por formato; una foto protagonista por pieza y el texto nunca encima sin velo. → [guia/09-fotografia.md](guia/09-fotografia.md), láminas `ejemplos/fotografia-tratamiento.png`, `ejemplos/imagenes-en-composicion.png` y `ejemplos/fotografia-layouts.png`
 - **Iconos**: Material Symbols outlined, peso 300. Función, no emoción. → [guia/10-iconografia.md](guia/10-iconografia.md)
 
 ## Elementos web

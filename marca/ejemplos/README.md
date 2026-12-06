@@ -21,6 +21,8 @@ Dos tipos de imagen, para mirar antes de crear cualquier pieza:
 | Los garabatos disponibles | `ilustraciones/_hoja-principal.png`, `ilustraciones/_hoja-confeti.png`, `referencias/04-doodles-hoja.jpg` |
 | El estilo de foto | `referencias/05-foto-documental.jpg`, `05-foto-retratos.jpg`, `05-foto-bodegones.jpg`, `05-foto-ejemplos.jpg` |
 | Cómo meter una foto en una pieza (velo, al lado, retrato con marco, bodegón, tarjeta, círculo) y qué no hacer | `ejemplos/imagenes-en-composicion.png`, `referencias/07-ejemplo-separador-foto.jpg`, `07-ejemplo-ponente.jpg` |
+| Cómo tratar una foto (color, B/N, velo, caja, silueta, círculo) y encuadrarla | `ejemplos/fotografia-tratamiento.png` |
+| Qué layout de foto usar en cada formato (slides, web, email, redes) y con qué proporción | `ejemplos/fotografia-layouts.png` |
 | Botones, formularios, cabecera, pestañas, tarjetas, acordeón, avisos | `ejemplos/elementos-web.png` |
 | Los iconos | `referencias/06-iconos-uso.jpg` |
 | El concepto | `referencias/01-concepto-mismo-adn.jpg`, `01-concepto-bases.jpg`, `01-concepto-posicionamiento.jpg` |
@@ -32,5 +34,6 @@ Dos tipos de imagen, para mirar antes de crear cualquier pieza:
 ```bash
 python3 -I ejemplos/fuente/generar.py                  # láminas 1-4
 python3 -I ejemplos/fuente/generar_web_e_imagen.py     # imágenes en la composición y elementos web
+python3 -I ejemplos/fuente/generar_fotografia.py       # fotografía: tratamiento y layouts por formato
 node ejemplos/fuente/capturar.js           # los convierte en PNG (necesita Playwright)
 ```
