@@ -18,7 +18,9 @@ Dos tipos de imagen, para mirar antes de crear cualquier pieza:
 | Cómo es un separador | `referencias/07-ejemplo-separador-lima.jpg`, `07-ejemplo-separador-rosa.jpg`, `07-ejemplo-separador-foto.jpg` |
 | Una pieza de contenido, una cita, una persona | `referencias/07-ejemplo-contenido.jpg`, `07-ejemplo-cita.jpg`, `07-ejemplo-ponente.jpg` |
 | Una apertura de capítulo | `referencias/07-ejemplo-apertura-capitulo.jpg` |
-| Los garabatos disponibles | `ilustraciones/_hoja-principal.png`, `ilustraciones/_hoja-confeti.png`, `referencias/04-doodles-hoja.jpg` |
+| Los garabatos disponibles | `ilustraciones/_hoja-principal.png`, `ilustraciones/_hoja-confeti.png`, `ilustraciones/_hoja-linea.png`, `referencias/04-doodles-hoja.jpg` |
+| Cómo se usa cada ilustración de línea (persona en la caja, sol, ovillo, collar, rizo) | `ejemplos/ilustraciones-de-linea.png`, `referencias/08-linea-*.jpg`, `08-contorno-racimo-separador-rosa.jpg` |
+| Qué logo, en qué color, con qué zona libre y qué no hacer | `ejemplos/logo.png`, `referencias/07-logo-*.jpg` |
 | El estilo de foto | `referencias/05-foto-documental.jpg`, `05-foto-retratos.jpg`, `05-foto-bodegones.jpg`, `05-foto-ejemplos.jpg` |
 | Cómo meter una foto en una pieza (velo, al lado, retrato con marco, bodegón, tarjeta, círculo) y qué no hacer | `ejemplos/imagenes-en-composicion.png`, `referencias/07-ejemplo-separador-foto.jpg`, `07-ejemplo-ponente.jpg` |
 | Cómo tratar una foto (color, B/N, velo, caja, silueta, círculo) y encuadrarla | `ejemplos/fotografia-tratamiento.png` |
@@ -35,5 +37,6 @@ Dos tipos de imagen, para mirar antes de crear cualquier pieza:
 python3 -I ejemplos/fuente/generar.py                  # láminas 1-4
 python3 -I ejemplos/fuente/generar_web_e_imagen.py     # imágenes en la composición y elementos web
 python3 -I ejemplos/fuente/generar_fotografia.py       # fotografía: tratamiento y layouts por formato
+python3 -I ejemplos/fuente/generar_ilustraciones_y_logo.py  # ilustraciones de línea, hoja de línea y logo
 node ejemplos/fuente/capturar.js           # los convierte en PNG (necesita Playwright)
 ```

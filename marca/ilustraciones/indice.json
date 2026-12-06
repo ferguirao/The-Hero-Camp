@@ -1939,5 +1939,294 @@
   "ancho": 47,
   "alto": 75,
   "ratio": 0.63
+ },
+ {
+  "nombre": "persona-saliendo-de-la-caja",
+  "archivo": "linea/persona-saliendo-de-la-caja.svg",
+  "coleccion": "linea",
+  "significado": [
+   "salir de la zona de confort",
+   "transformación",
+   "logro",
+   "empezar",
+   "liberarse",
+   "celebrar"
+  ],
+  "roles": [
+   "portada",
+   "cierre"
+  ],
+  "tamano": "grande",
+  "ancho": 1243,
+  "alto": 1380,
+  "ratio": 0.9,
+  "fuente": "Figma págs. 82-90 (portadas claras). Trazado provisional del JPEG de 400 px: pendiente el SVG original del Figma."
+ },
+ {
+  "nombre": "sol",
+  "archivo": "linea/sol.svg",
+  "coleccion": "linea",
+  "significado": [
+   "energía",
+   "optimismo",
+   "buen ambiente",
+   "arranque",
+   "día",
+   "idea"
+  ],
+  "roles": [
+   "portada",
+   "separador",
+   "decoracion"
+  ],
+  "tamano": "grande",
+  "ancho": 469,
+  "alto": 479,
+  "ratio": 0.98,
+  "fuente": "Figma págs. 62-71 (portadas sobre verde claro y blanco)."
+ },
+ {
+  "nombre": "ovillo",
+  "archivo": "linea/ovillo.svg",
+  "coleccion": "linea",
+  "significado": [
+   "lío",
+   "complejidad",
+   "problema enredado",
+   "caos",
+   "priorizar"
+  ],
+  "roles": [
+   "separador",
+   "portada"
+  ],
+  "tamano": "grande",
+  "ancho": 831,
+  "alto": 858,
+  "ratio": 0.97,
+  "fuente": "Figma pág. 49 (separador lima)."
+ },
+ {
+  "nombre": "collar-de-bucles",
+  "archivo": "linea/collar-de-bucles.svg",
+  "coleccion": "linea",
+  "significado": [
+   "proceso",
+   "pasos",
+   "calendario",
+   "hitos",
+   "camino",
+   "iteración"
+  ],
+  "roles": [
+   "separador",
+   "portada"
+  ],
+  "tamano": "grande",
+  "ancho": 718,
+  "alto": 729,
+  "ratio": 0.98,
+  "fuente": "Figma pág. 50 (separador rosa)."
+ },
+ {
+  "nombre": "rizo-con-flecha",
+  "archivo": "linea/rizo-con-flecha.svg",
+  "coleccion": "linea",
+  "significado": [
+   "empezar aquí",
+   "bajar a tierra",
+   "dirección",
+   "giro",
+   "siguiente paso"
+  ],
+  "roles": [
+   "portada",
+   "acento",
+   "conector"
+  ],
+  "tamano": "grande",
+  "ancho": 215,
+  "alto": 238,
+  "ratio": 0.9,
+  "fuente": "Figma págs. 81, 83, 85, 87, 89 (portadas blancas)."
+ },
+ {
+  "nombre": "calavera",
+  "archivo": "contorno/calavera.svg",
+  "coleccion": "contorno",
+  "significado": [
+   "riesgo",
+   "peligro",
+   "lo que mata un producto",
+   "error"
+  ],
+  "roles": [
+   "acento",
+   "enfasis"
+  ],
+  "tamano": "medio",
+  "ancho": 162,
+  "alto": 201,
+  "ratio": 0.81,
+  "fuente": "Figma pág. 56"
+ },
+ {
+  "nombre": "torbellino",
+  "archivo": "contorno/torbellino.svg",
+  "coleccion": "contorno",
+  "significado": [
+   "caos",
+   "prisa",
+   "urgencia",
+   "remolino"
+  ],
+  "roles": [
+   "acento",
+   "decoracion"
+  ],
+  "tamano": "medio",
+  "ancho": 216,
+  "alto": 194,
+  "ratio": 1.11,
+  "fuente": "Figma pág. 56"
+ },
+ {
+  "nombre": "ee-manuscrita",
+  "archivo": "contorno/ee-manuscrita.svg",
+  "coleccion": "contorno",
+  "significado": [
+   "firma",
+   "toque personal",
+   "énfasis",
+   "rúbrica"
+  ],
+  "roles": [
+   "acento",
+   "decoracion"
+  ],
+  "tamano": "medio",
+  "ancho": 261,
+  "alto": 270,
+  "ratio": 0.97,
+  "fuente": "Figma págs. 55-56"
+ },
+ {
+  "nombre": "trebol",
+  "archivo": "contorno/trebol.svg",
+  "coleccion": "contorno",
+  "significado": [
+   "suerte",
+   "oportunidad",
+   "apuesta"
+  ],
+  "roles": [
+   "acento"
+  ],
+  "tamano": "medio",
+  "ancho": 179,
+  "alto": 214,
+  "ratio": 0.84,
+  "fuente": "Figma pág. 56"
+ },
+ {
+  "nombre": "corona",
+  "archivo": "contorno/corona.svg",
+  "coleccion": "contorno",
+  "significado": [
+   "liderazgo",
+   "lo mejor",
+   "éxito",
+   "referente"
+  ],
+  "roles": [
+   "acento",
+   "enfasis",
+   "portada"
+  ],
+  "tamano": "medio",
+  "ancho": 213,
+  "alto": 202,
+  "ratio": 1.05,
+  "fuente": "Figma pág. 56"
+ },
+ {
+  "nombre": "rayo",
+  "archivo": "contorno/rayo.svg",
+  "coleccion": "contorno",
+  "significado": [
+   "energía",
+   "acción",
+   "hazlo",
+   "impacto"
+  ],
+  "roles": [
+   "acento",
+   "enfasis"
+  ],
+  "tamano": "medio",
+  "ancho": 209,
+  "alto": 202,
+  "ratio": 1.03,
+  "fuente": "Figma pág. 56"
+ },
+ {
+  "nombre": "flecha-sinuosa",
+  "archivo": "contorno/flecha-sinuosa.svg",
+  "coleccion": "contorno",
+  "significado": [
+   "camino",
+   "proceso",
+   "avanzar con rodeos",
+   "pivotar"
+  ],
+  "roles": [
+   "conector",
+   "acento"
+  ],
+  "tamano": "medio",
+  "ancho": 229,
+  "alto": 282,
+  "ratio": 0.81,
+  "fuente": "Figma pág. 56"
+ },
+ {
+  "nombre": "corazon-doble",
+  "archivo": "contorno/corazon-doble.svg",
+  "coleccion": "contorno",
+  "significado": [
+   "comunidad",
+   "cuidado",
+   "equipo",
+   "cariño"
+  ],
+  "roles": [
+   "cierre",
+   "acento"
+  ],
+  "tamano": "medio",
+  "ancho": 205,
+  "alto": 231,
+  "ratio": 0.89,
+  "fuente": "Figma pág. 56"
+ },
+ {
+  "nombre": "flecha-triple",
+  "archivo": "contorno/flecha-triple.svg",
+  "coleccion": "contorno",
+  "significado": [
+   "avanzar",
+   "velocidad",
+   "foco",
+   "siguiente"
+  ],
+  "roles": [
+   "conector",
+   "acento"
+  ],
+  "tamano": "medio",
+  "ancho": 269,
+  "alto": 120,
+  "ratio": 2.24,
+  "fuente": "Figma pág. 56"
  }
 ]
