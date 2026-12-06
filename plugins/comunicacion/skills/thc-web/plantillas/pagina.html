@@ -46,9 +46,9 @@
   --texto-apoyo:       var(--thc-gris-oscuro);
   --linea:             var(--thc-gris-claro);
   --accion:            var(--thc-lima);
-  --manuscrito:        var(--thc-rosa);       /* sobre claro */
+  --manuscrito:        var(--thc-rosa);       /* sobre claro, solo ≥ 24 px (3,9:1) */
   --manuscrito-oscuro: var(--thc-amarillo);   /* sobre verde oscuro (también vale lima) */
-  --foco:              var(--thc-rosa);
+  --foco:              var(--thc-rosa);       /* 3,9:1 sobre blanco, 3,6:1 sobre verde oscuro; el lima no vale para el foco sobre claro */
 
   /* ---------- Tipografía ---------- */
   --fuente-principal:  "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -221,7 +221,7 @@
 }
 .thc-entrada::placeholder, .thc-area::placeholder { color: var(--thc-gris-oscuro, #5C7069); }
 .thc-entrada:hover, .thc-selector:hover, .thc-area:hover { box-shadow: 3px 3px 0 var(--thc-gris-claro, #C7D1CE); }
-.thc-entrada:focus, .thc-selector:focus, .thc-area:focus { outline: none; box-shadow: 4px 4px 0 var(--thc-lima, #98DA01); }
+.thc-entrada:focus, .thc-selector:focus, .thc-area:focus { outline: none; box-shadow: 4px 4px 0 var(--cw-foco); }
 .thc-area { min-height: 120px; resize: vertical; }
 .thc-selector {
   appearance: none; padding-right: 44px; cursor: pointer;
@@ -255,7 +255,7 @@
 /* Campo con botón dentro (newsletter, buscador): el borde es de la fila
    y el botón va dentro, compacto, con su borde y su sombra */
 .thc-fila { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 0; background: var(--thc-blanco, #fff); border: var(--cw-borde); transition: box-shadow var(--cw-rapido); }
-.thc-fila:focus-within { box-shadow: 4px 4px 0 var(--thc-lima, #98DA01); }
+.thc-fila:focus-within { box-shadow: 4px 4px 0 var(--cw-foco); }
 .thc-fila .thc-entrada { border: 0; min-height: 40px; box-shadow: none; }
 .thc-fila .thc-boton { flex: none; margin-right: 4px; }
 
@@ -329,7 +329,7 @@ h2 b { font-weight: 700; }                                   /* la expresión de
 p { margin: 0; }
 .entradilla { font-size: var(--texto-body-l); max-width: 46ch; }
 .kicker { display: block; font-size: var(--texto-h6); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--texto-apoyo); }
-.manuscrito { display: block; font: 400 var(--texto-overline)/1.2 var(--fuente-acento); text-transform: uppercase; color: var(--manuscrito); margin-bottom: var(--espacio-3); }
+.manuscrito { display: block; font: 400 24px/1.2 var(--fuente-acento); /* rosa sobre claro: ≥ 24 px para 3:1 (guia/02-color.md) */ text-transform: uppercase; color: var(--manuscrito); margin-bottom: var(--espacio-3); }
 
 .contenedor { width: min(1200px, 100% - 64px); margin-inline: auto; }
 .seccion { padding-block: var(--espacio-9); }
@@ -412,7 +412,7 @@ p { margin: 0; }
 .contacto-datos a:not(.thc-boton) { font-weight: 700; color: var(--titular); text-decoration: none; }
 .contacto-datos small { display: block; font-weight: 400; color: var(--texto-apoyo); font-size: var(--texto-body-s); }
 
-/* Pie: verde oscuro; el lima solo en el botón del boletín y el foco */
+/* Pie: verde oscuro; el lima solo en el botón del boletín */
 .pie { padding-top: var(--espacio-9); }
 .pie .lema { font-size: var(--texto-h2); font-weight: 400; line-height: 1.15; max-width: 18ch; color: var(--thc-blanco); }
 .pie .lema b { font-weight: 700; }

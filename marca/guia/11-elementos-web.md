@@ -22,7 +22,7 @@ Todos los elementos son del **registro expresivo** (`06-elementos-graficos.md`):
 
 ## Foco de teclado
 
-Nada lleva contorno exterior. El foco se marca con lo que ya tiene el elemento: la sombra sólida pasa a rosa (botones, tarjetas, casillas, acordeón), el subrayado pasa a rosa (enlaces, navegación, pestañas) y los campos de texto toman la sombra lima. Nunca se quita el foco sin poner otro.
+Nada lleva contorno exterior. El foco se marca con lo que ya tiene el elemento: la sombra sólida pasa a rosa (botones, tarjetas, casillas, acordeón), el subrayado pasa a rosa (enlaces, navegación, pestañas) y los campos de texto toman la sombra rosa. El lima no sirve para el foco sobre claro: con 1,7:1 no llega al 3:1 que pide WCAG para un indicador de foco. Nunca se quita el foco sin poner otro.
 
 ## Formularios
 
@@ -30,7 +30,7 @@ Nada lleva contorno exterior. El foco se marca con lo que ya tiene el elemento: 
 | --- | --- |
 | Etiqueta | Encima del campo, siempre visible, 14 px 600 negro. El placeholder no sustituye a la etiqueta |
 | Campo de texto, selector, área | Fondo blanco, borde 2 px verde oscuro, 48 px de alto, 16 px de texto, radio 0 |
-| Foco | Sombra sólida lima `4px 4px 0`, sin contorno |
+| Foco | Sombra sólida rosa `4px 4px 0`, sin contorno (3,9:1 sobre blanco) |
 | Ayuda | 13 px gris oscuro, debajo del campo |
 | Error | Borde rosa y mensaje debajo en negro con una marca "!" rosa. Di qué falta y cómo arreglarlo ("Faltan cifras: son 9 números"), no "Campo inválido" |
 | Deshabilitado | Fondo gris sutil, borde gris claro, texto gris oscuro |
@@ -47,7 +47,7 @@ Nada lleva contorno exterior. El foco se marca con lo que ya tiene el elemento: 
 - **Cabecera**: fondo blanco, 72 px de alto, logo símbolo a la izquierda, enlaces 16 px 500 en verde oscuro y "Contacto" como botón primario compacto (lima) a la derecha. Es el único lima de la cabecera. La página actual lleva subrayado lima de 2 px. Borde inferior de 2 px.
 - **Pestañas**: botones unidos con borde de 2 px; la elegida en verde oscuro con texto blanco y una línea lima de 5 px abajo; hover verde claro.
 - **Migas**: 14 px gris oscuro; la página actual en verde oscuro 600.
-- **Pie**: verde oscuro con texto blanco y enlaces en blanco; el lima solo en el botón de la newsletter y el foco.
+- **Pie**: verde oscuro con texto blanco y enlaces en blanco; el lima solo en el botón de la newsletter.
 
 ## Contenido
 

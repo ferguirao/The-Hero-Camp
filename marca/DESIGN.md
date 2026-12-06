@@ -52,12 +52,12 @@ Dos registros que no se mezclan: **expresivo** (web, redes: bordes 2 px verde os
 
 ## Elementos web
 
-Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios (etiqueta encima, borde 2 px, foco con sombra lima, error en rosa), cabecera, pestañas, tarjetas, acordeón, chips, pegatina y avisos, todos del registro expresivo. CSS de referencia en `tokens/componentes-web.css`. → [guia/11-elementos-web.md](guia/11-elementos-web.md), lámina `ejemplos/elementos-web.png`
+Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios (etiqueta encima, borde 2 px, foco con sombra rosa, error en rosa), cabecera, pestañas, tarjetas, acordeón, chips, pegatina y avisos, todos del registro expresivo. CSS de referencia en `tokens/componentes-web.css`. → [guia/11-elementos-web.md](guia/11-elementos-web.md), lámina `ejemplos/elementos-web.png`
 
 ## Comprobación antes de entregar
 
 - [ ] Solo colores de la paleta; ningún gris ni lima "a ojo".
-- [ ] El texto respeta la tabla de color por fondo (nada oscuro sobre verde oscuro, nada de lima como texto sobre claro).
+- [ ] El texto respeta la tabla de color por fondo (nada oscuro sobre verde oscuro, nada de lima como texto sobre claro, rosa solo a partir de 24 px).
 - [ ] DM Sans en todo salvo los acentos en Permanent Marker, cortos y uno por bloque.
 - [ ] Interletrado e interlineado de la tabla de `guia/03-tipografia.md` para cada nivel y el registro de la pieza.
 - [ ] Una idea por pieza o pantalla, mucho blanco, todo alineado a la retícula.

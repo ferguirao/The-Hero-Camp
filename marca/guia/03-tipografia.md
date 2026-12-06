@@ -22,7 +22,7 @@ Es lo que más se estropea por abuso.
 - **Siempre recto.** Ningún texto se gira ni se pone en oblicuo: ni el manuscrito, ni las pegatinas, ni las etiquetas. Lo que se puede girar son los garabatos.
 - **Una vez por bloque:** una por slide, por sección de una web o por tarjeta destacada. Si hay dos manuscritos compitiendo, sobra uno.
 - **Tamaño mínimo:** 18 px en pantalla (14 pt impreso). Nunca para texto legal, datos ni instrucciones.
-- **Color:** rosa sobre claro; lima o amarillo sobre verde oscuro; verde oscuro sobre lima o verde claro.
+- **Color:** rosa sobre claro, solo a partir de 24 px (por debajo no llega a 4,5:1; ver `02-color.md`); lima o amarillo sobre verde oscuro; verde oscuro sobre lima o verde claro.
 - **Siempre en mayúsculas** ("¿Y AHORA QUÉ?", "¡APÚNTATE YA!"). En código, escríbelo normal y aplica `text-transform: uppercase` (la clase `.acento` de `tokens/tokens.css` ya lo hace); en Figma, Canva o PowerPoint, actívalo en el panel de texto o teclea en mayúsculas.
 
 ## Escala
@@ -95,12 +95,12 @@ Las piezas del Figma (slides, portadas) se leen en estos niveles; su color depen
 
 | Nivel | Estilo | Sobre claro | Sobre verde oscuro | Sobre verde claro |
 | --- | --- | --- | --- | --- |
-| Kicker | H6 o Overline | gris oscuro / rosa | gris medio / lima | gris oscuro / verde oscuro |
+| Kicker | H6 o Overline | gris oscuro / rosa (solo ≥ 24 px; la Overline de 18 px va en verde oscuro) | gris medio / lima | gris oscuro / verde oscuro |
 | Headline | H1–H2 | verde oscuro | blanco | verde oscuro |
 | Sub | Mismo tamaño que el titular, en 400 | verde oscuro | blanco | verde oscuro |
 | Large text | Body L ampliado | negro | blanco | negro |
 | Body | Body M | negro | blanco | negro |
-| Callout | Permanent Marker | rosa | lima | verde oscuro |
+| Callout | Permanent Marker | rosa (≥ 24 px) | lima | verde oscuro |
 | Footnotes | Body XS | gris oscuro | gris medio | gris oscuro |
 
 ## Cuándo usar cada estilo

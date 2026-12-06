@@ -48,7 +48,7 @@ Lo que no está aquí (botones, campos, pestañas, acordeón, chips, pegatina, a
 - **Empresas y casos.** Sección verde oscuro con `.thc-pestanas` a la izquierda y la tarjeta del caso (blanca, borde, sombra lima) con la cita a la derecha.
 - **Preguntas frecuentes.** `.thc-acordeon`.
 - **Contacto.** Caja verde claro con borde y sombra: manuscrito, H2, entradilla y datos de contacto, con el primario de la vista.
-- **Pie.** Verde oscuro, texto blanco, kickers en gris medio. Lema en H2 400 con una expresión en 700. Boletín con `.thc-fila` (campo + botón compacto lima dentro). El lima solo en ese botón y en el foco.
+- **Pie.** Verde oscuro, texto blanco, kickers en gris medio. Lema en H2 400 con una expresión en 700. Boletín con `.thc-fila` (campo + botón compacto lima dentro). El lima solo en ese botón.
 
 ## Campañas (Black Friday, lanzamientos)
 
