@@ -123,4 +123,4 @@ Si piden la presentación en otra herramienta (Google Slides, PowerPoint, un tip
 
 ## Contenido
 
-Las mismas reglas de escritura que en `thc-carrusel-caso`: titulares concretos, sin palabras huecas ni enumeraciones de tres por defecto, y nada inventado. Si aportas algo que no viene del material, dilo.
+Las reglas de escritura son las de `guia/12-voz-y-escritura.md` de la marca: títulos que afirman, frases concretas, explicación en lugar de eslóganes, la lista de lo que no se escribe y nada inventado. Si aportas algo que no viene del material, dilo.

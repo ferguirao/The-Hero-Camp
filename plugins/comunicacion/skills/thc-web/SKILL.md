@@ -1,26 +1,64 @@
 ---
 name: thc-web
-description: Cómo maquetar webs, landings, campañas (Black Friday, lanzamientos) y emails de The Hero Camp con la estructura y los componentes de la web. Úsala con thc-estilos cuando haya que diseñar o programar una página o un email.
+description: Cómo maquetar webs, landings, campañas (Black Friday, lanzamientos), páginas de una sola idea (cuenta atrás, lista de espera, página personal) y emails de The Hero Camp con los componentes de la web. Úsala con thc-estilos cuando haya que diseñar o programar una página o un email.
 ---
 
 # Webs, landings y emails · The Hero Camp
 
 **Primero carga `thc-estilos` y lee `DESIGN.md` de la marca.** Colores, fuentes, escala, botones, formularios, tarjetas, logo y garabatos salen de ahí (`tokens/tokens.css`, `tokens/componentes-web.css`, `guia/11-elementos-web.md`). Esta skill no tiene valores propios: solo dice cómo se compone una página. Si algo de aquí contradice a la marca, manda la marca.
 
-`plantillas/pagina.html` es una landing completa hecha solo con los tokens y las clases `thc-*` de la marca. **Parte siempre de ella**: lleva dentro una copia de `tokens.css` y `componentes-web.css` (no la edites; se regenera con `scripts/sincronizar-plantillas.py`). Para una página nueva, copia la plantilla, cambia el contenido y, si necesitas maquetación nueva, usa las variables de la marca (`--thc-*`, `--fondo`, `--titular`, `--texto`, `--espacio-*`…), nunca hex sueltos.
+## Tres niveles de reglas
 
-## Antes de maquetar: elige una referencia
+No todo lo que dice esta skill pesa lo mismo. Antes de decidir nada, ten claro a qué nivel pertenece:
+
+| Nivel | Qué es | Qué entra |
+| --- | --- | --- |
+| **Siempre** | La marca. No se negocia en ninguna página | Paleta y color por fondo, tipografía y escala, logo de archivo, registro expresivo, componentes de `componentes-web.css` tal cual, garabatos e iconos de la librería, ningún texto girado, nada inventado, un primario lima por vista. Todo lo que comprueba la lista de `DESIGN.md` |
+| **Por defecto** | Lo que ya funciona en la web real. Se sigue salvo que el encargo pida otra cosa, y si te apartas lo dices al entregar | La secuencia de secciones de la página de referencia, el orden típico de una landing, qué recurso visual lleva cada sección, la forma del hero, las reglas de campaña |
+| **A tu criterio** | Lo que decide cada encargo | Cuántas secciones hay y cuáles, qué es lo primero que se ve, qué elemento domina y a qué tamaño de la escala, qué recurso de las fichas cuenta mejor cada contenido, si hay garabato o ilustración de línea y dónde |
+
+Una página puede ser nueva en todo lo del tercer nivel y seguir siendo de The Hero Camp, porque lo que la hace reconocible está en el primero.
+
+## El código sale de la plantilla
+
+`plantillas/pagina.html` es una landing completa hecha solo con los tokens y las clases `thc-*` de la marca. **Parte siempre de su código**: lleva dentro una copia de `tokens.css` y `componentes-web.css` (no la edites; se regenera con `scripts/sincronizar-plantillas.py`). La plantilla da los estilos y los componentes; **no decide qué secciones lleva tu página**. Quita todas las que el encargo no necesite y, si necesitas maquetación nueva, usa las variables de la marca (`--thc-*`, `--fondo`, `--titular`, `--texto`, `--espacio-*`…), nunca hex sueltos.
+
+## Antes de maquetar: qué tipo de encargo es
+
+Escribe en una frase qué tiene que conseguir la página y qué contenido te han dado. Con eso, elige camino:
+
+- **Se parece a una página de la web** (la portada de una marca u oferta, la ficha de un programa o servicio, una oferta B2B, un blog, una página de equipo, evento o recurso): camino A.
+- **No se parece a ninguna** (una cuenta atrás, una lista de espera, una página de una sola idea, un anuncio, una página personal con poco material, una página de gracias): camino B.
+
+Si dudas, es el A: se parte de la referencia más cercana y se quita lo que sobre.
+
+### A. Con página de referencia
 
 La plantilla da el código; el listón de calidad lo dan las capturas de la web real en `referencias/` (fichas en `referencias/README.md`).
 
 1. **Elige la página de referencia** más parecida a lo que te piden: `inicio` (marca u oferta con varios productos), `curso` (ficha de un programa, producto o servicio), `empresas` (oferta B2B o a medida), `blog` (portada de contenidos). Para equipo o una persona, evento, recurso o artículo, mira "Otras páginas" en las fichas.
 2. **Ábrela entera** (`referencias/paginas/<pagina>-escritorio.jpg`) y los recortes de las secciones que vayas a usar (`referencias/secciones/`). Copia su secuencia de secciones y el recurso visual de cada una; adapta el contenido, no inventes otra composición.
-3. **Pide el material** que esa referencia necesita (fotos, retratos, logos, cifras, casos). Lo que falte se resuelve con otro recurso de las fichas (ver "Sin foto"), nunca con un dato inventado.
-4. **Al terminar, compara** tu página renderizada con la referencia, en escritorio y en móvil.
+3. **Deja fuera las secciones para las que no hay contenido.** Una sección sin material no se rellena: se quita, o se pide el material.
+4. **Pide el material** que esa referencia necesita (fotos, retratos, logos, cifras, casos). Lo que falte se resuelve con otro recurso de las fichas (ver "Sin foto"), nunca con un dato inventado.
+5. **Al terminar, compara** tu página renderizada con la referencia, en escritorio y en móvil.
+
+### B. Sin página de referencia
+
+Aquí la composición sale del contenido. Las referencias siguen siendo el listón de acabado (cómo es una cabecera de sección, una banda de cifras, una tarjeta), pero no la estructura.
+
+1. **Cuenta las ideas.** Una sección por cosa que la página tiene que decir o pedir, y ninguna más. Una cuenta atrás con un formulario es una pantalla, no una landing.
+2. **Decide qué domina.** Lo primero que se ve es lo que la página tiene que conseguir (la fecha, la cifra, la frase, el formulario), al tamaño de la escala que le corresponda: Display o H1 para lo que manda.
+3. **Elige un recurso por idea** entre los de las fichas y los componentes de la marca (ver "Cada sección, su recurso visual"), por la forma del contenido: una cantidad es una cifra grande, un proceso son pasos, una promesa es un titular con su expresión destacada, una persona es su retrato o, sin foto, su nombre como titular.
+4. **Fondo por su trabajo** (`guia/02-color.md`): blanco para leer, verde oscuro para el peso, lima para cambiar de ritmo, verde claro para la respuesta. Una página de una pantalla puede ir entera sobre verde oscuro o sobre blanco.
+5. **Cabecera y pie a la medida.** Una página de una pantalla lleva el logo y, como mucho, un enlace; no la navegación completa ni el pie de cuatro columnas.
+6. **Abre los recortes** de `referencias/secciones/` de los recursos que uses, para igualar su acabado.
+7. **Al terminar, compárala** con las láminas de la marca (`ejemplos/combinaciones-por-fondo.png`, `jerarquia-tipografica.png`, `si-y-no.png`) en escritorio y en móvil, y di al entregar qué composición has elegido y por qué.
+
+Lo que no vale en este camino: montar la landing completa para un encargo de una sola idea, ni mantener una sección de la plantilla rellenándola con cifras, testimonios o personas que no te han dado.
 
 ## Cada sección, su recurso visual
 
-Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los recursos son los de las fichas: lista de hitos con líneas, muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. Cada sección abre con manuscrito y un titular con una expresión destacada.
+Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los recursos son los de las fichas: lista de hitos con líneas, muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. En el camino A, cada sección abre con manuscrito y un titular con una expresión destacada, como en la web. En el camino B, el manuscrito va donde señala algo (uno por sección como mucho) y puede no ir.
 
 ## Sin foto
 
@@ -38,7 +76,7 @@ Web, landings, campañas y emails van en el **registro expresivo** de la marca: 
 
 El fondo por defecto es **blanco**. Gris sutil para agrupar una sección, verde oscuro para las de peso (oferta, pie), lima solo para la banda de cifras, verde claro para la respuesta (contacto). Nunca dos secciones oscuras seguidas. Entre secciones de distinto fondo, un borde de 2 px.
 
-Orden típico de una landing (el de la plantilla):
+Orden típico de una landing completa (el de la plantilla; es un punto de partida del nivel "por defecto", no una lista que haya que completar):
 
 1. Franja de aviso (amarilla, opcional)
 2. Cabecera (blanca)
@@ -75,7 +113,7 @@ Lo que no está aquí (botones, campos, pestañas, acordeón, chips, pegatina, a
 
 - El descuento va en el titular con el subrayado lima ("Un **35 % menos** en todos los programas"). Nunca en badges de ahorro.
 - La franja amarilla anuncia la campaña y la fecha de fin.
-- La cuenta atrás, si la hay, va en la banda lima: cifras grandes en 700 separadas por líneas de 2 px, con la etiqueta debajo.
+- La cuenta atrás, si acompaña a una campaña, va en la banda lima: cifras grandes en 700 separadas por líneas de 2 px, con la etiqueta debajo. Si la cuenta atrás es la página entera, es un encargo del camino B y las cifras son lo que domina la pantalla.
 - El regalo o extra va en una caja verde claro con borde y sombra, con una pegatina recta.
 - Los packs se explican con una frase o con pasos numerados, nunca con cajitas unidas por flechas.
 
@@ -97,7 +135,8 @@ Una columna de 600 px y lo que dice "Emails" en `guia/11-elementos-web.md`: mism
 
 Pasa la lista de `DESIGN.md` y además:
 
-- [ ] Sigue una página de `referencias/` y se parece a ella al compararlas renderizadas.
+- [ ] Camino A: sigue una página de `referencias/` y se parece a ella al compararlas renderizadas. Camino B: cada sección responde a una idea del encargo, y lo que domina es lo que la página tiene que conseguir.
+- [ ] Ninguna sección rellena con contenido que no te han dado.
 - [ ] Cada sección tiene su recurso visual y no repite el de la anterior.
 - [ ] Ninguna ilustración de línea metida en una caja como imagen del hero.
 - [ ] Un solo primario lima por vista (más Contacto en la cabecera).
