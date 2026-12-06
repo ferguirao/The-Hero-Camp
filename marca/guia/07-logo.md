@@ -1,6 +1,6 @@
 # 7. Logo
 
-> Archivos en `logos/`. SVG del logo apilado: skill `thc-marca` (repo The-Hero-Camp). PNG: Course-Builder (`compartido/marca/logo`). Símbolo SVG: web (`BrandMark.astro`).
+> Archivos en `logos/`. SVG del logo apilado: antigua skill `thc-marca` (repo The-Hero-Camp). PNG: Course-Builder (`compartido/marca/logo`). Símbolo SVG: web (`BrandMark.astro`).
 
 ## Piezas
 

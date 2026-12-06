@@ -5,9 +5,9 @@ description: Crea un carrusel de LinkedIn/Instagram (y el texto del post) contan
 
 # Carrusel de caso in-company · The Hero Camp
 
-Un carrusel por sesión de formación in-company. Usa siempre la skill `thc-marca` para colores, tipografías y logos.
+Un carrusel por sesión de formación in-company.
 
-Antes de diseñar, lee entera la skill `thc-marca`: colores por fondo, pesos, bordes, sombras y botones. Este carrusel solo cambia los tamaños.
+**Antes de diseñar, carga `thc-estilos` y lee `DESIGN.md` de la marca.** Colores por fondo, fuentes, logo, garabatos y fotos salen de ahí; esta skill no tiene valores propios. El carrusel es una pieza de redes: registro expresivo de la marca a escala ×2,25 (bordes de 4 px, sombras sólidas de 10 px, esquinas rectas). Si algo de aquí contradice a la marca, manda la marca.
 
 Cada carrusel tiene que conseguir dos cosas:
 
@@ -43,18 +43,18 @@ Reglas:
 
 ## 3. Estructura
 
-Entre 6 y 8 slides, vertical 4:5 (1080 × 1350 px). Fondos alternos: verde oscuro, rosa, blanco, verde claro.
+Entre 6 y 8 slides, vertical 4:5 (1080 × 1350 px), con 88 px de margen. Fondos alternos (blanco, verde oscuro, verde claro), nunca dos oscuros seguidos salvo portada y CTA en los extremos. El rosa, una sola vez (el reto).
 
 | Slide | Para qué | Visual |
 | --- | --- | --- |
-| Portada | Que se vea con quién fue y que hubo gente | Fondo verde oscuro. Logo del cliente × logo blanco de THC arriba. Manuscrito lima "SESIÓN DE FORMACIÓN IN-COMPANY:" y el tema en blanco. Fotos clavadas en un tablón. |
-| El reto | Que alguien se reconozca | Fondo rosa, texto blanco. Algo del propio cliente dibujado: sus productos como bloques con icono y nombre, sus equipos, su flujo. |
+| Portada | Que se vea con quién fue y que hubo gente | Fondo verde oscuro. Logo del cliente × logo blanco de THC arriba. Manuscrito lima "SESIÓN DE FORMACIÓN IN-COMPANY:" y el tema en blanco. Fotos rectas clavadas en un tablón con cinta amarilla. |
+| El reto | Que alguien se reconozca | Fondo rosa, titular y manuscrito en blanco. Algo del propio cliente dibujado: sus productos como bloques con icono y nombre, sus equipos, su flujo. |
 | Ideas clave (1 a 3 slides) | Lo que se contó | Cada idea, con una metáfora dibujada (un puente entre marketing y producto) o un esquema hecho a mano (roles que dependen unos de otros, un loop circular). |
 | El ejercicio | Que se vea que fue práctico | Un artefacto real del taller redibujado: la pizarra de un grupo con sus post-its. |
-| Con qué se fueron | Cerrar el caso | Foto de la sesión a sangre arriba; debajo, sobre verde oscuro, titular y una frase concreta de lo que hicieron. |
+| Con qué se fueron | Cerrar el caso | Foto de la sesión a sangre arriba, en B/N; debajo, sobre verde oscuro, titular y una frase concreta de lo que hicieron. |
 | CTA | Que escriban | Siempre igual (abajo). |
 
-**CTA fijo.** Fondo verde oscuro. Logo lima grande, cortado por la esquina superior derecha y algo girado. Manuscrito "FORMACIÓN IN-COMPANY PARA EQUIPOS DE PRODUCTO". Una pregunta que conecte con el reto del caso, con una palabra en lima. Debajo: "Lo trabajamos con tu equipo, sobre tu producto.", un botón lima rectangular (sin redondeo) "Habla con nosotros →" y `theherocamp.com/empresas`.
+**CTA fijo.** Fondo verde oscuro. Logo apilado lima grande, recto y cortado por la esquina superior derecha. Manuscrito amarillo "FORMACIÓN IN-COMPANY PARA EQUIPOS DE PRODUCTO". Una pregunta que conecte con el reto del caso, con una palabra en lima. Debajo: "Lo trabajamos con tu equipo, sobre tu producto.", un botón lima rectangular con borde y sombra blancos "Habla con nosotros ↗" y `theherocamp.com/empresas`.
 
 ## 4. Cómo son los slides
 
@@ -71,13 +71,15 @@ No valen: un slide solo de texto, una captura de la presentación tal cual, icon
 
 Texto:
 
-- Titular de 12 palabras como mucho, DM Sans SemiBold, 80–96 px.
-- Como mucho una frase de apoyo, 30–36 px.
-- Manuscrito (Permanent Marker, MAYÚSCULAS, 28–40 px) para la frase de arriba y los post-its.
-- Nada por debajo de 26 px.
-- Prohibido: chips, etiquetas, badges, cajitas con mini textos, iconos decorativos, listas de cinco puntos, degradados.
+- Titular de 12 palabras como mucho, DM Sans 600, 88–96 px, verde oscuro sobre claro y blanco sobre verde oscuro o rosa. Una expresión destacada: subrayado lima sobre claro, en lima sobre oscuro.
+- Como mucho una frase de apoyo, 36 px, en negro sobre claro y blanco sobre oscuro (nunca gris).
+- Manuscrito (Permanent Marker, MAYÚSCULAS, 40 px) una vez por slide para la frase de arriba, y en los post-its del taller.
+- Nada por debajo de 28 px.
+- Ningún texto girado (ni post-its, ni pegatinas, ni el logo): solo los garabatos pueden girar. Fotos rectas.
+- Garabatos de la librería de la marca (`ilustraciones/indice.json`), uno por slide como mucho, nunca dibujados a mano nuevos.
+- Prohibido: chips, badges, cajitas con mini textos, iconos decorativos, listas de cinco puntos, degradados, sombras difuminadas, esquinas redondeadas.
 
-`plantillas/carrusel.html` tiene un carrusel completo de ejemplo con cada tipo de slide maquetado. Úsalo como punto de partida y cambia contenido, no estructura visual.
+`plantillas/carrusel.html` tiene un carrusel completo de ejemplo con cada tipo de slide maquetado solo con los tokens de la marca (lleva dentro una copia de `tokens.css` y del logo; no la edites, se regenera con `scripts/sincronizar-plantillas.py`). Úsalo como punto de partida y cambia contenido, no estructura visual.
 
 ## 5. Texto del post
 

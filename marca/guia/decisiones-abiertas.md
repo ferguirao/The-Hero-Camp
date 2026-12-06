@@ -4,7 +4,7 @@ Lo que esta guía decide sin que lo diga el Figma, o lo que el Figma deja sin re
 
 | # | Tema | Situación | Qué hace la guía hoy |
 | --- | --- | --- | --- |
-| 1 | **Grises** | Tres juegos distintos: Figma (`#1C2125`, `#5C7069`…), skill `thc-marca` (verdes derivados `#19494B`, `#486461`, `#C9D6D3`) y web (`#242424` en bordes). | Manda el Figma. Las skills de aplicación y la web tendrán que migrar a estos tokens. |
+| 1 | **Grises** | Tres juegos distintos: Figma (`#1C2125`, `#5C7069`…), skill `thc-marca` (verdes derivados `#19494B`, `#486461`, `#C9D6D3`) y web (`#242424` en bordes). | Manda el Figma. **Skills de aplicación migradas (5 dic 2026):** `thc-marca` se retira y `thc-web`, `thc-carrusel-caso` y `thc-presentaciones` toman los valores de `marca/`. Falta migrar la web y el tema de Slidev de Course-Builder. |
 | 2 | **Callout sobre claro** | El Figma lo pinta en lima (contraste 1,7:1, no se lee). Web y slides lo ponen en rosa. | Rosa sobre claro; lima solo sobre verde oscuro. |
 | 3 | **Escala tipográfica en px** | El Figma da los niveles (H1–H6, Body L–XS…) pero el PDF no permite leer los tamaños exactos. | Calibrada a Body M = 16 px a partir de las proporciones del Figma. Confirmar con el archivo original. |
 | 4 | **Espaciado, retícula, formatos y tamaños de logo** | No están en el Figma. | Propuesta (base 4 px, factores por formato, zona libre = ½ símbolo). |

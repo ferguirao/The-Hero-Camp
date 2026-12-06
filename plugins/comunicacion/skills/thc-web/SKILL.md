@@ -1,74 +1,81 @@
 ---
 name: thc-web
-description: Cómo maquetar webs, landings, campañas (Black Friday, lanzamientos) y emails de The Hero Camp con la estructura y los componentes de la web. Úsala con thc-marca cuando haya que diseñar o programar una página o un email.
+description: Cómo maquetar webs, landings, campañas (Black Friday, lanzamientos) y emails de The Hero Camp con la estructura y los componentes de la web. Úsala con thc-estilos cuando haya que diseñar o programar una página o un email.
 ---
 
 # Webs, landings y emails · The Hero Camp
 
-Primero lee entera `thc-marca`: colores por fondo, pesos, bordes, sombras y botones salen de ahí. Esta skill dice cómo se compone una página. `plantillas/pagina.html` es una página de ejemplo con todos los componentes maquetados: **parte siempre de ella** y copia sus clases en vez de inventar estilos nuevos.
+**Primero carga `thc-estilos` y lee `DESIGN.md` de la marca.** Colores, fuentes, escala, botones, formularios, tarjetas, logo y garabatos salen de ahí (`tokens/tokens.css`, `tokens/componentes-web.css`, `guia/11-elementos-web.md`). Esta skill no tiene valores propios: solo dice cómo se compone una página. Si algo de aquí contradice a la marca, manda la marca.
+
+`plantillas/pagina.html` es una landing completa hecha solo con los tokens y las clases `thc-*` de la marca. **Parte siempre de ella**: lleva dentro una copia de `tokens.css` y `componentes-web.css` (no la edites; se regenera con `scripts/sincronizar-plantillas.py`). Para una página nueva, copia la plantilla, cambia el contenido y, si necesitas maquetación nueva, usa las variables de la marca (`--thc-*`, `--fondo`, `--titular`, `--texto`, `--espacio-*`…), nunca hex sueltos.
+
+## Registro
+
+Web, landings, campañas y emails van en el **registro expresivo** de la marca: bordes de 2 px verde oscuro, sombras sólidas desplazadas, esquinas rectas. Nada de sombras difuminadas, degradados ni efectos.
 
 ## Ritmo de una página
 
-La base es **papel `#F4F6F5`**. Las secciones de peso van en **verde oscuro** y alguna en **blanco** para cambiar de ritmo. Nunca dos oscuras seguidas. Entre secciones de distinto fondo, un borde de 2px `--ink`.
+El fondo por defecto es **blanco**. Gris sutil para agrupar una sección, verde oscuro para las de peso (oferta, pie), lima solo para la banda de cifras, verde claro para la respuesta (contacto). Nunca dos secciones oscuras seguidas. Entre secciones de distinto fondo, un borde de 2 px.
 
-Orden típico de una landing:
+Orden típico de una landing (el de la plantilla):
 
-1. Barra de aviso (amarilla, opcional)
+1. Franja de aviso (amarilla, opcional)
 2. Cabecera (blanca)
-3. Hero (papel) con muro de fotos
+3. Hero (blanco) con muro de retratos
 4. Logos de empresas (blanco)
-5. La oferta: programas o cursos (oscuro)
-6. Método o cómo funciona, en pasos (papel)
+5. La oferta: programas o cursos (verde oscuro)
+6. Método o cómo funciona, en pasos (gris sutil)
 7. Banda de cifras (lima)
-8. Profesores o personas (papel o blanco)
-9. Empresas o casos (oscuro)
+8. Profesores o personas (blanco o gris sutil)
+9. Empresas o casos (verde oscuro)
 10. Preguntas frecuentes (blanco)
-11. Contacto (papel, con caja verde claro)
-12. Footer (oscuro, con franja lima al final)
+11. Contacto (blanco, con caja verde claro)
+12. Pie (verde oscuro)
 
-## Componentes
+## Componentes de página
 
-**Barra de aviso.** Fondo amarillo, borde inferior de 2px, texto centrado de 14px peso 600 en `--ink`, una línea con un enlace subrayado.
+Lo que no está aquí (botones, campos, pestañas, acordeón, chips, pegatina, avisos) es el componente de `componentes-web.css` tal cual.
 
-**Cabecera.** Blanca, 72px de alto, borde inferior de 2px. Logo (isotipo + "The Hero / Camp") a la izquierda, enlaces de 15.5px peso 500 con subrayado lima de 3px al pasar el ratón, y a la derecha un botón lima con sombra de 3px.
-
-**Hero.** Fondo papel, borde inferior de 2px. Dos columnas (`1.08fr .92fr`), alineado a la izquierda:
-
-- Arriba, la caja de novedad (etiqueta "NEW" en verde oscuro + texto + flecha).
-- H1 con una o dos palabras con subrayado de rotulador.
-- Entradilla de 20px en `--cuerpo`.
-- Botón principal lima y secundario blanco, separados 14px.
-- Debajo, tres pruebas en fila separadas por una línea de 1px `--linea` arriba: cifra en 26px 700 y texto de 14px en `--gris` ("+3.000 alumnos", "4,8/5 de valoración"…).
-- A la derecha, el muro de retratos: fondo verde oscuro, borde de 2px y sombra, tres columnas de fotos a color con el nombre y la empresa en una franja verde oscuro.
-
-**Logos de empresas.** Fondo blanco, borde superior de 2px, rótulo pequeño en mayúsculas y los logos en fila, monocromos en `--gris`.
-
-**Cabecera de sección.** Dos columnas alineadas abajo: manuscrito + H2 a la izquierda, entradilla en `--gris` a la derecha.
-
-**Tarjeta de programa.** Blanca, borde de 2px, sombra `5px 5px 0 var(--lime)` (sobre oscuro se ve la sombra lima). Imagen 16:10 con borde inferior de 2px, etiqueta de fecha en la esquina y como mucho una pegatina amarilla girada. Cuerpo con H3 de 22px, una línea de descripción en `--cuerpo`, datos en etiquetas pequeñas y aviso de plazas en manuscrito rosa. Pie con línea de 1px `--linea`: precio tachado en `--gris` encima del precio en 26px 700, y "Ver programa →" a la derecha. Rejilla de tres o cuatro.
-
-**Pasos del método.** Tarjetas blancas con borde de 2px y sombra `--ink`. Número de 54px peso 900 solo con contorno de 2px (se rellena de lima al pasar el ratón), H3, dos líneas de texto y una foto 4:3 con borde.
-
-**Banda de cifras.** Fondo lima, bordes de 2px arriba y abajo, cuatro columnas separadas por líneas de 2px. Cifra en 700 y etiqueta de 16px peso 500, todo en `--ink`.
-
-**Profesores.** Foto 3:4 con borde de 2px y sombra, etiqueta de empresa blanca encima, nombre en H3 de 20px y cargo en `--gris`. Flechas de carrusel cuadradas con borde de 2px y sombra de 3px.
-
-**Empresas y casos.** Sección oscura. A la izquierda una lista de pestañas separadas por líneas blancas al 20 %; la elegida, con fondo lima y texto `--ink`. A la derecha la tarjeta del caso, blanca, con borde de 2px y sombra `6px 6px 0 var(--lime)`, cita de 22–34px peso 500 y el autor debajo.
-
-**Preguntas frecuentes.** Fondo blanco. Lista con borde superior de 2px y cada pregunta con borde inferior de 2px. Pregunta de 20px peso 600 y a la derecha un cuadrado de 30px con borde de 2px y un +. Abierta: fondo verde claro y cuadrado en lima.
-
-**Contacto.** Caja verde claro con borde de 2px y sombra `8px 8px 0 var(--ink)`. Dentro, el H2, la entradilla y un botón `btn-oscuro`, o tarjetas blancas de contacto (email, teléfono) con borde de 2px y sombra de 4px.
-
-**Footer.** Verde oscuro. Arriba un lema grande (`clamp(34px,4.4vw,62px)`, 700) con una palabra en lima. Boletín: etiqueta en manuscrito amarillo, campo blanco con borde de 2px y sombra lima, botón lima pegado. Columnas de enlaces con títulos en rótulo pequeño `#9FBAB6` y enlaces en blanco. Redes en cuadrados de 42px con borde blanco de 2px. Abajo, "The Hero Camp" gigante en blanco al 8 % y una franja lima con el copyright en `--ink`.
+- **Franja de aviso.** Amarilla, texto verde oscuro de 14 px en 600, centrado, una línea con un enlace. Anuncia campaña o convocatoria y su fecha de fin.
+- **Cabecera.** `.thc-cabecera`: símbolo del logo a la izquierda, enlaces y **Contacto como botón primario compacto lima** a la derecha (el único lima de la cabecera). Página actual con subrayado lima.
+- **Hero.** Dos columnas. Novedad (`.thc-novedad`) arriba; H1 hasta 80 px en 600 con una expresión subrayada en lima y, si hace falta, el sub en el mismo tamaño y color en 400; entradilla en Body L negro; botón primario L lima con flecha y uno secundario; tres pruebas (cifra en 700, texto en Body S gris oscuro) bajo una línea gris claro. A la derecha, el muro de retratos: fotos reales en rejilla de 3 columnas, borde y sombra, nombre y empresa en una franja verde oscuro.
+- **Logos de empresas.** Kicker H6 y logos monocromos en gris oscuro.
+- **Cabecera de sección.** Dos columnas alineadas abajo: manuscrito (Permanent Marker en mayúsculas, rosa sobre claro, amarillo o lima sobre oscuro, uno por sección) + H2 a la izquierda; entradilla a la derecha.
+- **Tarjeta de programa.** `.thc-tarjeta`: foto 16:10, etiqueta de fecha recta en la esquina, como mucho una `.thc-pegatina` recta. H3, una línea de descripción, datos en `.thc-chip`, plazas en Body S 600, y pie con precio (antiguo tachado en gris oscuro encima del nuevo en 700) y "Ver programa" como `.thc-enlace`. Sobre verde oscuro la sombra de la tarjeta va en lima. Rejilla de tres, cuatro como mucho.
+- **Pasos del método.** Tarjetas con número en 700 grande y un trazo lima debajo, H3, dos líneas y una foto 4:3 con borde.
+- **Banda de cifras.** Fondo lima, bordes de 2 px, cuatro columnas separadas por líneas de 2 px; cifra en 700 con números tabulares y etiqueta en 600, todo en verde oscuro.
+- **Profesores.** Retrato 3:4 con borde de 2 px y sombra; nombre en H4 y cargo en gris oscuro.
+- **Empresas y casos.** Sección verde oscuro con `.thc-pestanas` a la izquierda y la tarjeta del caso (blanca, borde, sombra lima) con la cita a la derecha.
+- **Preguntas frecuentes.** `.thc-acordeon`.
+- **Contacto.** Caja verde claro con borde y sombra: manuscrito, H2, entradilla y datos de contacto, con el primario de la vista.
+- **Pie.** Verde oscuro, texto blanco, kickers en gris medio. Lema en H2 400 con una expresión en 700. Boletín con `.thc-fila` (campo + botón compacto lima dentro). El lima solo en ese botón y en el foco.
 
 ## Campañas (Black Friday, lanzamientos)
 
-- El descuento va en el titular con subrayado de rotulador ("Un **35 % menos** en todos los programas"). Nunca en badges.
-- La barra de aviso amarilla anuncia la campaña y la fecha de fin.
-- La cuenta atrás, si la hay, va en la banda lima: cifras grandes en 700 separadas por líneas de 2px, con la etiqueta debajo.
-- El regalo o extra va en una caja verde claro con borde y sombra, con una pegatina girada.
-- Los packs se explican con una frase o con pasos numerados con contorno, nunca con cajitas unidas por flechas.
+- El descuento va en el titular con el subrayado lima ("Un **35 % menos** en todos los programas"). Nunca en badges de ahorro.
+- La franja amarilla anuncia la campaña y la fecha de fin.
+- La cuenta atrás, si la hay, va en la banda lima: cifras grandes en 700 separadas por líneas de 2 px, con la etiqueta debajo.
+- El regalo o extra va en una caja verde claro con borde y sombra, con una pegatina recta.
+- Los packs se explican con una frase o con pasos numerados, nunca con cajitas unidas por flechas.
 
 ## Emails
 
-600px de ancho. Cabecera blanca con el logo y borde inferior de 2px; cuerpo en papel con texto `--ink` de 16px; titulares en 700; un único botón lima con borde de 2px (la sombra con `box-shadow` no sale en todos los clientes de correo, así que añade un borde inferior y derecho de 4px como alternativa). Footer verde oscuro con texto blanco y `#C5D8D5`. Si no carga DM Sans, cae a Arial.
+Una columna de 600 px y lo que dice "Emails" en `guia/11-elementos-web.md`: mismos colores, sin sombras ni bordes dibujados con CSS, un único botón lima con texto verde oscuro 700 de 48 px de alto hecho con tabla. Cabecera blanca con el logo, cuerpo blanco con texto negro de 16 px, pie verde oscuro con texto blanco y gris medio. Si no carga DM Sans, cae a Arial.
+
+## Errores que ya han salido (`referencias/no/`)
+
+- Texto oscuro sobre verde oscuro, o lima como color de texto sobre claro.
+- Solo el texto "THE HERO CAMP" en lugar del logo.
+- Tarjetas con borde fino gris y sin sombra sólida (parecen de cualquier SaaS).
+- Badges de ahorro, cajitas encadenadas con flechas, botones redondeados o sin borde.
+- Grises o verdes "parecidos" a los de la marca, pesos 900 o tracking muy apretado.
+- Pegatinas, etiquetas o manuscritos girados: en THC ningún texto se gira.
+
+## Comprobación
+
+Pasa la lista de `DESIGN.md` y además:
+
+- [ ] Un solo primario lima por vista (más Contacto en la cabecera).
+- [ ] Foco visible sin contorno exterior (lo dan los componentes de la marca).
+- [ ] Ningún hex fuera de los tokens en el CSS de la página.
+- [ ] Mírala renderizada en escritorio y en móvil antes de entregar.
