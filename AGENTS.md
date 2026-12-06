@@ -38,7 +38,7 @@ Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf
 ## Reglas
 
 - **Ningún valor de marca fuera de `marca/`.** Las skills de `plugins/` no llevan hex ni tamaños propios: remiten a `thc-estilos` y a `marca/`. Las plantillas HTML los reciben por los bloques sincronizados.
-- **`dist/` no se versiona.** Los `.zip` los genera el CI en cada PR (artefacto descargable) y se publican en Releases al empujar una etiqueta `vX.Y.Z` igual a la versión de los `plugin.json`. Comprueba antes de cerrar lo mismo que el CI: `python3 scripts/sincronizar-plantillas.py --check`, `python3 -I scripts/comprobar-hex.py` y `./empaquetar.sh`.
+- **`dist/` no se versiona.** Los `.zip` los genera el CI en cada PR (artefacto descargable) y se publican en Releases solos: al llegar a `main` una versión nueva en los `plugin.json`, `release.yml` crea la etiqueta `vX.Y.Z` y la release con los cuatro zips (si esa versión ya tiene release, no hace nada). Para publicar, sube la versión en el PR; no se crean etiquetas a mano. Comprueba antes de cerrar lo mismo que el CI: `python3 scripts/sincronizar-plantillas.py --check`, `python3 -I scripts/comprobar-hex.py` y `./empaquetar.sh`.
 - **El CI** (`.github/workflows/ci.yml`) falla si las plantillas no están sincronizadas, si una skill lleva hex propios (salvo el sticky, decisión 20), si las versiones de los plugins no coinciden o si un zip pasa de 200 archivos o tiene rutas inválidas.
 - **Versión**: si cambia algo que llega a quien usa los plugins, sube la versión en `marca/.claude-plugin/plugin.json` y `plugins/<area>/.claude-plugin/plugin.json` (hoy van a la par).
 - **No muevas carpetas** de `marca/` ni de `plugins/`: las rutas las usan `empaquetar.sh`, `sincronizar-plantillas.py`, los generadores, `marketplace.json` y los `SKILL.md`. Si hace falta, propónlo antes.
@@ -48,5 +48,5 @@ Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf
 ## Límites
 
 - No hagas push a `main` ni merge sin autorización de Fer. Trabaja en una rama y abre un PR.
-- No crees etiquetas `v*` ni releases sin autorización de Fer: publican los `.zip`.
+- Fusionar a `main` un PR que sube la versión publica una release: es decisión de Fer, como cualquier merge.
 - Quien tenga las skills subidas en claude.ai debe volver a subir el `.zip` que cambie (se baja de Releases): dilo en el PR.
