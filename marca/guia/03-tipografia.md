@@ -13,6 +13,8 @@ La combinación busca aportar criterio, reforzar la profesionalidad y equilibrar
 
 Las dos son libres (OFL y Apache 2.0, licencias en `fuentes/`) y están en Google Fonts. Montserrat se probó en el rebranding y se descartó: no la uses.
 
+**Tamaño óptico de DM Sans.** DM Sans se usa siempre en su tamaño óptico base, el de `fuentes/web/dm-sans-*.woff2`. Desde Google Fonts se pide sin el eje `opsz` (`DM+Sans:wght@400;500;600;700`) y se deja `font-optical-sizing: none` (ya está en `tokens/tokens.css`). Con el eje `opsz`, el navegador cierra las letras y los espacios de los titulares grandes, y sumado al tracking expresivo (−0.04em) las palabras se juntan. Con `DMSans[opsz,wght].ttf` en local, fija `font-variation-settings: "opsz" 14`.
+
 ## Reglas de Permanent Marker
 
 Es lo que más se estropea por abuso.
