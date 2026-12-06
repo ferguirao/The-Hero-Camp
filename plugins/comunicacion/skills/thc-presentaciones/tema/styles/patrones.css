@@ -14,16 +14,16 @@
 .p-ico { width: 48px; height: 48px; fill: none; stroke: var(--thc-verde-oscuro); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .p-ico.p-ico-s { width: 36px; height: 36px; }
 
-/* ---- Grupo de tarjetas grises con jerarquía: etiqueta mono, icono, título en negrita, texto regular ----
+/* ---- Grupo de tarjetas grises con jerarquía: etiqueta H6, icono, título en 600, texto regular en negro ----
    <div class="p-grupo p-2"> <div class="p-tarjeta"><span class="p-k">Premisa 1</span><svg class="p-ico">…</svg><strong>Título</strong><span>Texto</span></div> … </div> */
 .p-grupo { display: grid; gap: 1.2rem; margin-top: 1.8rem; }
 .p-grupo.p-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .p-grupo.p-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .p-grupo.p-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.p-tarjeta { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.4rem; border-radius: 18px; background: var(--thc-gris-sutil); font-size: 1rem; line-height: 1.4; color: var(--thc-gris-oscuro); }
-.p-tarjeta .p-k { font-family: var(--thc-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--thc-gris-medio); }
+.p-tarjeta { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.4rem; border-radius: 16px; background: var(--thc-gris-sutil); font-size: 1rem; line-height: 1.4; color: var(--thc-negro); }
+.p-tarjeta .p-k { font-family: var(--thc-mono); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--thc-gris-oscuro); }
 .p-tarjeta strong { font-size: 1.25rem; line-height: 1.2; font-weight: 700; color: var(--thc-verde-oscuro); }
-.p-tarjeta.p-activa { background: var(--thc-verde-claro); box-shadow: inset 0 0 0 2px var(--thc-lima); }
+.p-tarjeta.p-activa { background: var(--thc-verde-claro); } /* registro editorial: sin bordes */
 .p-tarjeta.p-activa, .p-tarjeta.p-activa strong { color: var(--thc-verde-oscuro); }
 
 /* ---- Fila de chips grises (en vez de cajas verdes) y un solo chip activo ----

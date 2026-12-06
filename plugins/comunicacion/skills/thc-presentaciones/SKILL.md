@@ -53,6 +53,15 @@ cd mi-charla && npm install
 
 Con `guia/maquetacion.md` y `guia/diseno-elegante.md`: layouts del tema (`portada`, `separador`, `mensaje`, `pregunta`, `contenido`, `figura`, `caso`, `comparar`, `lado-foto`, `foto-mensaje`, `cita`, `ponente`, `pasos`…), capa `p-*` y clases de `patrones-charla.css` (`lista-simple`, `lista-num`, `cajas-dato`, `stickies`, `a-sangre`, `final-foto`, `cierre-sobrio`, `paso-n`, `marker`…). Garabatos con `guia/garabatos.md` (`garabato:` en el frontmatter o `<Garabato nombre="…" />`; nombres en `marca/ilustraciones/indice.json`, las de línea como `linea/sol`).
 
+**Densidad.** Una slide de contenido lleva poco texto en pantalla: el título y, como mucho, unas 30 palabras más; lo que el ponente cuenta va a las notas del orador. Si para que quepa hay que bajar el texto de cuerpo por debajo de la escala de la marca, son dos slides. Un grupo de tarjetas no es la solución por defecto: si tres slides seguidas acaban en tarjetas grises, cambia el recurso de alguna (cifra grande, visual dibujado, frase sola, pregunta).
+
+**Sin fotos.** Lo normal es que el material no traiga fotos, y la referencia se apoya mucho en ellas. Sin foto:
+
+- No dejes huecos grises de foto en la entrega. Una slide que pedía foto cambia de composición, y la foto se pide al entregar.
+- Persona sin retrato: el nombre como titular grande y su recorrido como visual (una línea de tiempo, una cifra de su historia), no un `lado-foto` vacío.
+- Las pausas de ritmo que en la referencia son fotos a sangre se hacen con una frase o una cifra a toda la slide sobre verde oscuro, lima o verde claro, o con una ilustración de línea grande de la marca en portada, separador o cierre.
+- Las fotos de `marca/fotografia/` no se usan en piezas nuevas (`marca/guia/decisiones.md`, punto 14).
+
 ### 5. Revisa y entrega
 
 - `npm run png` (exporta cada slide a PNG en `exportacion-png/`), monta hojas de contacto y revisa con `guia/revisar.md`. Compáralas con las hojas de la referencia: mismo aire, mismo ritmo, misma jerarquía.
