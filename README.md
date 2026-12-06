@@ -1,10 +1,18 @@
-# The Hero Camp · skills de Claude
+# The Hero Camp · marca y skills
 
-Skills para que Claude trabaje con el estilo, los formatos y el contenido de The Hero Camp sin tener que explicárselo cada vez.
+Fuente de verdad de la marca de The Hero Camp y skills para que Claude cree material con ella (webs, presentaciones, carruseles, documentos) sin tener que explicárselo cada vez.
+
+## Por dónde empezar
+
+| Si eres… | Empieza por |
+| --- | --- |
+| Una persona que va a diseñar algo | [`marca/DESIGN.md`](marca/DESIGN.md) y las láminas de [`marca/ejemplos/`](marca/ejemplos/README.md), o todo junto en [`marca/referencia/THC-Referencia-Marca.pdf`](marca/referencia/THC-Referencia-Marca.pdf) |
+| Alguien que quiere usar las skills | [Usarlas en claude.ai](#usarlas-en-claudeai) o [en Claude Code](#usarlas-en-claude-code) |
+| Un agente o alguien que va a cambiar el repo | [`AGENTS.md`](AGENTS.md): qué es fuente de verdad, qué se genera y dónde tocar cada cosa |
 
 El repo separa dos cosas:
 
-- **`marca/`: el branding.** La guía de estilos completa (empieza por [`marca/DESIGN.md`](marca/DESIGN.md)), los tokens, logos, fuentes, ilustraciones, el PDF de referencia (`marca/referencia/THC-Referencia-Marca.pdf`) y la skill `thc-estilos` para aplicarla a cualquier pieza. **Este repositorio es la fuente de verdad** de colores, fuentes y recursos.
+- **`marca/`: el branding.** La guía de estilos completa, los tokens, logos, fuentes, ilustraciones, iconos, fotos, láminas de ejemplo, el PDF de referencia y la skill `thc-estilos` para aplicarla a cualquier pieza. **Manda sobre cualquier otro material.**
 - **`plugins/`: las aplicaciones.** Skills de un formato concreto (web, presentaciones, carruseles) que toman la marca de `marca/`.
 
 | Plugin | Skill | Para qué |
@@ -31,20 +39,26 @@ El repo separa dos cosas:
 ## Estructura
 
 ```
+AGENTS.md                         guía para agentes (CLAUDE.md la importa)
 .claude-plugin/marketplace.json   lista de plugins del repo
-marca/                            branding: guía, tokens, logos, fuentes, ilustraciones (y plugin "marca")
+marca/                            branding (y plugin "marca")
   DESIGN.md                       punto de entrada de la guía
-  skills/thc-estilos/SKILL.md
+  guia/                           la guía por temas y decisiones.md
+  tokens/                         tokens.css, tokens.json y componentes-web.css
+  logos/ fuentes/ ilustraciones/ iconos/ fotografia/
+  ejemplos/                       láminas PNG de uso y su fuente HTML
+  referencia/                     PDF de referencia y su generador
+  skills/thc-estilos/SKILL.md     skill para aplicar la marca a cualquier pieza
 plugins/
   comunicacion/                   un plugin por área
     .claude-plugin/plugin.json
     skills/
-      thc-carrusel-caso/SKILL.md  una carpeta por skill (plantillas/ con su HTML de ejemplo)
-      thc-web/SKILL.md
-      thc-presentaciones/SKILL.md
-dist/                             un .zip por skill, para claude.ai
+      thc-carrusel-caso/          una carpeta por skill: SKILL.md y plantillas/
+      thc-web/
+      thc-presentaciones/         usa el tema Slidev de ferguirao/Course-Builder
+dist/                             un .zip por skill, para claude.ai (generado)
 empaquetar.sh                     sincroniza las plantillas con marca/ y regenera dist/
-scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentro de las plantillas
+scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentro de las plantillas (--check para comprobar)
 ```
 
 ## Añadir una skill
@@ -62,6 +76,6 @@ scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentr
    Debajo, las instrucciones. Plantillas, imágenes o datos van en la misma carpeta.
 3. Nombres en minúsculas y con guiones, empezando por `thc-`.
 4. Si usa la marca, di en el `SKILL.md` que use `thc-estilos` y toma colores, fuentes, logos e ilustraciones de `marca/`. No los copies: en el `SKILL.md`, ningún hex ni tamaño propio. Si lleva una plantilla HTML, pon bloques `/* >>> marca:tokens/tokens.css */ … /* <<< marca */` (o `<!-- >>> marca:logos/svg/… --> … <!-- <<< marca -->`) y deja que `scripts/sincronizar-plantillas.py` los rellene.
-5. Ejecuta `./empaquetar.sh` para regenerar los `.zip` y haz commit.
+5. Ejecuta `./empaquetar.sh` para regenerar los `.zip`, sube la versión en el `plugin.json` del plugin y haz commit con `dist/` incluido.
 
 Quien ya tenga las skills en claude.ai tiene que volver a subir el `.zip` de la que haya cambiado.
