@@ -54,19 +54,20 @@
   --fuente-principal:  "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --fuente-acento:     "Permanent Marker", "DM Sans", sans-serif; /* siempre en mayúsculas: usa .acento */
 
-  /* Escala del Figma (H1-H6, Body L-XS, Button L-M, Overline), calibrada a Body M = 16 px.
-     Para otros formatos se multiplica: ver guia/05-formatos-y-layouts.md */
-  --texto-h1: 48px;  --peso-h1: 600;
-  --texto-h2: 36px;  --peso-h2: 400;
-  --texto-h3: 28px;  --peso-h3: 600;
+  /* Escala del Figma (H1-H6, Body L-XS, Button L-M, Overline): web en escritorio, Body M = 16 px.
+     Móvil: abajo, @media (max-width: 760px). Slides y redes: se multiplica, ver guia/05-formatos-y-layouts.md */
+  --texto-display: 80px; /* titular de portada */
+  --texto-h1: 66px;  --peso-h1: 600;
+  --texto-h2: 40px;  --peso-h2: 400;
+  --texto-h3: 32px;  --peso-h3: 600;
   --texto-h4: 24px;  --peso-h4: 600;
-  --texto-h5: 18px;  --peso-h5: 600;
-  --texto-h6: 14px;  --peso-h6: 600; /* MAYÚSCULAS */
+  --texto-h5: 20px;  --peso-h5: 600;
+  --texto-h6: 16px;  --peso-h6: 600; /* MAYÚSCULAS */
   --texto-body-l: 18px;
   --texto-body-m: 16px;
   --texto-body-s: 14px;
   --texto-body-xs: 12px;
-  --texto-boton-l: 18px; --texto-boton-m: 16px; --peso-boton: 700;
+  --texto-boton-l: 16px; --texto-boton-m: 14px; --peso-boton: 700;
   --texto-overline: 18px; /* Permanent Marker, siempre en mayúsculas */
 
   /* Interletrado (em) e interlineado (sin unidad) por nivel: guia/03-tipografia.md.
@@ -105,6 +106,19 @@
   --sombra-pequena: 3px 3px 0 var(--thc-verde-oscuro);
   --radio-expresivo: 0;
   --radio-editorial: 16px;
+}
+
+/* Escala en móvil: solo bajan los titulares (guia/03-tipografia.md) */
+@media (max-width: 760px) {
+  :root {
+    --texto-display: 44px;
+    --texto-h1: 40px;
+    --texto-h2: 32px;
+    --texto-h3: 26px;
+    --texto-h4: 22px;
+    --texto-h5: 18px;
+    --texto-h6: 14px;
+  }
 }
 
 /* Registro expresivo (web, campañas, redes): titulares más apretados. Ponlo en <body> o en el contenedor */
@@ -162,7 +176,7 @@
 .thc-boton {
   display: inline-flex; align-items: center; justify-content: center; gap: 12px;
   min-height: 48px; padding: 12px 20px;
-  font: 700 16px/1.25 var(--fuente-principal, "DM Sans", sans-serif);
+  font: 700 var(--texto-boton-m, 14px)/1.25 var(--fuente-principal, "DM Sans", sans-serif);
   text-decoration: none; white-space: nowrap; cursor: pointer;
   background: var(--thc-lima, #98DA01); color: var(--cw-tinta);
   border: var(--cw-borde); border-radius: 0; box-shadow: var(--cw-sombra);
@@ -172,9 +186,9 @@
 .thc-boton:hover .thc-flecha { transform: translate(2px, -2px); }
 .thc-boton:active { transform: translate(3px, 3px); box-shadow: none; }
 .thc-boton:focus-visible { box-shadow: 4px 4px 0 var(--cw-foco); }
-.thc-boton--compacto { min-height: 40px; padding: 8px 16px; font-size: 15px; box-shadow: 3px 3px 0 var(--cw-tinta); }
+.thc-boton--compacto { min-height: 40px; padding: 8px 16px; font-size: var(--texto-boton-m, 14px); box-shadow: 3px 3px 0 var(--cw-tinta); }
 .thc-boton--compacto:focus-visible { box-shadow: 3px 3px 0 var(--cw-foco); }
-.thc-boton--l { min-height: 56px; padding: 14px 24px; font-size: 18px; }
+.thc-boton--l { min-height: 56px; padding: 14px 24px; font-size: var(--texto-boton-l, 16px); }
 .thc-boton--oscuro { background: var(--cw-tinta); color: var(--thc-blanco, #fff); }
 .thc-boton--secundario { background: var(--thc-blanco, #fff); }
 .thc-boton--secundario:hover { background: var(--thc-verde-claro, #EAFFBF); }
@@ -305,7 +319,7 @@ body { margin: 0; background: var(--fondo); color: var(--texto); font: 400 var(-
 a { color: inherit; }
 img { display: block; max-width: 100%; }
 h1, h2, h3 { margin: 0; color: var(--titular); text-wrap: balance; letter-spacing: var(--tracking-titular); }
-h1 { font-size: clamp(var(--texto-h1), 5.6vw, 80px); font-weight: var(--peso-h1); line-height: var(--interlinea-titular); letter-spacing: -0.03em; }
+h1 { font-size: clamp(var(--texto-h1), 5.6vw, var(--texto-display)); font-weight: var(--peso-h1); line-height: var(--interlinea-titular); letter-spacing: -0.03em; }
 h2 { font-size: var(--texto-h2); font-weight: var(--peso-h2); line-height: 1.15; }
 h3 { font-size: var(--texto-h4); font-weight: var(--peso-h4); line-height: 1.25; }
 h1 .sub, h2 .sub { display: block; font-weight: 400; }      /* sub: mismo tamaño y color que el titular, en 400 */

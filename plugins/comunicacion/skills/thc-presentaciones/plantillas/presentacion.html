@@ -53,19 +53,20 @@
   --fuente-principal:  "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --fuente-acento:     "Permanent Marker", "DM Sans", sans-serif; /* siempre en mayúsculas: usa .acento */
 
-  /* Escala del Figma (H1-H6, Body L-XS, Button L-M, Overline), calibrada a Body M = 16 px.
-     Para otros formatos se multiplica: ver guia/05-formatos-y-layouts.md */
-  --texto-h1: 48px;  --peso-h1: 600;
-  --texto-h2: 36px;  --peso-h2: 400;
-  --texto-h3: 28px;  --peso-h3: 600;
+  /* Escala del Figma (H1-H6, Body L-XS, Button L-M, Overline): web en escritorio, Body M = 16 px.
+     Móvil: abajo, @media (max-width: 760px). Slides y redes: se multiplica, ver guia/05-formatos-y-layouts.md */
+  --texto-display: 80px; /* titular de portada */
+  --texto-h1: 66px;  --peso-h1: 600;
+  --texto-h2: 40px;  --peso-h2: 400;
+  --texto-h3: 32px;  --peso-h3: 600;
   --texto-h4: 24px;  --peso-h4: 600;
-  --texto-h5: 18px;  --peso-h5: 600;
-  --texto-h6: 14px;  --peso-h6: 600; /* MAYÚSCULAS */
+  --texto-h5: 20px;  --peso-h5: 600;
+  --texto-h6: 16px;  --peso-h6: 600; /* MAYÚSCULAS */
   --texto-body-l: 18px;
   --texto-body-m: 16px;
   --texto-body-s: 14px;
   --texto-body-xs: 12px;
-  --texto-boton-l: 18px; --texto-boton-m: 16px; --peso-boton: 700;
+  --texto-boton-l: 16px; --texto-boton-m: 14px; --peso-boton: 700;
   --texto-overline: 18px; /* Permanent Marker, siempre en mayúsculas */
 
   /* Interletrado (em) e interlineado (sin unidad) por nivel: guia/03-tipografia.md.
@@ -104,6 +105,19 @@
   --sombra-pequena: 3px 3px 0 var(--thc-verde-oscuro);
   --radio-expresivo: 0;
   --radio-editorial: 16px;
+}
+
+/* Escala en móvil: solo bajan los titulares (guia/03-tipografia.md) */
+@media (max-width: 760px) {
+  :root {
+    --texto-display: 44px;
+    --texto-h1: 40px;
+    --texto-h2: 32px;
+    --texto-h3: 26px;
+    --texto-h4: 22px;
+    --texto-h5: 18px;
+    --texto-h6: 14px;
+  }
 }
 
 /* Registro expresivo (web, campañas, redes): titulares más apretados. Ponlo en <body> o en el contenedor */

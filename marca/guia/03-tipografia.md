@@ -27,22 +27,27 @@ Es lo que más se estropea por abuso.
 
 ## Escala
 
-Del Figma (`referencias/02-tipografia-escala.jpg`). Los px son para web con Body M = 16 px; para slides, redes o papel se multiplica (ver `05-formatos-y-layouts.md`). El interletrado (tracking) y el interlineado de cada nivel están en la sección siguiente.
+Medida en el Figma (`referencias/02-tipografia-escala.jpg`, página 131 del PDF exportado). Es la escala de **web en escritorio** (Body M = 16 px). Móvil y slides se derivan de ella (abajo y en `05-formatos-y-layouts.md`); el interletrado y el interlineado de cada nivel están en la sección siguiente y no cambian con el tamaño.
 
-| Estilo | Fuente | Tamaño base | Peso | Notas |
-| --- | --- | --- | --- | --- |
-| H1 | DM Sans | 48 px | 600 | Un H1 por pieza |
-| H2 | DM Sans | 36 px | 400 | Titular de sección; la expresión clave puede ir en 700 |
-| H3 | DM Sans | 28 px | 600 | |
-| H4 | DM Sans | 24 px | 600 | |
-| H5 | DM Sans | 18 px | 600 | |
-| H6 / etiqueta | DM Sans | 14 px | 600 | MAYÚSCULAS |
-| Body L | DM Sans | 18 px | 400 | Entradillas |
-| Body M | DM Sans | 16 px | 400 | Texto por defecto |
-| Body S | DM Sans | 14 px | 400 | Texto secundario |
-| Body XS | DM Sans | 12 px | 400 | Notas al pie, créditos. Nunca menos |
-| Botón L / M | DM Sans | 18 / 16 px | 700 | |
-| Overline | Permanent Marker | 18 px | 400 | El kicker manuscrito encima del titular, en MAYÚSCULAS |
+| Estilo | Fuente | Web escritorio (Figma) | Móvil (≤ 760 px) | Slide 1920 (×2) | Peso | Notas |
+| --- | --- | --- | --- | --- | --- | --- |
+| Display | DM Sans | 80 px | 44 px | 160 px | 600–700 | Solo el titular de portada (hero, portada de slide o de campaña). No está en la lámina del Figma: sale de sus portadas (160 px en slide) |
+| H1 | DM Sans | 66 px | 40 px | 132 px | 600 | Un H1 por pieza |
+| H2 | DM Sans | 40 px | 32 px | 80 px | 400 | Titular de sección; la expresión clave puede ir en 700 |
+| H3 | DM Sans | 32 px | 26 px | 64 px | 600 | |
+| H4 | DM Sans | 24 px | 22 px | 48 px | 600 | |
+| H5 | DM Sans | 20 px | 18 px | 40 px | 600 | |
+| H6 / etiqueta | DM Sans | 16 px | 14 px | 32 px | 600 | MAYÚSCULAS |
+| Body L | DM Sans | 18 px | 18 px | 36 px | 400 | Entradillas |
+| Body M | DM Sans | 16 px | 16 px | 32 px | 400 | Texto por defecto |
+| Body S | DM Sans | 14 px | 14 px | 28 px | 400 | Texto secundario |
+| Body XS | DM Sans | 12 px | 12 px | 24 px | 400 | Notas al pie, créditos. Nunca menos de 12 px |
+| Botón L / M | DM Sans | 16 / 14 px | 16 / 14 px | — | 700 | |
+| Overline | Permanent Marker | 18 px | 18 px | 36 px | 400 | El kicker manuscrito encima del titular, en MAYÚSCULAS |
+
+**Móvil.** Solo bajan los titulares; el texto de lectura, los botones y el manuscrito se quedan igual (16 px es el mínimo cómodo en móvil y Body XS ya está en el suelo de 12). Los titulares bajan menos cuanto más pequeños son (H1 ×0,6, H3 ×0,8, H5 ×0,9) para que la jerarquía siga leyéndose en una pantalla de 375 px: un H1 de 66 px no cabe ni con dos palabras por línea. En código, los tokens `--texto-*` ya cambian a estos valores por debajo de 760 px (`tokens/tokens.css`); entre 760 px y escritorio se puede interpolar con `clamp(móvil, vw, escritorio)`.
+
+**Slides.** Toda la escala ×2 sobre 1920 × 1080, el factor de `05-formatos-y-layouts.md`. Cuadra con las slides del Figma: portada a 160 px (Display), titulares de portada y separador a 104–140 px (entre H1 y Display), titulares de contenido a 80 px (H2), entradillas a 36 px (Body L) y cuerpo a 30–32 px (Body M).
 
 ## Interletrado e interlineado
 
@@ -54,7 +59,7 @@ Hay dos columnas porque hay dos registros (`06-elementos-graficos.md`). El **edi
 
 | Nivel | Tracking editorial | Tracking expresivo | Interlineado editorial | Interlineado expresivo |
 | --- | --- | --- | --- | --- |
-| Display (titular de portada; en web, ≥ 64 px) | −0.03em | −0.045em | 1.05 | 1.02 |
+| Display (titular de portada: 80 px en web, 160 en slide) | −0.03em | −0.045em | 1.05 | 1.02 |
 | H1 | −0.02em | −0.04em | 1.1 | 1.05 |
 | H2 | −0.02em | −0.04em | 1.15 | 1.1 |
 | H3 | −0.01em | −0.03em | 1.2 | 1.15 |

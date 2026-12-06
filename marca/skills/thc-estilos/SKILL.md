@@ -20,7 +20,7 @@ Rutas, relativas a esa carpeta: `DESIGN.md` (resumen), `guia/` (detalle), `ejemp
 
 Sigue los pasos en orden. Cada uno estrecha las opciones del siguiente.
 
-1. **Formato.** Lienzo y factor de escala (`guia/05-formatos-y-layouts.md`): web ×1, slide 1920×1080 ×2, redes 1080 ×2,25, A4 en pt. Multiplica la escala tipográfica y el espaciado por ese factor; no inventes tamaños.
+1. **Formato.** Lienzo y factor de escala (`guia/05-formatos-y-layouts.md`): web ×1 (en móvil, la escala móvil de `guia/03-tipografia.md`, que solo baja los titulares), slide 1920×1080 ×2, redes 1080 ×2,25, A4 en pt. Multiplica la escala tipográfica y el espaciado por ese factor; no inventes tamaños.
 2. **Registro.** Expresivo (web, landings, campañas, redes, email: bordes 2 px y sombras sólidas) o editorial (presentaciones, documentos, materiales de sesión: sin bordes ni sombras). Uno por pieza (`guia/06-elementos-graficos.md`).
 3. **Layout.** Por lo que tiene que hacer la pieza: portada oscura o clara, apertura, separador, contenido, mensaje, cita, persona, cifras. Una intención por pieza o pantalla.
 4. **Fondo.** Elígelo por su trabajo (tabla "Cuándo usar cada color" de `guia/02-color.md`): blanco para leer, gris sutil para agrupar, verde claro para la respuesta, verde oscuro para el peso, lima para cambiar de ritmo, rosa como excepción; en una secuencia, nunca dos oscuros seguidos. Respeta la proporción (blanco y verde oscuro dominan; lima ~8 %; rosa y amarillo, detalles).

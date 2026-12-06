@@ -84,7 +84,7 @@ def jer(bg,head,sub,body,call,foot,kick,callc,label):
 css2='''<style>.row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.j{position:relative;padding:40px;height:540px}
 .k{font-size:13px;font-weight:600;letter-spacing:var(--tracking-h6);line-height:var(--interlinea-h6)}
 .mk{letter-spacing:var(--tracking-acento);line-height:var(--interlinea-acento)}
-.tt{font-size:46px;letter-spacing:var(--tracking-h1);line-height:var(--interlinea-h1)}
+.tt{font-size:40px;letter-spacing:var(--tracking-h1);line-height:var(--interlinea-h1)}
 .lab{position:absolute;bottom:16px;right:20px;font-size:12px;opacity:.6;color:inherit}</style>'''
 b2=jer('#F4F6F5','var(--thc-verde-oscuro)','var(--thc-verde-oscuro)','var(--thc-negro)','','var(--thc-gris-oscuro)','var(--thc-gris-oscuro)','var(--thc-rosa)','')
 b2+=jer('#003133','#fff','#fff','#fff','','var(--thc-gris-medio)','var(--thc-gris-medio)','var(--thc-lima)','')
@@ -94,14 +94,14 @@ css2+='''<style>.leg{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:24px;f
 # Interletrado e interlineado: cada nivel escrito con sus valores, editorial y expresivo
 niveles=[
  # nombre, estilo de muestra, texto, tracking ed, lh ed, tracking ex, lh ex, nota
- ('Display','font-size:64px;font-weight:600','Del curso<br>al impacto','display','−0.03em','1.05','−0.045em','1.02','portadas; en web ≥ 64 px'),
- ('H1','font-size:48px;font-weight:600','Un ecosistema<br>de crecimiento','h1','−0.02em','1.1','−0.04em','1.05',''),
- ('H2','font-size:36px;font-weight:400','Lo que te llevas <b>a tu equipo</b>','h2','−0.02em','1.15','−0.04em','1.1','la expresión clave en 700'),
- ('H3','font-size:28px;font-weight:600','Sesiones en directo','h3','−0.01em','1.2','−0.03em','1.15',''),
- ('H6 · kicker','font-size:14px;font-weight:600;text-transform:uppercase','Programa · 12 semanas','h6','+0.06em','1.3','+0.06em','1.3','+0.08em si va a 12 px'),
- ('Body M','font-size:16px;font-weight:400;max-width:420px','Cada programa es parte de una hoja de ruta, conectado con el valor real que el alumno aporta a su empresa.','body-m','0','1.5','0','1.5','1.35 si el cuerpo va a 30–40 px'),
- ('Permanent Marker','font-size:24px;font-family:var(--fuente-acento);text-transform:uppercase','¿Y ahora qué?','acento','0','1.1','0','1.1','nunca negativo; hasta +0.02em'),
- ('Cifra','font-size:56px;font-weight:700;font-variant-numeric:tabular-nums','+1.200','cifra','−0.04em','1','−0.05em','1','números tabulares'),
+ ('Display','font-size:80px;font-weight:600','Más allá<br>del curso','display','−0.03em','1.05','−0.045em','1.02','80 px · titular de portada'),
+ ('H1','font-size:66px;font-weight:600','Aprende<br>haciendo','h1','−0.02em','1.1','−0.04em','1.05','66 px'),
+ ('H2','font-size:40px;font-weight:400','Lo que te llevas <b>a tu equipo</b>','h2','−0.02em','1.15','−0.04em','1.1','40 px · la expresión clave en 700'),
+ ('H3','font-size:32px;font-weight:600','Sesiones en directo','h3','−0.01em','1.2','−0.03em','1.15','32 px'),
+ ('H6 · kicker','font-size:16px;font-weight:600;text-transform:uppercase','Programa · 12 semanas','h6','+0.06em','1.3','+0.06em','1.3','16 px · +0.08em si va a 12 px'),
+ ('Body M','font-size:16px;font-weight:400;max-width:420px','Cada programa es parte de una hoja de ruta, conectado con el valor real que el alumno aporta a su empresa.','body-m','0','1.5','0','1.5','16 px · 1.35 si el cuerpo va a 30–40 px'),
+ ('Permanent Marker','font-size:24px;font-family:var(--fuente-acento);text-transform:uppercase','¿Y ahora qué?','acento','0','1.1','0','1.1','24 px · nunca negativo; hasta +0.02em'),
+ ('Cifra','font-size:56px;font-weight:700;font-variant-numeric:tabular-nums','+1.200','cifra','−0.04em','1','−0.05em','1','56 px · números tabulares'),
 ]
 filas=''
 for n,est,txt,tok,te,le,tx,lx,nota in niveles:
@@ -113,12 +113,30 @@ for n,est,txt,tok,te,le,tx,lx,nota in niveles:
 {muestra('m registro-expresivo')}<div class="v">{tx}<br><small>{lx}</small></div></div>'''
 tabla=f'''<div class="lamina-t" style="margin-top:56px">Interletrado e interlineado por nivel</div>
 <div class="cab"><span></span><span>Editorial · slides y documentos</span><span>tracking<br>interlínea</span><span>Expresivo · web y redes</span><span>tracking<br>interlínea</span></div>{filas}'''
-css2+='''<style>.cab,.fila{display:grid;grid-template-columns:200px 1fr 110px 1fr 110px;gap:24px;align-items:center}
+css2+='''<style>.cab,.fila{display:grid;grid-template-columns:190px 1fr 96px 1fr 96px;gap:24px;align-items:center}
 .cab{font-size:12px;font-weight:600;letter-spacing:var(--tracking-etiqueta-xs);text-transform:uppercase;color:var(--thc-gris-oscuro);padding:12px 0;border-bottom:2px solid var(--thc-verde-oscuro)}
 .fila{padding:18px 0;border-bottom:1px solid var(--thc-gris-claro)}
 .nv b{display:block;font-size:15px;color:var(--thc-verde-oscuro)}.nv span{font-size:13px;color:var(--thc-gris-oscuro);line-height:1.4}
 .m b{font-weight:700}.m{background:var(--thc-gris-sutil);padding:16px 20px}
 .v{font-size:15px;font-weight:600;color:var(--thc-verde-oscuro);font-variant-numeric:tabular-nums}.v small{font-size:15px;font-weight:400;color:var(--thc-gris-oscuro)}</style>'''
+escala=[
+ # nivel, estilo, web, movil, slide
+ ('Display','font-weight:600',80,44,160),('H1','font-weight:600',66,40,132),('H2','font-weight:400',40,32,80),
+ ('H3','font-weight:600',32,26,64),('H4','font-weight:600',24,22,48),('H5','font-weight:600',20,18,40),
+ ('H6','font-weight:600;text-transform:uppercase;letter-spacing:var(--tracking-h6)',16,14,32),
+ ('Body L','font-weight:400',18,18,36),('Body M','font-weight:400',16,16,32),('Body S','font-weight:400',14,14,28),('Body XS','font-weight:400',12,12,24),
+ ('Overline','font-family:var(--fuente-acento);text-transform:uppercase',18,18,36),
+]
+fe=''
+for n,est,w,mv,sl in escala:
+    fe+=f'''<div class="ef"><b>{n}</b><div class="em" style="{est};font-size:{w}px;color:var(--thc-verde-oscuro)">Aprende haciendo</div><span>{w}</span><span{' class="ig"' if mv==w else ''}>{mv}</span><span>{sl}</span></div>'''
+tabla+=f'''<div class="lamina-t" style="margin-top:56px">Escala · web en escritorio (Figma), móvil y slide</div>
+<div class="ec"><span></span><span>Muestra a tamaño web</span><span>Web</span><span>Móvil ≤ 760</span><span>Slide ×2</span></div>{fe}
+<div class="nota">En móvil solo bajan los titulares; cuerpo, botones y manuscrito se quedan igual. El interletrado y el interlineado de cada nivel no cambian con el tamaño. Botón L / M: 16 / 14 px en 700.</div>'''
+css2+='''<style>.ec,.ef{display:grid;grid-template-columns:120px 1fr 90px 110px 90px;gap:24px;align-items:center}
+.ec{font-size:12px;font-weight:600;letter-spacing:var(--tracking-etiqueta-xs);text-transform:uppercase;color:var(--thc-gris-oscuro);padding:12px 0;border-bottom:2px solid var(--thc-verde-oscuro)}
+.ef{padding:10px 0;border-bottom:1px solid var(--thc-gris-claro)}.ef b{font-size:15px;color:var(--thc-verde-oscuro)}
+.em{white-space:nowrap;overflow:hidden;line-height:1.15}.ef span{font-size:15px;font-weight:600;color:var(--thc-verde-oscuro);font-variant-numeric:tabular-nums}.ef span.ig{font-weight:400;color:var(--thc-gris-oscuro)}</style>'''
 open(f'{M}/ejemplos/fuente/jerarquia-tipografica.html','w').write(page('Jerarquía tipográfica',1440,css2,
  '<div class="lamina-t">Tipografía · jerarquía en los tres fondos principales</div><div class="lamina-h">Seis niveles, <b>dos fuentes</b>. El color de cada nivel cambia con el fondo; el tamaño, el peso, el interletrado y el interlineado no.</div><div class="row">'+b2+'</div>'+leg+tabla))
 

@@ -28,7 +28,7 @@
 .thc-boton {
   display: inline-flex; align-items: center; justify-content: center; gap: 12px;
   min-height: 48px; padding: 12px 20px;
-  font: 700 16px/1.25 var(--fuente-principal, "DM Sans", sans-serif);
+  font: 700 var(--texto-boton-m, 14px)/1.25 var(--fuente-principal, "DM Sans", sans-serif);
   text-decoration: none; white-space: nowrap; cursor: pointer;
   background: var(--thc-lima, #98DA01); color: var(--cw-tinta);
   border: var(--cw-borde); border-radius: 0; box-shadow: var(--cw-sombra);
@@ -38,9 +38,9 @@
 .thc-boton:hover .thc-flecha { transform: translate(2px, -2px); }
 .thc-boton:active { transform: translate(3px, 3px); box-shadow: none; }
 .thc-boton:focus-visible { box-shadow: 4px 4px 0 var(--cw-foco); }
-.thc-boton--compacto { min-height: 40px; padding: 8px 16px; font-size: 15px; box-shadow: 3px 3px 0 var(--cw-tinta); }
+.thc-boton--compacto { min-height: 40px; padding: 8px 16px; font-size: var(--texto-boton-m, 14px); box-shadow: 3px 3px 0 var(--cw-tinta); }
 .thc-boton--compacto:focus-visible { box-shadow: 3px 3px 0 var(--cw-foco); }
-.thc-boton--l { min-height: 56px; padding: 14px 24px; font-size: 18px; }
+.thc-boton--l { min-height: 56px; padding: 14px 24px; font-size: var(--texto-boton-l, 16px); }
 .thc-boton--oscuro { background: var(--cw-tinta); color: var(--thc-blanco, #fff); }
 .thc-boton--secundario { background: var(--thc-blanco, #fff); }
 .thc-boton--secundario:hover { background: var(--thc-verde-claro, #EAFFBF); }

@@ -13,7 +13,7 @@ Todos los elementos son del **registro expresivo** (`06-elementos-graficos.md`):
 | **Secundario** | Blanco con borde y sombra | Acciones de apoyo: descargar temario, ver más |
 | **Enlace** | Texto verde oscuro 600 subrayado (2 px, separación 4 px) | Acción terciaria o dentro de un texto |
 
-- Tamaños: **L** 56 px de alto, 18 px de texto (heros y cierres); **M** 48 px, 16 px (todo lo demás); **compacto** 40 px, 15 px y sombra de 3 px, solo dentro de otra pieza (campo con botón, cabecera).
+- Tamaños: **L** 56 px de alto, 16 px de texto (heros y cierres); **M** 48 px, 14 px (todo lo demás); **compacto** 40 px, 14 px y sombra de 3 px, solo dentro de otra pieza (campo con botón, cabecera).
 - Texto: verbo + objeto, corto ("Apúntate ya", "Ver programa"). Sin mayúsculas enteras ni Permanent Marker.
 - Estados: **hover** fondo verde claro en el secundario o la flecha se desplaza 2 px; **pulsado** se hunde 3 px y pierde la sombra; **foco de teclado** la sombra sólida pasa a rosa (sin contorno exterior); **deshabilitado** gris sutil, texto gris oscuro, borde gris claro y sin sombra.
 - Sobre verde oscuro (`.thc-sobre-oscuro` en el contenedor): el primario sigue siendo lima; borde y sombra pasan a blanco; el secundario queda transparente con texto blanco.

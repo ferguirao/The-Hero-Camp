@@ -8,18 +8,20 @@ Esta guía no depende del soporte: los mismos layouts sirven para una slide, un 
 
 Multiplica la escala base (`03-tipografia.md`) y el espaciado (`04-espaciado-y-reticula.md`) por el factor del formato.
 
-| Formato | Lienzo | Factor | Body | H1 | Margen |
+| Formato | Lienzo | Factor | Body | Titular de contenido (H2) / portada (H1–Display) | Margen |
 | --- | --- | --- | --- | --- | --- |
-| Web / email | fluido (email 600 px) | ×1 | 16–18 px | 48 px (hasta 80 en portada) | 20–64 px |
-| Slide | 1920 × 1080 (16:9) | ×2 | 32 px | 96 px | 120 / 96 px |
-| Post cuadrado | 1080 × 1080 | ×2,25 | 36 px | 108 px | 88 px |
-| Post vertical / carrusel | 1080 × 1350 (4:5) | ×2,25 | 36 px | 108 px | 88 px |
-| Story / reel | 1080 × 1920 (9:16) | ×2,25 | 36 px | 108 px | 88 px laterales, 250 px arriba y abajo libres |
-| Banner LinkedIn | 1584 × 396 | ×1,5 | — | 72 px | 64 px |
-| Documento A4 | 210 × 297 mm | — | 10,5 pt | 28 pt | 20 mm |
-| Miniatura vídeo | 1280 × 720 | ×1,5 | — | 72 px | 64 px |
+| Web / email, escritorio | fluido (email 600 px) | ×1 | 16–18 px | 40 / 66–80 px | 20–64 px |
+| Web, móvil (≤ 760 px) | 375–760 px | solo titulares (`03-tipografia.md`) | 16–18 px | 32 / 40–44 px | 20–24 px |
+| Slide | 1920 × 1080 (16:9) | ×2 | 32 px | 80 / 132–160 px | 120 / 96 px |
+| Post cuadrado | 1080 × 1080 | ×2,25 | 36 px | 90 / 148 px | 88 px |
+| Post vertical / carrusel | 1080 × 1350 (4:5) | ×2,25 | 36 px | 90 / 148 px | 88 px |
+| Story / reel | 1080 × 1920 (9:16) | ×2,25 | 36 px | 90 / 148 px | 88 px laterales, 250 px arriba y abajo libres |
+| Banner LinkedIn | 1584 × 396 | ×1,5 | — | 60 / 99 px | 64 px |
+| Documento A4 | 210 × 297 mm | — | 10,5 pt | 20 / 32 pt | 20 mm |
+| Miniatura vídeo | 1280 × 720 | ×1,5 | — | 60 / 99 px | 64 px |
 
 - En redes, el texto mínimo legible en móvil es ~32 px sobre lienzo de 1080.
+- En redes, el H1 ×2,25 (148 px) solo cabe en titulares de dos o tres palabras; con más texto, el titular va en H2 (90 px).
 - Un formato pequeño no es un formato grande encogido: quita elementos antes que reducir tamaños.
 
 ## Layouts
