@@ -24,7 +24,7 @@ El repo separa dos cosas:
 
 ## Usarlas en claude.ai
 
-1. Descarga los `.zip` de la carpeta [`dist/`](dist). Instala siempre `thc-estilos`: las demás dependen de ella. Si tenías `thc-marca`, bórrala: se ha retirado y su contenido está en `marca/` (valores) y en `thc-web` (componentes de página).
+1. Descarga los `.zip` de la [última release](../../releases/latest). Instala siempre `thc-estilos`: las demás dependen de ella. Si tenías `thc-marca`, bórrala: se ha retirado y su contenido está en `marca/` (valores) y en `thc-web` (componentes de página).
 2. En claude.ai, abre la configuración, ve a la sección de Skills y sube cada `.zip`.
 3. Pídele a Claude, por ejemplo: "Haz el carrusel de la formación que hicimos en [empresa]" o "Maqueta esta presentación con la marca de THC".
 
@@ -41,7 +41,7 @@ El repo separa dos cosas:
 Casi todo es Markdown y archivos normales, así que sirve fuera de Claude:
 
 - **Agentes que leen `AGENTS.md`** (Codex, Cursor, Gemini CLI, Copilot y otros) entienden el repo igual que Claude Code al abrirlo.
-- **Las skills siguen el formato abierto `SKILL.md` (Agent Skills)**, que leen muchas herramientas. Descomprime cada `.zip` de `dist/` en la carpeta de skills de tu herramienta (mira su documentación) y pon siempre `thc-estilos`: las demás la nombran. Su zip ya lleva dentro la carpeta `marca/`.
+- **Las skills siguen el formato abierto `SKILL.md` (Agent Skills)**, que leen muchas herramientas. Descomprime cada `.zip` de la release en la carpeta de skills de tu herramienta (mira su documentación) y pon siempre `thc-estilos`: las demás la nombran. Su zip ya lleva dentro la carpeta `marca/`.
 - **Lo propio de Claude** es solo la instalación: `.claude-plugin/` (plugins de Claude Code) y la subida de `.zip` en claude.ai. Fuera de ahí no hace falta.
 - **Un chat sin skills** (por ejemplo, un proyecto de ChatGPT o Gemini): sube como conocimiento `marca/DESIGN.md`, `marca/tokens/tokens.css` y la lámina de `marca/ejemplos/` que toque, y pide que los siga.
 - `thc-presentaciones` lleva dentro el tema de Slidev: para maquetar slides hacen falta Node y `npm install` en la carpeta de la charla.
@@ -67,9 +67,11 @@ plugins/
       thc-web/
       thc-presentaciones/         tema/ (Slidev), plantilla-charla/, guia/, referencia/
 evals/                            casos de prueba y rúbrica para medir lo que generan las skills (no va en los .zip)
-dist/                             un .zip por skill, para claude.ai (generado)
+dist/                             un .zip por skill, para claude.ai (generado, no se versiona: va a Releases)
 empaquetar.sh                     sincroniza las plantillas con marca/ y regenera dist/
 scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentro de las plantillas y del tema de Slidev (--check para comprobar)
+scripts/comprobar-hex.py        falla si una skill lleva colores hex propios (lo usa el CI)
+.github/workflows/               ci.yml (comprobaciones en cada PR) y release.yml (publica los .zip al empujar una etiqueta vX.Y.Z)
 ```
 
 ## Añadir una skill
@@ -88,6 +90,6 @@ scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentr
 3. Nombres en minúsculas y con guiones, empezando por `thc-`.
 4. Si usa la marca, di en el `SKILL.md` que use `thc-estilos` y toma colores, fuentes, logos e ilustraciones de `marca/`. No los copies: en el `SKILL.md`, ningún hex ni tamaño propio. Si lleva una plantilla HTML, pon bloques `/* >>> marca:tokens/tokens.css */ … /* <<< marca */` (o `<!-- >>> marca:logos/svg/… --> … <!-- <<< marca -->`) y deja que `scripts/sincronizar-plantillas.py` los rellene.
 5. Añade al menos un caso en `evals/casos/` con un encargo real de esa skill (ver [`evals/README.md`](evals/README.md)).
-6. Ejecuta `./empaquetar.sh` para regenerar los `.zip`, sube la versión en el `plugin.json` del plugin y haz commit con `dist/` incluido.
+6. Ejecuta `./empaquetar.sh` para regenerar los `.zip`, sube la versión en el `plugin.json` del plugin y abre el PR: el CI lo comprueba y genera los `.zip`. Cuando Fer fusione, la release se publica con la etiqueta `vX.Y.Z`.
 
 Quien ya tenga las skills en claude.ai tiene que volver a subir el `.zip` de la que haya cambiado.

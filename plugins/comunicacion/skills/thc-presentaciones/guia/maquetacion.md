@@ -52,7 +52,7 @@ Portada y separador, 1 frase. Mensaje, 1 idea. Tarjetas, 3 a 6 de 1 a 2 líneas.
 
 ## Marca
 
-- Colores: lima `#98DA01`, verde oscuro `#003133`, verde claro `#EAFFBF`, acentos rosa `#E83B83` y amarillo `#FFDA23`, neutros. El rosa solo para marcas de "no" o interrogación.
+- Colores: los del tema (`var(--thc-…)`, valores en `marca/tokens/tokens.css`): lima, verde oscuro, verde claro, acentos rosa y amarillo, neutros. El rosa solo para marcas de "no" o interrogación.
 - Tipografía: DM Sans para todo, también kickers y fuentes (DM Mono no es de marca); Permanent Marker solo en callouts, citas, preguntas, "Hands on" y kicker de portada (máx. 20 % de la slide).
 - Garabatos: ya existen (`marca/ilustraciones`, índice en `indice.json`). Qué poner y dónde lo decide `garabatos.md`; en los layouts es la prop `garabato`. No inventes ilustraciones nuevas.
 - El logo se pone como símbolo en una esquina; nunca recolorear fuera de lima, verde oscuro o blanco.

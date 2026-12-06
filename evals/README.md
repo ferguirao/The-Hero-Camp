@@ -21,7 +21,7 @@ Esta carpeta no viaja en los `.zip` ni en los plugins: es para quien mantiene el
 
 ## Cómo se pasa un caso
 
-1. **Sesión limpia.** Una conversación nueva, sin memoria ni contexto del repo, con las skills instaladas como las tendrá cualquiera de THC (los `.zip` de `dist/` en claude.ai, o los plugins en Claude Code). Apunta el modelo.
+1. **Sesión limpia.** Una conversación nueva, sin memoria ni contexto del repo, con las skills instaladas como las tendrá cualquiera de THC (los `.zip` de la release en claude.ai, o los plugins en Claude Code). Apunta el modelo.
 2. **Pega el encargo tal cual** (bloque "Encargo" del caso) y adjunta solo el material que el caso dice que se entrega. No añadas pistas, no corrijas a mitad: lo que se mide es la primera entrega.
 3. **Renderiza** la pieza a imagen: web a 1280 px y a 390 px de ancho, página completa; slides a PNG de 1920 × 1080 en hojas de contacto de seis; carrusel a PNG de 1080 × 1350.
 4. **Juzga con la rúbrica** mirando las imágenes, no el código. Quien juzga no sabe qué versión de la skill hizo cada pieza: si comparas dos versiones, baraja las carpetas antes.
