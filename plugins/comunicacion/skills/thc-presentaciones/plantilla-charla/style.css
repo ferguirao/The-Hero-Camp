@@ -1,0 +1,8 @@
+/* Estilos de esta charla. Primero los patrones de la charla de referencia; debajo, lo propio de esta charla.
+   Ningún hex suelto: usa las variables --thc-* del tema. */
+@import './patrones-charla.css';
+
+/* Cinco preguntas finales (referencia, slide 86) */
+.preguntas-finales ol { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; gap: 0.6rem; }
+.preguntas-finales li { display: flex; align-items: center; gap: 0.9rem; background: var(--thc-gris-sutil); border-radius: 14px; padding: 0.65rem 1rem; font-size: 1rem; color: var(--thc-negro); }
+.preguntas-finales .num { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--thc-verde-oscuro); color: var(--thc-lima); display: grid; place-items: center; font-weight: 700; font-size: 0.9rem; }

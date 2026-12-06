@@ -20,7 +20,7 @@ El repo separa dos cosas:
 | `marca` | `thc-estilos` | Cómo aplicar la guía de estilos a cualquier pieza, sea cual sea el formato. Lleva dentro la carpeta `marca/` completa. |
 | `comunicacion` | `thc-carrusel-caso` | Carrusel de LinkedIn/Instagram y texto del post contando una formación in-company. Incluye plantilla HTML. |
 | `comunicacion` | `thc-web` | Webs, landings, campañas y emails con la estructura y los componentes de la web real. Incluye una página de ejemplo con todos los componentes y capturas de la web real (inicio, curso, empresas, blog y más) como referencia. |
-| `comunicacion` | `thc-presentaciones` | Presentaciones de formación 16:9, fichas de ejercicio, documentos y otras piezas con la marca. Incluye plantilla HTML. |
+| `comunicacion` | `thc-presentaciones` | Presentaciones de formación y charlas 16:9 en Slidev, fichas de ejercicio, documentos y otras piezas con la marca. Lleva dentro el tema de Slidev, una plantilla de charla, guías de maquetación y la charla de referencia («producto de productos») con sus 88 slides. |
 
 ## Usarlas en claude.ai
 
@@ -44,7 +44,7 @@ Casi todo es Markdown y archivos normales, así que sirve fuera de Claude:
 - **Las skills siguen el formato abierto `SKILL.md` (Agent Skills)**, que leen muchas herramientas. Descomprime cada `.zip` de `dist/` en la carpeta de skills de tu herramienta (mira su documentación) y pon siempre `thc-estilos`: las demás la nombran. Su zip ya lleva dentro la carpeta `marca/`.
 - **Lo propio de Claude** es solo la instalación: `.claude-plugin/` (plugins de Claude Code) y la subida de `.zip` en claude.ai. Fuera de ahí no hace falta.
 - **Un chat sin skills** (por ejemplo, un proyecto de ChatGPT o Gemini): sube como conocimiento `marca/DESIGN.md`, `marca/tokens/tokens.css` y la lámina de `marca/ejemplos/` que toque, y pide que los siga.
-- `thc-presentaciones` depende del tema Slidev de `ferguirao/Course-Builder`: la herramienta necesita ese repo para maquetar slides.
+- `thc-presentaciones` lleva dentro el tema de Slidev: para maquetar slides hacen falta Node y `npm install` en la carpeta de la charla.
 
 ## Estructura
 
@@ -65,10 +65,10 @@ plugins/
     skills/
       thc-carrusel-caso/          una carpeta por skill: SKILL.md y plantillas/
       thc-web/
-      thc-presentaciones/         usa el tema Slidev de ferguirao/Course-Builder
+      thc-presentaciones/         tema/ (Slidev), plantilla-charla/, guia/, referencia/
 dist/                             un .zip por skill, para claude.ai (generado)
 empaquetar.sh                     sincroniza las plantillas con marca/ y regenera dist/
-scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentro de las plantillas (--check para comprobar)
+scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentro de las plantillas y del tema de Slidev (--check para comprobar)
 ```
 
 ## Añadir una skill

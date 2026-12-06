@@ -1,0 +1,28 @@
+{
+  "name": "slidev-theme-thc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tema de Slidev de The Hero Camp. Viene con la skill thc-presentaciones; la marca manda (marca/DESIGN.md).",
+  "keywords": [
+    "slidev-theme",
+    "slidev"
+  ],
+  "engines": {
+    "slidev": ">=0.48.0"
+  },
+  "slidev": {
+    "defaults": {
+      "fonts": {
+        "sans": "DM Sans",
+        "mono": "DM Sans",
+        "serif": "Permanent Marker",
+        "provider": "none",
+        "local": "DM Sans,Permanent Marker"
+      },
+      "aspectRatio": "16/9",
+      "canvasWidth": 980,
+      "transition": "fade",
+      "colorSchema": "light"
+    }
+  }
+}

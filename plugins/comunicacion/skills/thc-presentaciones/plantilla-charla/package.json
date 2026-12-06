@@ -1,0 +1,17 @@
+{
+  "name": "charla-thc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev slides.md",
+    "exportar": "slidev export slides.md --output exportacion",
+    "png": "slidev export slides.md --format png --output exportacion-png",
+    "build": "slidev build slides.md --base ./"
+  },
+  "devDependencies": {
+    "@slidev/cli": "53.0.0",
+    "@slidev/theme-default": "0.25.0",
+    "playwright-chromium": "1.63.0",
+    "slidev-theme-thc": "file:./tema"
+  }
+}
