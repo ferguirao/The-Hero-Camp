@@ -1,6 +1,6 @@
 # 2. Color
 
-> Fuente: Figma, sección "03. Color" (`referencias/03-*`). Tokens en `tokens/tokens.css` y `tokens/tokens.json`.
+> Tokens en `tokens/tokens.css` y `tokens/tokens.json`. Referencias visuales: `referencias/03-*`.
 
 Partimos del verde lima de siempre, pero más cómodo, más legible y más flexible; lo acompañan colores más cálidos y contemporáneos que aportan solidez. Los acentos dan el contraste y el dinamismo.
 

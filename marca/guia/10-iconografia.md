@@ -1,6 +1,6 @@
 # 10. Iconografía
 
-> Fuente: Figma, sección "06. Iconografía" (`referencias/06-*`), con la librería cambiada por decisión de Fer (6 dic 2026): el Figma usa Material Symbols, que se ve ya en todas partes. Se mantiene lo que el Figma pide (outlined, trazo fino, solo para función) con **Phosphor**.
+> Librería: Phosphor Icons (MIT), peso light, en `iconos/`. Referencias de uso: `referencias/06-*`.
 > Láminas: `ejemplos/iconografia.png` (uso) e `iconos/_hoja.png` (subconjunto de marca).
 
 Los iconos aportan la estructura y el rigor que se espera de expertos en producto digital. Como DM Sans, garantizan una ejecución limpia, y son el lienzo sobre el que destacan los garabatos: **los iconos aseguran que el sistema funcione; los garabatos, que la marca emocione.**
