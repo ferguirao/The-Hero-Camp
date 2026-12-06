@@ -1,6 +1,6 @@
 # 1. Concepto
 
-> Fuente: Figma del rebranding, sección "01. Concepto" (`referencias/01-*`).
+> Referencias visuales: `referencias/01-*`.
 
 ## Mismo ADN, nueva energía
 

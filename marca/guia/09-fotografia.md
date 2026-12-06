@@ -1,6 +1,6 @@
 # 9. Fotografía
 
-> Fuente: Figma, sección "05. Fotografía" (`referencias/05-*`). El Figma define los tres estilos y apunta "fotos a color, fotos B/N, overlay verde oscuro para fondos"; "Uso y estilo" y "No usar" estaban marcados TBD. Lo demás (tratamientos con valores, encuadre, layouts y medidas por formato) se ha completado con la web, las slides de Course-Builder y los ejemplos del Figma, y está decidido (`decisiones.md`, puntos 10 y 21–26).
+> Referencias visuales: `referencias/05-*`. Fotos de ejemplo en `fotografia/`.
 
 Capturamos la verdad del proceso y el factor humano que impulsa cada decisión de producto.
 

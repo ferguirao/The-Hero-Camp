@@ -1,6 +1,6 @@
 # 5. Formatos y layouts
 
-> Los layouts salen de los ejemplos del Figma (`referencias/07-ejemplo-*`). Los tamaños por formato no están en el Figma; están decididos así: la escala del Figma multiplicada por un factor por formato (`decisiones.md`).
+> Ejemplos de cada layout: `referencias/07-ejemplo-*`.
 
 Esta guía no depende del soporte: los mismos layouts sirven para una slide, un post, una cabecera web o la portada de un PDF. Cambia el lienzo; la lógica es la misma.
 

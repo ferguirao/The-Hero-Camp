@@ -1,6 +1,6 @@
 # 8. Ilustraciones y garabatos
 
-> Fuente: Figma, sección "04. Recursos visuales" (`referencias/04-*`). Librería en `ilustraciones/`, extraída del Figma en Course-Builder (`compartido/marca/ilustraciones`).
+> Librería en `ilustraciones/`, con `indice.json`. Referencias visuales: `referencias/04-*` y `referencias/08-*`.
 
 Reflejamos el rastro del pensamiento creativo y la impronta humana que transforma la estrategia en impacto real. Los garabatos son la parte "manos manchadas" de la marca: **acompañan o señalan; nunca dominan**.
 

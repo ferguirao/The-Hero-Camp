@@ -1,6 +1,6 @@
 # 3. Tipografía
 
-> Fuente: Figma, sección "02. Tipografía" (`referencias/02-*`). Archivos en `fuentes/`.
+> Archivos en `fuentes/`. Referencias visuales: `referencias/02-*`.
 
 La combinación busca aportar criterio, reforzar la profesionalidad y equilibrar lo técnico con lo humano.
 

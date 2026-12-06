@@ -1,10 +1,8 @@
 # The Hero Camp · DESIGN.md
 
-Punto de entrada de la marca de The Hero Camp. Sirve para cualquier pieza (web, slide, post, documento, email, vídeo). Si vas a crear algo con la marca, lee esta página entera; baja a `guia/` cuando necesites el detalle.
+Esta es la guía de la marca de The Hero Camp y el punto de partida para crear cualquier pieza con ella: web, slide, post, documento, email o vídeo. Lee esta página entera y baja a `guia/` cuando necesites el detalle.
 
-**Antes de crear nada, mira las láminas de [`ejemplos/`](ejemplos/README.md)**: combinaciones por fondo, jerarquía tipográfica, sí y no, y una secuencia completa. Allí también está qué página del Figma mirar para cada tipo de pieza.
-
-Fuente de verdad: el Figma del rebranding "THC - Website" (copias en `referencias/`). Lo que el Figma no resuelve lo decide esta guía, y está cerrado: `guia/decisiones.md`.
+**Antes de crear nada, mira las láminas de [`ejemplos/`](ejemplos/README.md)**: combinaciones por fondo, jerarquía tipográfica, fotografía, iconos, ilustraciones, logo, elementos web, sí y no, y una secuencia completa. Los valores exactos están en `tokens/` y los archivos en `logos/`, `ilustraciones/`, `iconos/`, `fuentes/` y `fotografia/`.
 
 ## Esencia
 
@@ -30,7 +28,7 @@ Proporción: blanco ≈ verde oscuro (30 % cada uno) > verde claro (23 %) > lima
 
 - **DM Sans** para todo. Pesos 400, 600 y 700.
 - **Permanent Marker** solo para acentos y siempre en MAYÚSCULAS: ≤ 30 caracteres, ≤ 20 % de la superficie, una vez por bloque, siempre recto (ningún texto se gira).
-- Escala del Figma, web en escritorio (×2 en slides 1920, ×2,25 en redes 1080): Display 80/600 (portadas) · H1 66/600 · H2 40/400 · H3 32/600 · H4 24/600 · H5 20/600 · H6 16/600 mayúsculas · Body 18/16/14/12 · Botón 16/14 en 700 · Overline 18. En móvil (≤ 760 px) solo bajan los titulares: Display 44 · H1 40 · H2 32 · H3 26 · H4 22 · H5 18 · H6 14.
+- Escala, web en escritorio (×2 en slides 1920, ×2,25 en redes 1080): Display 80/600 (portadas) · H1 66/600 · H2 40/400 · H3 32/600 · H4 24/600 · H5 20/600 · H6 16/600 mayúsculas · Body 18/16/14/12 · Botón 16/14 en 700 · Overline 18. En móvil (≤ 760 px) solo bajan los titulares: Display 44 · H1 40 · H2 32 · H3 26 · H4 22 · H5 18 · H6 14.
 - Titulares en minúscula normal, una expresión destacada.
 - Interletrado e interlineado por nivel (en em y sin unidad, valen en cualquier formato). Editorial (slides, documentos) / expresivo (web, redes): H1 −0.02em·1.1 / −0.04em·1.05 · H2 −0.02em·1.15 / −0.04em·1.1 · H3 −0.01em·1.2 / −0.03em·1.15 · display de portada −0.03em·1.05 / −0.045em·1.02. En los dos: cuerpo a 0 con 1.5 (1.35 si va a 30–40 px en slides o redes), etiquetas en mayúsculas +0.06em (+0.08em a 12 px), Permanent Marker a 0 (nunca negativo) con 1.1, cifras grandes con interlineado 1.
 → [guia/03-tipografia.md](guia/03-tipografia.md)

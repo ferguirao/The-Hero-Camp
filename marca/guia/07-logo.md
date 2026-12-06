@@ -1,6 +1,6 @@
 # 7. Logo
 
-> Fuente: Figma "THC - Website", págs. 7-27 (logo y portadas de prueba) y todas las portadas donde aparece (`referencias/07-logo-*.jpg`). Archivos en `logos/`. Lámina: `ejemplos/logo.png`.
+> Archivos en `logos/`. Lámina: `ejemplos/logo.png`. Ejemplos de uso: `referencias/07-logo-*.jpg`.
 
 ![Versiones, color por fondo, zona libre, tamaños y usos incorrectos](../ejemplos/logo.png)
 
