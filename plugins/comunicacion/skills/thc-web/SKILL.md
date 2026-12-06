@@ -9,6 +9,27 @@ description: Cómo maquetar webs, landings, campañas (Black Friday, lanzamiento
 
 `plantillas/pagina.html` es una landing completa hecha solo con los tokens y las clases `thc-*` de la marca. **Parte siempre de ella**: lleva dentro una copia de `tokens.css` y `componentes-web.css` (no la edites; se regenera con `scripts/sincronizar-plantillas.py`). Para una página nueva, copia la plantilla, cambia el contenido y, si necesitas maquetación nueva, usa las variables de la marca (`--thc-*`, `--fondo`, `--titular`, `--texto`, `--espacio-*`…), nunca hex sueltos.
 
+## Antes de maquetar: elige una referencia
+
+La plantilla da el código; el listón de calidad lo dan las capturas de la web real en `referencias/` (fichas en `referencias/README.md`).
+
+1. **Elige la página de referencia** más parecida a lo que te piden: `inicio` (marca u oferta con varios productos), `curso` (ficha de un programa, producto o servicio), `empresas` (oferta B2B o a medida), `blog` (portada de contenidos). Para equipo o una persona, evento, recurso o artículo, mira "Otras páginas" en las fichas.
+2. **Ábrela entera** (`referencias/paginas/<pagina>-escritorio.jpg`) y los recortes de las secciones que vayas a usar (`referencias/secciones/`). Copia su secuencia de secciones y el recurso visual de cada una; adapta el contenido, no inventes otra composición.
+3. **Pide el material** que esa referencia necesita (fotos, retratos, logos, cifras, casos). Lo que falte se resuelve con otro recurso de las fichas (ver "Sin foto"), nunca con un dato inventado.
+4. **Al terminar, compara** tu página renderizada con la referencia, en escritorio y en móvil.
+
+## Cada sección, su recurso visual
+
+En la web ninguna sección es solo texto, y dos seguidas no repiten recurso. Los recursos son los de las fichas: muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. Cada sección abre con manuscrito y un titular con una expresión destacada.
+
+## Sin foto
+
+Que haya foto depende de lo que pida la pieza, no de la plantilla. Si la referencia lleva foto y no hay ninguna, cambia el recurso por otro de las fichas que no la necesite:
+
+- **Hero:** el centrado de `curso` (chips, titular, botones y, si hay, una fila de caras) o el de `blog` (titular centrado con la expresión en caja lima). No dejes el hueco de la columna derecha.
+- **Resto de secciones:** pasos numerados, cifras, pestañas con cita, acordeón, chips o tarjetas sin foto.
+- **Ilustraciones de línea** (sol, ovillo, collar, persona en la caja) solo donde dice `guia/08-ilustraciones.md`: portadas, separadores y cierres, grandes, sueltas y sangrando o como marca de agua. Nunca dentro de una caja con borde y sombra como si fueran la foto del hero.
+
 ## Registro
 
 Web, landings, campañas y emails van en el **registro expresivo** de la marca: bordes de 2 px verde oscuro, sombras sólidas desplazadas, esquinas rectas. Nada de sombras difuminadas, degradados ni efectos.
@@ -70,11 +91,16 @@ Una columna de 600 px y lo que dice "Emails" en `guia/11-elementos-web.md`: mism
 - Badges de ahorro, cajitas encadenadas con flechas, botones redondeados o sin borde.
 - Grises o verdes "parecidos" a los de la marca, pesos 900 o tracking muy apretado.
 - Pegatinas, etiquetas o manuscritos girados: en THC ningún texto se gira.
+- Una ilustración de línea (el sol) dentro de una caja verde claro con borde y sombra, ocupando el hueco de la foto del hero (`landing-ilustracion-en-caja.png`).
+- Secciones de solo texto, una detrás de otra, sin el recurso visual de la referencia.
 
 ## Comprobación
 
 Pasa la lista de `DESIGN.md` y además:
 
+- [ ] Sigue una página de `referencias/` y se parece a ella al compararlas renderizadas.
+- [ ] Cada sección tiene su recurso visual y no repite el de la anterior; ninguna es solo texto.
+- [ ] Ninguna ilustración de línea metida en una caja como imagen del hero.
 - [ ] Un solo primario lima por vista (más Contacto en la cabecera).
 - [ ] Foco visible sin contorno exterior (lo dan los componentes de la marca).
 - [ ] Ningún hex fuera de los tokens en el CSS de la página.

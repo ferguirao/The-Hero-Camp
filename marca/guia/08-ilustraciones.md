@@ -43,6 +43,7 @@ Dibujos grandes de trazo continuo, en un solo color, que ocupan media pieza. Son
 
 - **Una por pieza y nunca junto a un garabato grande.** Si hay ilustración de línea, el resto de la pieza es título, kicker y logo.
 - **Solo en portadas, separadores y cierres.** Nunca en una pieza de contenido, con datos, foto o diagrama.
+- **Nunca enmarcada.** Va suelta sobre el fondo, sangrando por el borde o como marca de agua. No se mete en una caja con borde y sombra ni ocupa el hueco de una foto (por ejemplo, la columna derecha de un hero web): sin foto, el hero cambia de composición (`thc-web`, "Sin foto").
 - **Tamaño:** grande (25–45 % del ancho) y en la mitad opuesta al título; puede sangrar por el borde (ovillo, collar, sol como marca de agua). El rizo con flecha es la excepción: pequeño, señalando el título.
 - **En una serie,** la misma ilustración puede repetirse en la portada y el cierre; en los separadores, alterna ovillo y collar (o un garabato grande).
 - **Sin giro, sin deformar, sin cambiar el grosor del trazo.** Escala proporcional.

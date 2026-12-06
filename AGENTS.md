@@ -15,6 +15,7 @@ Este repositorio es la **fuente de verdad de la marca de The Hero Camp** y el hu
 | Bloques `>>> marca: … <<< marca` de `plugins/*/skills/*/plantillas/*.html` | `marca/` | `python3 scripts/sincronizar-plantillas.py` |
 | `marca/ejemplos/*.png`, `marca/ilustraciones/_hoja-linea.png`, `marca/iconos/_hoja.png` | `marca/ejemplos/fuente/*.html` | scripts de `marca/ejemplos/fuente/` (ver `marca/ejemplos/README.md`) |
 | `marca/referencia/THC-Referencia-Marca.pdf` | tokens, logos, ilustraciones y láminas | `python3 -I marca/referencia/fuente/generar.py` |
+| `plugins/comunicacion/skills/thc-web/referencias/{paginas,secciones}/*.jpg` | La web (`the-hero-camp-website`) compilada y servida | `python3 -I scripts/capturar-referencias-web.py URL RUTA-A-LA-WEB` |
 | `dist/*.zip` | `marca/` y `plugins/*/skills/*` | `./empaquetar.sh` (también sincroniza las plantillas) |
 
 Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf`.
