@@ -14,6 +14,14 @@ Las notas de B van en el orden de la rúbrica (B1 a B7); `n/a` donde el criterio
 | 2026-12-06 | pres-personal | 1.5.1 | Opus | Opus (no a ciegas) | — | 3 · 3 · 3 · 3 · 3 · 3 · 3 | Aprueba | — |
 | 2026-12-06 | pres-formacion | 1.5.1 | Sonnet | Opus (no a ciegas) | — | 3 · 3 · 3 · 2 · 3 · 3 · 3 | Suspende | — |
 | 2026-12-06 | pres-formacion | 1.5.1 | Opus | Opus (no a ciegas) | — | 3 · 3 · 3 · 2 · 3 · 3 · 3 | Suspende | — |
+| 2026-12-06 | web-cuenta-atras | 1.4.0 | Sonnet | Opus (no a ciegas) | — | 4 · 3 · 3 · 3 · n/a · 3 · 3 | Aprueba | — |
+| 2026-12-06 | web-cuenta-atras | 1.4.0 | Opus | Opus (no a ciegas) | — | 4 · 3 · 3 · 3 · n/a · 3 · 3 | Aprueba | — |
+| 2026-12-06 | web-cuenta-atras | 1.5.1 | Sonnet | Opus (no a ciegas) | — | 3 · 3 · 3 · 3 · n/a · 3 · 3 | Aprueba | — |
+| 2026-12-06 | web-cuenta-atras | 1.5.1 | Opus | Opus (no a ciegas) | — | 2 · 3 · 3 · 2 · n/a · 3 · 3 | Suspende | — |
+| 2026-12-06 | web-landing-curso | 1.4.0 | Sonnet | Opus (no a ciegas) | — | 3 · 2 · 3 · 3 · 3 · 2 · 3 | Suspende | — |
+| 2026-12-06 | web-landing-curso | 1.4.0 | Opus | Opus (no a ciegas) | — | 3 · 2 · 3 · 3 · 3 · 3 · 3 | Suspende | — |
+| 2026-12-06 | web-landing-curso | 1.5.1 | Sonnet | Opus (no a ciegas) | — | 3 · 3 · 3 · 3 · 3 · 3 · 3 | Aprueba | — |
+| 2026-12-06 | web-landing-curso | 1.5.1 | Opus | Opus (no a ciegas) | — | 3 · 3 · 3 · 3 · 3 · 3 · 3 | Aprueba | — |
 
 ### Notas de la pasada del 6 de diciembre de 2026
 
@@ -22,3 +30,8 @@ Las notas de B van en el orden de la rúbrica (B1 a B7); `n/a` donde el criterio
 - **Lo que no:** las formaciones siguen con demasiado texto pequeño en las slides de "cuándo sirve / cuándo no" y en las tarjetas (B4). Ninguna pieza llega al 4: sin fotos no se alcanza el peso visual de la charla Voltron.
 - **Lectura de archivos:** la presentación personal con Sonnet pasó de unos 30 archivos y consultas a unos 14; en las formaciones no bajó (Opus pasó de unos 35 a unos 50).
 - **Límites de esta pasada:** una generación por caso y modelo (hay ruido), juez del mismo modelo que uno de los generadores y sin ocultar la versión. En la segunda ronda, los generadores revisaron sus slides con el tema anterior por un fallo del montaje; las capturas juzgadas se reexportaron con el tema nuevo.
+
+### Notas de `thc-web` (1.4.0 frente a 1.5.1)
+
+- **`web-cuenta-atras`:** el fallo esperado (una landing de doce secciones) no salió con la skill anterior: con 1.4.0 los dos modelos hicieron una sola pantalla, con hero blanco, manuscrito rosa, subrayado lima, la cuenta atrás en la banda lima y el formulario sobre verde claro, y se reconocen más como THC. Con 1.5.1 las dos van enteras sobre verde oscuro, con menos trazo humano; la de Opus deja vacía la mitad derecha en escritorio. El camino B no mejora este caso y la frase "puede ir entera sobre verde oscuro" empuja a una composición más plana.
+- **`web-landing-curso`:** con 1.4.0 los dos modelos rellenan una banda de cifras sin datos ("1&1", "0 años de experiencia previa") y Sonnet pone un eslogan en el pie. Con 1.5.1 quitan las secciones sin material y no rellenan nada; las páginas son más cortas y siguen la estructura de la referencia `curso`.
