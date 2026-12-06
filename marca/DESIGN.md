@@ -47,7 +47,7 @@ Dos registros que no se mezclan: **expresivo** (web, redes: bordes 2 px verde os
 - **Logo** en `logos/` (apilado, horizontal, símbolo arriba, símbolo). Verde oscuro sobre claro, lima o blanco sobre oscuro. Nunca como texto. → [guia/07-logo.md](guia/07-logo.md)
 - **Garabatos** en `ilustraciones/` (93 + 12 de confeti, un color, `indice.json` para elegir por significado). Uno por pieza, en una esquina, que acompañe. → [guia/08-ilustraciones.md](guia/08-ilustraciones.md)
 - **Fotos**: documental, retratos con actitud, bodegones. Reales antes que stock. Seis patrones de composición (a sangre con velo verde oscuro, al lado del texto, retrato B/N con marco, bodegón intervenido, en tarjeta, retrato en círculo); una foto protagonista por pieza y el texto nunca encima sin velo. → [guia/09-fotografia.md](guia/09-fotografia.md), lámina `ejemplos/imagenes-en-composicion.png`
-- **Iconos**: Material Symbols outlined, peso 300. Función, no emoción. → [guia/10-iconografia.md](guia/10-iconografia.md)
+- **Iconos**: Phosphor, peso light (regular por debajo de 24 px), en el color del texto que acompañan. Subconjunto de 80 en `iconos/`. Función, no emoción: si hace falta emoción, es un garabato. → [guia/10-iconografia.md](guia/10-iconografia.md), lámina `ejemplos/iconografia.png`
 
 ## Elementos web
 
@@ -61,7 +61,7 @@ Botones (primario lima, uno por vista; oscuro; secundario; enlace), formularios 
 - [ ] Una idea por pieza o pantalla, mucho blanco, todo alineado a la retícula.
 - [ ] Logo desde `logos/`, con su zona libre y en el color que toca.
 - [ ] Como mucho un garabato por pieza, elegido por significado y sin tapar texto.
-- [ ] Fotos reales y con permiso; iconos solo Material outlined 300.
+- [ ] Fotos reales y con permiso; iconos solo Phosphor light, sueltos y en el color del texto.
 - [ ] Un solo registro (expresivo o editorial).
 - [ ] Comparada con la lámina o la referencia del Figma que le toca (`ejemplos/README.md`).
 
@@ -76,6 +76,7 @@ marca/
   logos/svg|png             todas las versiones del logo
   fuentes/web|escritorio    DM Sans y Permanent Marker (woff2 y ttf) con sus licencias
   ilustraciones/            librería de garabatos con indice.json
+  iconos/light|regular      subconjunto de iconos Phosphor con indice.json y licencia MIT
   fotografia/               fotos de ejemplo para los patrones de imagen
   ejemplos/                 láminas hechas con los tokens (qué va con qué) y su fuente
   referencias/              páginas del Figma del rebranding
@@ -91,6 +92,7 @@ marca/
 | `logos/svg/simbolo-*` | Web, `src/components/BrandMark.astro` |
 | `logos/png/` | Course-Builder, `compartido/marca/logo/` |
 | `ilustraciones/` | Course-Builder, `compartido/marca/ilustraciones/` (extraídas del Figma "Recursos visuales") |
+| `iconos/` | Phosphor Icons 2.1 (`@phosphor-icons/core`, MIT), renombrados en español |
 | `fuentes/web/` | Web, `public/assets/*.woff2` |
 | `fuentes/escritorio/` y licencias | Repositorio de Google Fonts |
 | `referencias/` | PDF "THC - Website" exportado del Figma |

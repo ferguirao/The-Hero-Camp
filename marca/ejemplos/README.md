@@ -22,7 +22,7 @@ Dos tipos de imagen, para mirar antes de crear cualquier pieza:
 | El estilo de foto | `referencias/05-foto-documental.jpg`, `05-foto-retratos.jpg`, `05-foto-bodegones.jpg`, `05-foto-ejemplos.jpg` |
 | Cómo meter una foto en una pieza (velo, al lado, retrato con marco, bodegón, tarjeta, círculo) y qué no hacer | `ejemplos/imagenes-en-composicion.png`, `referencias/07-ejemplo-separador-foto.jpg`, `07-ejemplo-ponente.jpg` |
 | Botones, formularios, cabecera, pestañas, tarjetas, acordeón, avisos | `ejemplos/elementos-web.png` |
-| Los iconos | `referencias/06-iconos-uso.jpg` |
+| Qué icono usar, a qué tamaño y color, y cuándo es un garabato | `ejemplos/iconografia.png`, `iconos/_hoja.png` (el Figma, `referencias/06-iconos-uso.jpg`, enseña Material: toma de él el uso, no la librería) |
 | El concepto | `referencias/01-concepto-mismo-adn.jpg`, `01-concepto-bases.jpg`, `01-concepto-posicionamiento.jpg` |
 
 > Ojo con los ejemplos del Figma: algunos usan un lila y un rosa muy claro que no están en la paleta (`guia/decisiones-abiertas.md`, punto 14). Toma de ellos la composición, no esos colores.
@@ -32,5 +32,6 @@ Dos tipos de imagen, para mirar antes de crear cualquier pieza:
 ```bash
 python3 -I ejemplos/fuente/generar.py                  # láminas 1-4
 python3 -I ejemplos/fuente/generar_web_e_imagen.py     # imágenes en la composición y elementos web
+python3 -I ejemplos/fuente/generar_iconos.py           # iconografía y hoja de iconos/
 node ejemplos/fuente/capturar.js           # los convierte en PNG (necesita Playwright)
 ```
