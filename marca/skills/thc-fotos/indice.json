@@ -22,7 +22,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/6991349/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "papel-arrugado",
@@ -47,7 +48,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/20818860/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "sendero-entre-alamos",
@@ -74,7 +76,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/32470664/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "mano-con-taza-de-cafe",
@@ -99,7 +102,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/9922545/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "taza-azul-sobre-mesa",
@@ -122,7 +126,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/30131922/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "publico-de-espaldas-en-sala",
@@ -147,7 +152,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/11329861/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "publico-con-libro-abierto",
@@ -167,13 +173,15 @@
   "personas": "perfil con cara parcial",
   "tono": "oscuro",
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Parece un acto religioso (libro tipo biblia, chaqueta con texto): lectura de Claude, sin verificar. No usar donde pueda leerse así."
   ],
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/34623871/",
   "revisar": true,
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": true
  },
  {
   "nombre": "cuaderno-amarillo-y-rotuladores",
@@ -198,7 +206,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/5412332/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "bodegon-cuadernos-y-sellos",
@@ -222,7 +231,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/7657377/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "manos-en-portatil-mesa-azul",
@@ -247,7 +257,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/6282022/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "manos-tecleando-sobre-hierba",
@@ -272,7 +283,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/8052620/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "manos-en-teclado-macbook",
@@ -297,7 +309,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/4468092/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "mesa-con-portatil-libreta-y-cafe",
@@ -321,7 +334,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/8850629/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "escritorio-con-portatil-y-gafas",
@@ -345,7 +359,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/5155219/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "pizarra-con-postits-vertical",
@@ -371,7 +386,8 @@
   "enlace": "https://www.pexels.com/photo/8866800/",
   "revisar": true,
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "pizarra-con-postits-horizontal",
@@ -398,7 +414,8 @@
   "enlace": "https://www.pexels.com/photo/8866815/",
   "revisar": true,
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "postits-tras-cristal-esmerilado",
@@ -424,7 +441,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/6592359/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "mano-en-pizarra-con-postit",
@@ -448,7 +466,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/7430327/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "ia-17485740",
@@ -482,7 +501,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/an-artist-s-illustration-of-artificial-intelligence-ai-this-image-visualises-the-flow-of-information-within-large-language-models-it-was-created-by-tim-west-as-part-of-the-visualising-17485740/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "postits-38397848",
@@ -510,11 +530,14 @@
   ],
   "personas": "manos y caras parciales",
   "tono": "medio",
-  "avisos": [],
+  "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35)."
+  ],
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/team-collaboration-workshop-with-brainstorming-38397848/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": true
  },
  {
   "nombre": "tablero-6804091",
@@ -547,7 +570,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/project-manager-planning-tasks-6804091/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "tablero-38888701",
@@ -579,7 +603,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/kanban-board-on-tablet-for-project-management-38888701/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "cuaderno-1766604",
@@ -610,7 +635,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/person-writing-on-a-notebook-beside-macbook-1766604/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "cuaderno-11911069",
@@ -643,7 +669,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/pen-on-a-blank-notebook-11911069/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "pizarra-7984479",
@@ -669,11 +696,14 @@
   ],
   "personas": "caras",
   "tono": "claro",
-  "avisos": [],
+  "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35)."
+  ],
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/man-and-woman-doing-a-writing-a-plan-on-the-board-7984479/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": true
  },
  {
   "nombre": "pizarra-7698706",
@@ -698,11 +728,14 @@
   ],
   "personas": "caras",
   "tono": "claro",
-  "avisos": [],
+  "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35)."
+  ],
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/man-and-woman-writing-on-the-whiteboard-7698706/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": true
  },
  {
   "nombre": "mentoria-3747161",
@@ -727,11 +760,14 @@
   ],
   "personas": "caras",
   "tono": "claro",
-  "avisos": [],
+  "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35)."
+  ],
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/man-talking-to-woman-using-her-laptop-3747161/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": true
  },
  {
   "nombre": "mentoria-9159066",
@@ -756,11 +792,14 @@
   ],
   "personas": "caras",
   "tono": "claro",
-  "avisos": [],
+  "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35)."
+  ],
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/a-professor-and-a-student-sitting-at-a-desk-with-a-computer-and-a-book-9159066/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": true
  },
  {
   "nombre": "remoto-18650066",
@@ -786,11 +825,14 @@
   ],
   "personas": "caras",
   "tono": "cálido",
-  "avisos": [],
+  "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35)."
+  ],
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/people-working-on-macbooks-sitting-by-the-window-18650066/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": true
  },
  {
   "nombre": "remoto-4050437",
@@ -815,11 +857,14 @@
   ],
   "personas": "cara",
   "tono": "claro",
-  "avisos": [],
+  "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35)."
+  ],
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/thoughtful-female-freelancer-watching-laptop-in-light-room-at-home-4050437/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": true
  },
  {
   "nombre": "sombras-36181946",
@@ -851,7 +896,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/architectural-shadows-and-light-patterns-36181946/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "sombras-37063647",
@@ -882,7 +928,8 @@
   "fuente": "Pexels",
   "enlace": "https://www.pexels.com/photo/minimalist-architectural-shadow-play-37063647/",
   "licencia": "Pexels License",
-  "destacada": false
+  "destacada": false,
+  "caras": false
  },
  {
   "nombre": "muro-post-its-en-perspectiva",
@@ -916,7 +963,8 @@
   "fuente": "Unsplash",
   "autor": "Christian Brok",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-bulletin-board-covered-in-sticky-notes-in-an-office-FIWW1Cjj23I"
+  "enlace": "https://unsplash.com/photos/a-bulletin-board-covered-in-sticky-notes-in-an-office-FIWW1Cjj23I",
+  "caras": false
  },
  {
   "nombre": "wireframes-manos-cenital",
@@ -951,7 +999,8 @@
   "fuente": "Unsplash",
   "autor": "Kelly Sikkema",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-next-to-a-keyboard-Cg60_WXjvC4"
+  "enlace": "https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-next-to-a-keyboard-Cg60_WXjvC4",
+  "caras": false
  },
  {
   "nombre": "analisis-panel-en-mesa",
@@ -984,7 +1033,8 @@
   "fuente": "Unsplash",
   "autor": "Apex Virtual Education",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/woman-working-on-laptop-with-charts-and-graphs-KNQUEQwTCY4"
+  "enlace": "https://unsplash.com/photos/woman-working-on-laptop-with-charts-and-graphs-KNQUEQwTCY4",
+  "caras": false
  },
  {
   "nombre": "diseno-tableta-escritorio",
@@ -1017,7 +1067,8 @@
   "fuente": "Unsplash",
   "autor": "Mahmudul Hasan",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/man-working-at-a-desk-with-computer-and-tablet-Mo08jadTWYc"
+  "enlace": "https://unsplash.com/photos/man-working-at-a-desk-with-computer-and-tablet-Mo08jadTWYc",
+  "caras": false
  },
  {
   "nombre": "mesa-ux-notas-y-portatil",
@@ -1045,12 +1096,14 @@
   "tono": "medio",
   "destacada": false,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Encuadre cargado; colocar texto fuera de la imagen."
   ],
   "fuente": "Unsplash",
   "autor": "UX Indonesia",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/man-designing-wireframes-at-desk-with-laptop-pqzRfBhd9r0"
+  "enlace": "https://unsplash.com/photos/man-designing-wireframes-at-desk-with-laptop-pqzRfBhd9r0",
+  "caras": true
  },
  {
   "nombre": "movil-pantalla-vacia-luz-lateral",
@@ -1083,7 +1136,8 @@
   "fuente": "Unsplash",
   "autor": "Jakub Żerdzicki",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/person-holding-a-blank-screen-smartphone-indoors-08TJqR3mSrE"
+  "enlace": "https://unsplash.com/photos/person-holding-a-blank-screen-smartphone-indoors-08TJqR3mSrE",
+  "caras": false
  },
  {
   "nombre": "movil-pantalla-vacia-vegetacion",
@@ -1116,7 +1170,8 @@
   "fuente": "Unsplash",
   "autor": "Jakub Żerdzicki",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/hand-holding-a-smartphone-with-a-blank-screen-jSQCLQA99Og"
+  "enlace": "https://unsplash.com/photos/hand-holding-a-smartphone-with-a-blank-screen-jSQCLQA99Og",
+  "caras": false
  },
  {
   "nombre": "panel-metricas-en-portatil",
@@ -1149,7 +1204,8 @@
   "fuente": "Unsplash",
   "autor": "Swello",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-laptop-screen-displays-data-analytics-charts-and-statistics-fDisDvdiqrQ"
+  "enlace": "https://unsplash.com/photos/a-laptop-screen-displays-data-analytics-charts-and-statistics-fDisDvdiqrQ",
+  "caras": false
  },
  {
   "nombre": "tablero-post-its-azules-naranjas",
@@ -1184,7 +1240,8 @@
   "fuente": "Unsplash",
   "autor": "Paymo",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-wall-with-several-sticky-notes-attached-to-it-AmhxmYXwbZM"
+  "enlace": "https://unsplash.com/photos/a-wall-with-several-sticky-notes-attached-to-it-AmhxmYXwbZM",
+  "caras": false
  },
  {
   "nombre": "wireframe-web-en-papel",
@@ -1217,7 +1274,8 @@
   "fuente": "Unsplash",
   "autor": "Compagnons",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/website-wireframe-sketch-on-paper-4UGmm3WRUoQ"
+  "enlace": "https://unsplash.com/photos/website-wireframe-sketch-on-paper-4UGmm3WRUoQ",
+  "caras": false
  },
  {
   "nombre": "desarrollo-monitores-noche",
@@ -1246,12 +1304,14 @@
   "tono": "oscuro",
   "destacada": true,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Pantallas visibles; revisar texto y marcas en el recorte. No identifica a nadie de THC."
   ],
   "fuente": "Unsplash",
   "autor": "Abu Saeid",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-man-sitting-in-front-of-three-computer-monitors-fdGTi4IcaJc"
+  "enlace": "https://unsplash.com/photos/a-man-sitting-in-front-of-three-computer-monitors-fdGTi4IcaJc",
+  "caras": true
  },
  {
   "nombre": "manos-montando-circuito",
@@ -1285,7 +1345,8 @@
   "fuente": "Unsplash",
   "autor": "gomi",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-person-is-working-on-some-electronics-on-a-table-f9a8Ed_3omQ"
+  "enlace": "https://unsplash.com/photos/a-person-is-working-on-some-electronics-on-a-table-f9a8Ed_3omQ",
+  "caras": false
  },
  {
   "nombre": "placa-trazas-macro",
@@ -1319,7 +1380,8 @@
   "fuente": "Unsplash",
   "autor": "Alexandre Debiève",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/macro-photography-of-black-circuit-board-FO7JIlwjOtU"
+  "enlace": "https://unsplash.com/photos/macro-photography-of-black-circuit-board-FO7JIlwjOtU",
+  "caras": false
  },
  {
   "nombre": "terminal-monitor-negro",
@@ -1353,7 +1415,8 @@
   "fuente": "Unsplash",
   "autor": "Harshit Katiyar",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/computer-monitor-displaying-code-in-a-dark-room-gEtJoCN1qpM"
+  "enlace": "https://unsplash.com/photos/computer-monitor-displaying-code-in-a-dark-room-gEtJoCN1qpM",
+  "caras": false
  },
  {
   "nombre": "editor-codigo-primer-plano",
@@ -1387,7 +1450,8 @@
   "fuente": "Unsplash",
   "autor": "Lazar Stankovic",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/computer-code-on-dark-screen-dvi4TDiXLiQ"
+  "enlace": "https://unsplash.com/photos/computer-code-on-dark-screen-dvi4TDiXLiQ",
+  "caras": false
  },
  {
   "nombre": "manos-soldando-en-taller",
@@ -1420,7 +1484,8 @@
   "fuente": "Unsplash",
   "autor": "Svitlanka Dlinnaya",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-person-is-working-on-some-electrical-equipment-Ou6MDRwsFOY"
+  "enlace": "https://unsplash.com/photos/a-person-is-working-on-some-electrical-equipment-Ou6MDRwsFOY",
+  "caras": false
  },
  {
   "nombre": "prototipo-electronico-mesa-oscura",
@@ -1454,7 +1519,8 @@
   "fuente": "Unsplash",
   "autor": "Vishnu Mohanan",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-circuit-board-with-a-soldering-tool-attached-to-it-0iRfjG7IGeo"
+  "enlace": "https://unsplash.com/photos/a-circuit-board-with-a-soldering-tool-attached-to-it-0iRfjG7IGeo",
+  "caras": false
  },
  {
   "nombre": "racks-sistemas-en-fila",
@@ -1488,7 +1554,8 @@
   "fuente": "Unsplash",
   "autor": "Eric Stoynov",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/two-server-racks-filled-with-electronic-components-and-wires-k27hkqXuveo"
+  "enlace": "https://unsplash.com/photos/two-server-racks-filled-with-electronic-components-and-wires-k27hkqXuveo",
+  "caras": false
  },
  {
   "nombre": "dos-personas-notas-en-pared",
@@ -1517,12 +1584,14 @@
   "tono": "medio",
   "destacada": true,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Foto de contexto, no sesión propia. Buen recorte si se preservan ambas figuras."
   ],
   "fuente": "Unsplash",
   "autor": "Vitaly Gariev",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/two-people-brainstorming-with-sticky-notes-on-wall-ynkz9cpyvzI"
+  "enlace": "https://unsplash.com/photos/two-people-brainstorming-with-sticky-notes-on-wall-ynkz9cpyvzI",
+  "caras": true
  },
  {
   "nombre": "conversacion-estudio-notas-cristal",
@@ -1550,12 +1619,14 @@
   "tono": "medio",
   "destacada": false,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Evitar logos y textos de pantalla en cortes cerrados."
   ],
   "fuente": "Unsplash",
   "autor": "Vitaly Gariev",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/two-women-collaborate-over-a-laptop-in-an-office-irfWcn-sF48"
+  "enlace": "https://unsplash.com/photos/two-women-collaborate-over-a-laptop-in-an-office-irfWcn-sF48",
+  "caras": true
  },
  {
   "nombre": "conversacion-mesa-ventana",
@@ -1584,12 +1655,14 @@
   "tono": "medio",
   "destacada": false,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Personas reconocibles; no sugerir que son clientes o alumnas."
   ],
   "fuente": "Unsplash",
   "autor": "Vitaly Gariev",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/two-women-are-discussing-something-over-a-laptop-pCWMJziO9kk"
+  "enlace": "https://unsplash.com/photos/two-women-are-discussing-something-over-a-laptop-pCWMJziO9kk",
+  "caras": true
  },
  {
   "nombre": "dos-personas-pizarra-planificacion",
@@ -1618,12 +1691,14 @@
   "tono": "medio",
   "destacada": false,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "No presentar como miembros del equipo ni como una sesión de THC."
   ],
   "fuente": "Unsplash",
   "autor": "airfocus",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/people-collaborating-on-project-plan-v89zhr0iBFY"
+  "enlace": "https://unsplash.com/photos/people-collaborating-on-project-plan-v89zhr0iBFY",
+  "caras": true
  },
  {
   "nombre": "equipo-en-mesa-de-trabajo",
@@ -1652,12 +1727,14 @@
   "tono": "medio",
   "destacada": false,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Caras visibles; usar como escena de stock, nunca como equipo real."
   ],
   "fuente": "Unsplash",
   "autor": "Vitaly Gariev",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/diverse-team-collaborates-around-a-table-in-office-fm4B1xWEIsU"
+  "enlace": "https://unsplash.com/photos/diverse-team-collaborates-around-a-table-in-office-fm4B1xWEIsU",
+  "caras": true
  },
  {
   "nombre": "equipo-revisando-notas-en-estudio",
@@ -1685,12 +1762,14 @@
   "tono": "medio",
   "destacada": false,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Personas visibles; no atribuirles relación con la escuela."
   ],
   "fuente": "Unsplash",
   "autor": "Vitaly Gariev",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/two-colleagues-brainstorming-with-sticky-notes-on-wall-JDQQVA9-Nw0"
+  "enlace": "https://unsplash.com/photos/two-colleagues-brainstorming-with-sticky-notes-on-wall-JDQQVA9-Nw0",
+  "caras": true
  },
  {
   "nombre": "equipo-revisando-pantalla-estudio",
@@ -1718,12 +1797,14 @@
   "tono": "oscuro",
   "destacada": false,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Pantalla difusa; no tratarla como un caso real."
   ],
   "fuente": "Unsplash",
   "autor": "Nasik Lababan",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/people-are-working-on-a-laptop-in-a-modern-office-Mgjum08dZx8"
+  "enlace": "https://unsplash.com/photos/people-are-working-on-a-laptop-in-a-modern-office-Mgjum08dZx8",
+  "caras": true
  },
  {
   "nombre": "siluetas-ante-pizarra",
@@ -1757,7 +1838,8 @@
   "fuente": "Unsplash",
   "autor": "Muhammed Nishal",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-white-board-x7ZD34QEQyM"
+  "enlace": "https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-white-board-x7ZD34QEQyM",
+  "caras": false
  },
  {
   "nombre": "taller-en-una-sala-con-pizarra",
@@ -1785,12 +1867,14 @@
   "tono": "cálido",
   "destacada": false,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "No usar como foto de una edición o taller de THC."
   ],
   "fuente": "Unsplash",
   "autor": "Frederick Shaw",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/teacher-leading-class-discussion-near-whiteboard-kqRfYVxNANI"
+  "enlace": "https://unsplash.com/photos/teacher-leading-class-discussion-near-whiteboard-kqRfYVxNANI",
+  "caras": true
  },
  {
   "nombre": "videollamada-mesa-cuaderno",
@@ -1818,12 +1902,14 @@
   "tono": "medio",
   "destacada": false,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Persona reconocible; solo ambiente genérico."
   ],
   "fuente": "Unsplash",
   "autor": "Vitaly Gariev",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/woman-gesturing-while-on-a-video-call-at-desk-dMiw0B4v6iQ"
+  "enlace": "https://unsplash.com/photos/woman-gesturing-while-on-a-video-call-at-desk-dMiw0B4v6iQ",
+  "caras": true
  },
  {
   "nombre": "cuaderno-abierto-mesa-oscura",
@@ -1857,7 +1943,8 @@
   "fuente": "Unsplash",
   "autor": "Amanda Lawrence",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/an-open-notebook-sitting-on-top-of-a-desk-next-to-a-keyboard-gc3MKGke_9g"
+  "enlace": "https://unsplash.com/photos/an-open-notebook-sitting-on-top-of-a-desk-next-to-a-keyboard-gc3MKGke_9g",
+  "caras": false
  },
  {
   "nombre": "escritorio-junto-al-ventanal",
@@ -1885,12 +1972,14 @@
   "tono": "medio",
   "destacada": true,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Respetar el ventanal y la figura en el recorte vertical."
   ],
   "fuente": "Unsplash",
   "autor": "Andrew Neel",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/woman-working-on-laptop-in-workspace-QLqNalPe0RA"
+  "enlace": "https://unsplash.com/photos/woman-working-on-laptop-in-workspace-QLqNalPe0RA",
+  "caras": true
  },
  {
   "nombre": "hoja-en-blanco-manos-mesa",
@@ -1924,7 +2013,8 @@
   "fuente": "Unsplash",
   "autor": "Kelly Sikkema",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/person-writing-on-white-paper-chPCPU84OBQ"
+  "enlace": "https://unsplash.com/photos/person-writing-on-white-paper-chPCPU84OBQ",
+  "caras": false
  },
  {
   "nombre": "cuaderno-minimal-fondo-claro",
@@ -1958,7 +2048,8 @@
   "fuente": "Unsplash",
   "autor": "Adrian Regeci",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/notebook-with-a-pencil-on-top-kNTu4tGXlEA"
+  "enlace": "https://unsplash.com/photos/notebook-with-a-pencil-on-top-kNTu4tGXlEA",
+  "caras": false
  },
  {
   "nombre": "cuaderno-rayado-madera",
@@ -1992,7 +2083,8 @@
   "fuente": "Unsplash",
   "autor": "Clay Banks",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/open-notebook-with-pen-and-pencils-on-desk-n9AaeihA9HI"
+  "enlace": "https://unsplash.com/photos/open-notebook-with-pen-and-pencils-on-desk-n9AaeihA9HI",
+  "caras": false
  },
  {
   "nombre": "mano-anotando-junto-al-portatil",
@@ -2026,7 +2118,8 @@
   "fuente": "Unsplash",
   "autor": "MJ Duford",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/person-is-working-on-a-laptop-and-writing-in-a-notebook-45u1mboQtQE"
+  "enlace": "https://unsplash.com/photos/person-is-working-on-a-laptop-and-writing-in-a-notebook-45u1mboQtQE",
+  "caras": false
  },
  {
   "nombre": "mesa-nocturna-llamada",
@@ -2054,12 +2147,14 @@
   "tono": "oscuro",
   "destacada": false,
   "avisos": [
+   "Se ven caras: úsala solo si ninguna foto sin rostro encaja (decisión 35).",
    "Persona reconocible; no usar como retrato ni asociarla con una historia real de THC."
   ],
   "fuente": "Unsplash",
   "autor": "Vitaly Gariev",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/woman-talking-on-phone-at-desk-with-laptop-and-coffee-32HbasUeSA4"
+  "enlace": "https://unsplash.com/photos/woman-talking-on-phone-at-desk-with-laptop-and-coffee-32HbasUeSA4",
+  "caras": true
  },
  {
   "nombre": "agua-verde-ondulaciones",
@@ -2094,7 +2189,8 @@
   "fuente": "Unsplash",
   "autor": "Nastia Petruk",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/dark-teal-water-ripples-creating-a-moody-seascape-NpnvBv9HkxU"
+  "enlace": "https://unsplash.com/photos/dark-teal-water-ripples-creating-a-moody-seascape-NpnvBv9HkxU",
+  "caras": false
  },
  {
   "nombre": "bosque-niebla-troncos",
@@ -2129,7 +2225,8 @@
   "fuente": "Pexels",
   "autor": "Pixabay",
   "licencia": "CC0 1.0",
-  "enlace": "https://www.pexels.com/photo/sun-piercing-on-trees-235635/"
+  "enlace": "https://www.pexels.com/photo/sun-piercing-on-trees-235635/",
+  "caras": false
  },
  {
   "nombre": "carretera-curva-bosque-otonal",
@@ -2165,7 +2262,8 @@
   "fuente": "Unsplash",
   "autor": "Bernd 📷 Dittrich",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-winding-road-in-the-middle-of-a-forest-GtlVPu-_Yqk"
+  "enlace": "https://unsplash.com/photos/a-winding-road-in-the-middle-of-a-forest-GtlVPu-_Yqk",
+  "caras": false
  },
  {
   "nombre": "persona-dunas-blancas",
@@ -2200,7 +2298,8 @@
   "fuente": "Unsplash",
   "autor": "Royce Fonseca",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-lone-person-walks-across-vast-white-sand-dunes-PSm91HOFnN0"
+  "enlace": "https://unsplash.com/photos/a-lone-person-walks-across-vast-white-sand-dunes-PSm91HOFnN0",
+  "caras": false
  },
  {
   "nombre": "pinos-con-niebla-y-sol",
@@ -2235,7 +2334,8 @@
   "fuente": "Unsplash",
   "autor": "Johannes Plenio",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/green-pine-trees-covered-with-fog-GN26A6QXrZ0"
+  "enlace": "https://unsplash.com/photos/green-pine-trees-covered-with-fog-GN26A6QXrZ0",
+  "caras": false
  },
  {
   "nombre": "sendero-bosque-invierno-niebla",
@@ -2271,7 +2371,8 @@
   "fuente": "Pixabay",
   "autor": "brenkee",
   "licencia": "CC0 1.0",
-  "enlace": "https://pixabay.com/photos/autumn-fog-forest-trees-mist-2989943/"
+  "enlace": "https://pixabay.com/photos/autumn-fog-forest-trees-mist-2989943/",
+  "caras": false
  },
  {
   "nombre": "via-lactea-horizonte-bajo",
@@ -2306,7 +2407,8 @@
   "fuente": "Unsplash",
   "autor": "Tobias Rademacher",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/milky-way-and-stars-in-a-dark-night-sky-oQR1B87HsNs"
+  "enlace": "https://unsplash.com/photos/milky-way-and-stars-in-a-dark-night-sky-oQR1B87HsNs",
+  "caras": false
  },
  {
   "nombre": "bosque-escondido-en-niebla",
@@ -2341,7 +2443,8 @@
   "fuente": "Unsplash",
   "autor": "Alex Kulikov",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/pine-forest-in-thick-mist-GvvhfzaiEHg"
+  "enlace": "https://unsplash.com/photos/pine-forest-in-thick-mist-GvvhfzaiEHg",
+  "caras": false
  },
  {
   "nombre": "carretera-bosque-desde-arriba",
@@ -2376,7 +2479,8 @@
   "fuente": "Unsplash",
   "autor": "Dejan Zakic",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/an-aerial-view-of-a-road-winding-through-a-forest-pIJyorTFgI8"
+  "enlace": "https://unsplash.com/photos/an-aerial-view-of-a-road-winding-through-a-forest-pIJyorTFgI8",
+  "caras": false
  },
  {
   "nombre": "cielo-estrellado-montanas-vertical",
@@ -2411,7 +2515,8 @@
   "fuente": "Unsplash",
   "autor": "Filip Kvasnak",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/milky-way-galaxy-over-silhouetted-mountains-at-night-UeRIcbTthwE"
+  "enlace": "https://unsplash.com/photos/milky-way-galaxy-over-silhouetted-mountains-at-night-UeRIcbTthwE",
+  "caras": false
  },
  {
   "nombre": "claro-bosque-contraluz",
@@ -2446,7 +2551,8 @@
   "fuente": "Pixabay",
   "autor": "nikolayhg",
   "licencia": "CC0 1.0",
-  "enlace": "https://pixabay.com/photos/tree-snow-sun-woods-coniferous-17589/"
+  "enlace": "https://pixabay.com/photos/tree-snow-sun-woods-coniferous-17589/",
+  "caras": false
  },
  {
   "nombre": "cordillera-azul-amanecer",
@@ -2482,7 +2588,8 @@
   "fuente": "Unsplash",
   "autor": "Willian Justen de Vasconcellos",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/landscape-photography-of-mountains-with-fog-_MMP5j_fCqw"
+  "enlace": "https://unsplash.com/photos/landscape-photography-of-mountains-with-fog-_MMP5j_fCqw",
+  "caras": false
  },
  {
   "nombre": "costa-bruma-ultimo-sol",
@@ -2517,7 +2624,8 @@
   "fuente": "Pexels",
   "autor": "Flickr",
   "licencia": "CC0 1.0",
-  "enlace": "https://www.pexels.com/photo/brown-and-black-rock-formations-with-fog-during-sunset-156793/"
+  "enlace": "https://www.pexels.com/photo/brown-and-black-rock-formations-with-fog-during-sunset-156793/",
+  "caras": false
  },
  {
   "nombre": "dunas-relieve-figura-distante",
@@ -2551,7 +2659,8 @@
   "fuente": "Unsplash",
   "autor": "Rafael Peier",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/person-in-red-cloak-on-sand-dune-i_J0c5m6yvc"
+  "enlace": "https://unsplash.com/photos/person-in-red-cloak-on-sand-dune-i_J0c5m6yvc",
+  "caras": false
  },
  {
   "nombre": "estrellas-cielo-malva",
@@ -2587,7 +2696,8 @@
   "fuente": "Pexels",
   "autor": "Free Nature Stock",
   "licencia": "CC0 1.0",
-  "enlace": "https://www.pexels.com/photo/starry-night-sky-982384/"
+  "enlace": "https://www.pexels.com/photo/starry-night-sky-982384/",
+  "caras": false
  },
  {
   "nombre": "luz-abriendose-sobre-campo",
@@ -2623,7 +2733,8 @@
   "fuente": "Pixabay",
   "autor": "brenkee",
   "licencia": "CC0 1.0",
-  "enlace": "https://pixabay.com/photos/clouds-green-beautiful-landscape-1280438/"
+  "enlace": "https://pixabay.com/photos/clouds-green-beautiful-landscape-1280438/",
+  "caras": false
  },
  {
   "nombre": "mar-espuma-cenital",
@@ -2659,7 +2770,8 @@
   "fuente": "Pexels",
   "autor": "JÉSHOOTS",
   "licencia": "CC0 1.0",
-  "enlace": "https://www.pexels.com/photo/ocean-sea-waves-7509/"
+  "enlace": "https://www.pexels.com/photo/ocean-sea-waves-7509/",
+  "caras": false
  },
  {
   "nombre": "montanas-capas-luz-suave",
@@ -2694,7 +2806,8 @@
   "fuente": "Unsplash",
   "autor": "Frank Eiffert",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/mountain-ridges-in-misty-landscape-umoOIoSRaDc"
+  "enlace": "https://unsplash.com/photos/mountain-ridges-in-misty-landscape-umoOIoSRaDc",
+  "caras": false
  },
  {
   "nombre": "orilla-marea-vertical",
@@ -2730,7 +2843,8 @@
   "fuente": "Unsplash",
   "autor": "Hameen Reynolds",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/aerial-view-of-waves-crashing-on-a-sandy-beach-zWFa7mlQAYk"
+  "enlace": "https://unsplash.com/photos/aerial-view-of-waves-crashing-on-a-sandy-beach-zWFa7mlQAYk",
+  "caras": false
  },
  {
   "nombre": "prado-valla-luz-tarde",
@@ -2765,7 +2879,8 @@
   "fuente": "Pixabay",
   "autor": "brenkee",
   "licencia": "CC0 1.0",
-  "enlace": "https://pixabay.com/photos/quiet-place-nature-landscape-1279642/"
+  "enlace": "https://pixabay.com/photos/quiet-place-nature-landscape-1279642/",
+  "caras": false
  },
  {
   "nombre": "silueta-ciudad-ultimas-luces",
@@ -2801,7 +2916,8 @@
   "fuente": "Pixabay",
   "autor": "brenkee",
   "licencia": "CC0 1.0",
-  "enlace": "https://pixabay.com/photos/above-the-city-dark-night-sky-city-1287208/"
+  "enlace": "https://pixabay.com/photos/above-the-city-dark-night-sky-city-1287208/",
+  "caras": false
  },
  {
   "nombre": "silueta-en-umbral-de-luz",
@@ -2835,7 +2951,8 @@
   "fuente": "Unsplash",
   "autor": "ulziibayar badamdorj",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/a-person-walks-through-a-sunlit-architectural-space-ewDkY8ZPAMk"
+  "enlace": "https://unsplash.com/photos/a-person-walks-through-a-sunlit-architectural-space-ewDkY8ZPAMk",
+  "caras": false
  },
  {
   "nombre": "sombras-en-planos-verdes",
@@ -2869,7 +2986,8 @@
   "fuente": "Unsplash",
   "autor": "Veronica",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/green-leaf-with-sunlight-and-shadow-patterns-9q9HglduUhA"
+  "enlace": "https://unsplash.com/photos/green-leaf-with-sunlight-and-shadow-patterns-9q9HglduUhA",
+  "caras": false
  },
  {
   "nombre": "fibras-vegetales-contraluz",
@@ -2903,7 +3021,8 @@
   "fuente": "Unsplash",
   "autor": "Liana S",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/sunlight-filtering-through-green-leaves-and-shadows-StbRd1g8Kr0"
+  "enlace": "https://unsplash.com/photos/sunlight-filtering-through-green-leaves-and-shadows-StbRd1g8Kr0",
+  "caras": false
  },
  {
   "nombre": "madera-desgastada-cenital",
@@ -2936,7 +3055,8 @@
   "fuente": "Pexels",
   "autor": "Pixabay",
   "licencia": "CC0 1.0",
-  "enlace": "https://www.pexels.com/photo/brown-wooden-surface-210546/"
+  "enlace": "https://www.pexels.com/photo/brown-wooden-surface-210546/",
+  "caras": false
  },
  {
   "nombre": "pasos-sombras-geometricas",
@@ -2970,6 +3090,7 @@
   "fuente": "Unsplash",
   "autor": "Jan Jobczyk",
   "licencia": "Unsplash License",
-  "enlace": "https://unsplash.com/photos/person-walking-on-tiled-ground-with-strong-sunlight-and-shadows-GvlXhdvQSHA"
+  "enlace": "https://unsplash.com/photos/person-walking-on-tiled-ground-with-strong-sunlight-and-shadows-GvlXhdvQSHA",
+  "caras": false
  }
 ]
