@@ -65,7 +65,7 @@ Visuales que funcionan:
 - una metáfora dibujada;
 - un artefacto real del taller (pizarra, post-its, ficha);
 - una foto de la sesión a sangre o en tablón;
-- en las slides que cuentan una idea y no la sesión, una foto de banco de ambiente o concepto (Pexels o Pixabay, con `buscar-foto.py` de `thc-estilos`; necesita `PEXELS_API_KEY` o `PIXABAY_KEY`), descargada a los assets del carrusel, con el tratamiento de `guia/09-fotografia.md` y el crédito `Foto de NOMBRE en Pexels` al final del texto del post. **Nunca** como foto de la sesión, del equipo o del cliente: el carrusel cuenta un caso real y esas fotos son las que traen ellos. Si faltan, se piden; no se rellenan con banco;
+- en las slides que cuentan una idea y no la sesión, una foto de banco de ambiente o concepto (del banco de la marca, con `buscar-foto.py banco` y `usar` de `thc-estilos`, sin red ni clave; solo si ninguna encaja, Pexels o Pixabay con `PEXELS_API_KEY` o `PIXABAY_KEY`), copiada a los assets del carrusel, con el tratamiento de `guia/09-fotografia.md` y el crédito `Foto de NOMBRE en Pexels` al final del texto del post. **Nunca** como foto de la sesión, del equipo o del cliente: el carrusel cuenta un caso real y esas fotos son las que traen ellos. Si faltan, se piden; no se rellenan con banco;
 - elementos del propio cliente.
 
 No valen: un slide solo de texto, una captura de la presentación tal cual, iconos genéricos como único visual.

@@ -1,0 +1,471 @@
+[
+ {
+  "nombre": "papeles-blancos-perspectiva",
+  "archivo": "papeles-blancos-perspectiva.jpg",
+  "estilo": "textura",
+  "escena": "Hojas blancas solapadas, vistas en perspectiva",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "fondo-textura",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Casi blanca: sirve de textura o fondo, no de foto con mensaje."
+  ],
+  "pexels_id": 6991349,
+  "autor": "ds stories",
+  "usuario_pexels": "ds-stories",
+  "enlace_foto": "https://www.pexels.com/photo/6991349/",
+  "licencia": "Pexels License",
+  "credito": "Foto de ds stories en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "papel-arrugado",
+  "archivo": "papel-arrugado.jpg",
+  "estilo": "textura",
+  "escena": "Hoja de papel blanco arrugada y doblada",
+  "orientacion": "vertical",
+  "ancho": 1018,
+  "alto": 1440,
+  "ratio": 0.71,
+  "usos": [
+   "fondo-textura",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Casi blanca: sirve de textura o fondo."
+  ],
+  "pexels_id": 20818860,
+  "autor": "834934396",
+  "usuario_pexels": "834934396",
+  "enlace_foto": "https://www.pexels.com/photo/20818860/",
+  "licencia": "Pexels License",
+  "credito": "Foto de 834934396 en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "sendero-entre-alamos",
+  "archivo": "sendero-entre-alamos.jpg",
+  "estilo": "paisaje",
+  "escena": "Camino de tierra entre álamos, visto desde arriba",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "pausa",
+   "separador",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Verdes muy saturados; con el tratamiento de la guía (B/N o velo) se calma."
+  ],
+  "pexels_id": 32470664,
+  "autor": "Ali Eren Akkaya",
+  "usuario_pexels": "ali-eren-akkaya-2152776537",
+  "enlace_foto": "https://www.pexels.com/photo/32470664/",
+  "licencia": "Pexels License",
+  "credito": "Foto de Ali Eren Akkaya en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "mano-con-taza-de-cafe",
+  "archivo": "mano-con-taza-de-cafe.jpg",
+  "estilo": "bodegón",
+  "escena": "Mano sujetando una taza de café sobre una mesa de mimbre, vista cenital",
+  "orientacion": "vertical",
+  "ancho": 1080,
+  "alto": 1440,
+  "ratio": 0.75,
+  "usos": [
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "una mano",
+  "tono": "oscuro",
+  "avisos": [
+   "Tonos oscuros y rojizos."
+  ],
+  "pexels_id": 9922545,
+  "autor": "visneligunce",
+  "usuario_pexels": "visneligunce",
+  "enlace_foto": "https://www.pexels.com/photo/9922545/",
+  "licencia": "Pexels License",
+  "credito": "Foto de visneligunce en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "taza-azul-sobre-mesa",
+  "archivo": "taza-azul-sobre-mesa.jpg",
+  "estilo": "bodegón",
+  "escena": "Taza azul sobre una mesa de madera con luz de sol",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "avisos": [],
+  "pexels_id": 30131922,
+  "autor": "Rodrigo Ortega",
+  "usuario_pexels": "rodrigo-ortega-2044210904",
+  "enlace_foto": "https://www.pexels.com/photo/30131922/",
+  "licencia": "Pexels License",
+  "credito": "Foto de Rodrigo Ortega en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "publico-de-espaldas-en-sala",
+  "archivo": "publico-de-espaldas-en-sala.jpg",
+  "estilo": "documental",
+  "escena": "Público de espaldas en una sala, fondo desenfocado",
+  "orientacion": "vertical",
+  "ancho": 1182,
+  "alto": 1440,
+  "ratio": 0.82,
+  "usos": [
+   "foto-mensaje",
+   "lado-foto"
+  ],
+  "personas": "de espaldas, perfil parcial",
+  "tono": "oscuro",
+  "avisos": [
+   "Una persona reconocible por el peinado y las gafas: no ponerle nombre ni presentarla como asistente de THC."
+  ],
+  "pexels_id": 11329861,
+  "autor": "caleboquendo",
+  "usuario_pexels": "caleboquendo",
+  "enlace_foto": "https://www.pexels.com/photo/11329861/",
+  "licencia": "Pexels License",
+  "credito": "Foto de caleboquendo en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "publico-con-libro-abierto",
+  "archivo": "publico-con-libro-abierto.jpg",
+  "estilo": "documental",
+  "escena": "Persona de perfil con un libro abierto en el regazo, entre público",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "lado-foto"
+  ],
+  "personas": "perfil con cara parcial",
+  "tono": "oscuro",
+  "avisos": [
+   "Parece un acto religioso (libro tipo biblia, chaqueta con texto): lectura de Claude, sin verificar. No usar donde pueda leerse así."
+  ],
+  "revisar": true,
+  "pexels_id": 34623871,
+  "autor": "caleboquendo",
+  "usuario_pexels": "caleboquendo",
+  "enlace_foto": "https://www.pexels.com/photo/34623871/",
+  "licencia": "Pexels License",
+  "credito": "Foto de caleboquendo en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "cuaderno-amarillo-y-rotuladores",
+  "archivo": "cuaderno-amarillo-y-rotuladores.jpg",
+  "estilo": "bodegón",
+  "escena": "Cuaderno abierto y vacío sobre fondo amarillo, con rotuladores",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Colores muy vivos; deja mucho espacio vacío en la página."
+  ],
+  "pexels_id": 5412332,
+  "autor": "Karola G",
+  "usuario_pexels": "karola-g",
+  "enlace_foto": "https://www.pexels.com/photo/5412332/",
+  "licencia": "Pexels License",
+  "credito": "Foto de Karola G en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "bodegon-cuadernos-y-sellos",
+  "archivo": "bodegon-cuadernos-y-sellos.jpg",
+  "estilo": "bodegón",
+  "escena": "Cuadernos abiertos, bolígrafos, tijeras y sellos sobre fondo claro, vista cenital",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [],
+  "pexels_id": 7657377,
+  "autor": "Cup of Couple",
+  "usuario_pexels": "cup-of-couple",
+  "enlace_foto": "https://www.pexels.com/photo/7657377/",
+  "licencia": "Pexels License",
+  "credito": "Foto de Cup of Couple en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "manos-en-portatil-mesa-azul",
+  "archivo": "manos-en-portatil-mesa-azul.jpg",
+  "estilo": "documental",
+  "escena": "Manos tecleando en un portátil sobre mesa oscura, con cuaderno y libro, vista cenital",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "manos",
+  "tono": "oscuro",
+  "avisos": [
+   "Teclado con letras cirílicas y libro de texto con contenido legible."
+  ],
+  "pexels_id": 6282022,
+  "autor": "Gabby K",
+  "usuario_pexels": "gabby-k",
+  "enlace_foto": "https://www.pexels.com/photo/6282022/",
+  "licencia": "Pexels License",
+  "credito": "Foto de Gabby K en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "manos-tecleando-sobre-hierba",
+  "archivo": "manos-tecleando-sobre-hierba.jpg",
+  "estilo": "documental",
+  "escena": "Manos tecleando en un portátil sobre las rodillas, sentado en la hierba, vista cenital",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "manos y torso",
+  "tono": "medio",
+  "avisos": [
+   "Pegatinas de marca visibles en el portátil."
+  ],
+  "pexels_id": 8052620,
+  "autor": "rdne",
+  "usuario_pexels": "rdne",
+  "enlace_foto": "https://www.pexels.com/photo/8052620/",
+  "licencia": "Pexels License",
+  "credito": "Foto de rdne en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "manos-en-teclado-macbook",
+  "archivo": "manos-en-teclado-macbook.jpg",
+  "estilo": "documental",
+  "escena": "Manos en el teclado y el trackpad de un portátil, vista cenital",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "manos",
+  "tono": "claro",
+  "avisos": [
+   "Se lee \"MacBook Air\" y un texto en la pantalla."
+  ],
+  "pexels_id": 4468092,
+  "autor": "Karola G",
+  "usuario_pexels": "karola-g",
+  "enlace_foto": "https://www.pexels.com/photo/4468092/",
+  "licencia": "Pexels License",
+  "credito": "Foto de Karola G en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "mesa-con-portatil-libreta-y-cafe",
+  "archivo": "mesa-con-portatil-libreta-y-cafe.jpg",
+  "estilo": "bodegón",
+  "escena": "Mesa de madera con portátil, libreta amarilla, bolígrafo, móvil y taza, junto a una ventana",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "hero-web",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [],
+  "pexels_id": 8850629,
+  "autor": "Tara Winstead",
+  "usuario_pexels": "tara-winstead",
+  "enlace_foto": "https://www.pexels.com/photo/8850629/",
+  "licencia": "Pexels License",
+  "credito": "Foto de Tara Winstead en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "escritorio-con-portatil-y-gafas",
+  "archivo": "escritorio-con-portatil-y-gafas.jpg",
+  "estilo": "bodegón",
+  "escena": "Escritorio con portátil, cuaderno de espiral y gafas en primer plano desenfocado, luz de ventana",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "hero-web",
+   "lado-foto",
+   "pausa"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [],
+  "pexels_id": 5155219,
+  "autor": "elletakesphotos",
+  "usuario_pexels": "elletakesphotos",
+  "enlace_foto": "https://www.pexels.com/photo/5155219/",
+  "licencia": "Pexels License",
+  "credito": "Foto de elletakesphotos en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "pizarra-con-postits-vertical",
+  "archivo": "pizarra-con-postits-vertical.jpg",
+  "estilo": "documental",
+  "escena": "Mano señalando con un rotulador post-its de colores en una pizarra blanca",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [
+   "Auriculares con marca parcial en la parte alta.",
+   "Puede chocar con \"gente señalando\" de Lo que no se hace en 09-fotografia.md: mirar cómo queda en la pieza."
+  ],
+  "revisar": true,
+  "pexels_id": 8866800,
+  "autor": "yankrukov",
+  "usuario_pexels": "yankrukov",
+  "enlace_foto": "https://www.pexels.com/photo/8866800/",
+  "licencia": "Pexels License",
+  "credito": "Foto de yankrukov en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "pizarra-con-postits-horizontal",
+  "archivo": "pizarra-con-postits-horizontal.jpg",
+  "estilo": "documental",
+  "escena": "Pizarra con post-its de colores y cuatro auriculares colgados; una mano señala con un rotulador",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [
+   "Auriculares con marca parcial.",
+   "Puede chocar con \"gente señalando\" de Lo que no se hace en 09-fotografia.md: mirar cómo queda en la pieza."
+  ],
+  "revisar": true,
+  "pexels_id": 8866815,
+  "autor": "yankrukov",
+  "usuario_pexels": "yankrukov",
+  "enlace_foto": "https://www.pexels.com/photo/8866815/",
+  "licencia": "Pexels License",
+  "credito": "Foto de yankrukov en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "postits-tras-cristal-esmerilado",
+  "archivo": "postits-tras-cristal-esmerilado.jpg",
+  "estilo": "documental",
+  "escena": "Post-its vistos a través de un cristal esmerilado, con la silueta de una mano",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje",
+   "separador"
+  ],
+  "personas": "silueta de mano",
+  "tono": "claro",
+  "avisos": [
+   "Textos en inglés, invertidos, legibles (\"3 Years Old\", \"Show Risk\"): no poner texto encima ni usar donde importe el idioma."
+  ],
+  "pexels_id": 6592359,
+  "autor": "Mikhail Nilov",
+  "usuario_pexels": "mikhail-nilov",
+  "enlace_foto": "https://www.pexels.com/photo/6592359/",
+  "licencia": "Pexels License",
+  "credito": "Foto de Mikhail Nilov en Pexels",
+  "fecha_descarga": "2026-12-07"
+ },
+ {
+  "nombre": "mano-en-pizarra-con-postit",
+  "archivo": "mano-en-pizarra-con-postit.jpg",
+  "estilo": "documental",
+  "escena": "Mano con anillo y pulsera pegando un post-it en una pizarra, fondo y primer plano desenfocados",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje",
+   "separador"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [],
+  "pexels_id": 7430327,
+  "autor": "cottonbro",
+  "usuario_pexels": "cottonbro",
+  "enlace_foto": "https://www.pexels.com/photo/7430327/",
+  "licencia": "Pexels License",
+  "credito": "Foto de cottonbro en Pexels",
+  "fecha_descarga": "2026-12-07"
+ }
+]

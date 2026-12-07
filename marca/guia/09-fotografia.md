@@ -203,7 +203,7 @@ Láminas: `ejemplos/imagenes-en-composicion.png` (fila "Lo que no se hace") y `e
 
 ## Fotos de ejemplo
 
-`fotografia/` tiene fotos sacadas de la web actual para ilustrar los patrones (ver su README). Sirven de ejemplo, no de banco de imágenes: para piezas nuevas, usa fotos propias o de bancos con licencia (ver "Fuentes de imágenes").
+`fotografia/` tiene fotos sacadas de la web actual para ilustrar los patrones (ver su README). Sirven de ejemplo, no de banco de imágenes. La subcarpeta `fotografia/banco/` es distinta: son 18 fotos de Pexels con licencia y crédito, listas para piezas nuevas (ver "Banco de la marca").
 
 ## Fuentes de imágenes
 
@@ -211,9 +211,18 @@ Láminas: `ejemplos/imagenes-en-composicion.png` (fila "Lo que no se hace") y `e
 - Bancos con licencia clara: Pexels, Unsplash, Pixabay (las skills usan Pexels y Pixabay). Guarda autor, URL y licencia junto a la imagen. Los bancos que usan las skills son Pexels y Pixabay (siguiente sección).
 - Nunca: Google Imágenes ni capturas de terceros.
 
+## Banco de la marca
+
+`fotografia/banco/` tiene 18 fotos de Pexels ya descargadas (1440 px, sin metadatos), con `indice.json` (escena, estilo, orientación, usos, personas, avisos) y `ORIGEN.md` (autor, enlace y licencia). Es la primera opción cuando no hay foto propia: funciona sin red ni clave, y también en las skills de claude.ai.
+
+- Listar y elegir: `buscar-foto.py banco --uso pausa --orientacion vertical` (usos: `foto-mensaje`, `lado-foto`, `pausa`, `separador`, `fondo-textura`, `hero-web`). Copiar a la pieza con su crédito: `buscar-foto.py usar NOMBRE --a assets/pausa.jpg`.
+- Las marcadas `revisar` no se usan sin decirle a la persona por qué dudamos; los `avisos` de cada foto se respetan (texto legible, marcas, personas reconocibles).
+- Valen las mismas reglas de abajo: ambiente y concepto, nunca retrato ni foto de una sesión de THC, tratamiento B/N o velo, crédito en la pieza.
+- Ampliarlo: añade la foto a la carpeta, una entrada en `indice.json` y una línea en `ORIGEN.md`. Cada foto pesa unos 100 KB y va dentro de los zips de `thc-estilos` y `thc-web`.
+
 ## Fotos de banco con Pexels y Pixabay
 
-Para que las piezas no se queden sin imagen cuando no hay foto propia, las skills pueden buscar y descargar fotos con `buscar-foto.py` (junto al `SKILL.md` de `thc-estilos`). Lo de "Real antes que stock" y "Lo que no se hace" sigue valiendo: el banco completa, no sustituye. Las fuentes son Pexels (por defecto) y Pixabay; Unsplash se descartó (decisión 31).
+Si ninguna del banco de la marca encaja, las skills pueden buscar y descargar fotos con `buscar-foto.py` (junto al `SKILL.md` de `thc-estilos`). Lo de "Real antes que stock" y "Lo que no se hace" sigue valiendo: el banco completa, no sustituye. Las fuentes son Pexels (por defecto) y Pixabay; Unsplash se descartó (decisión 31).
 
 **Cuándo sí.** La pieza gana con una foto y no hay una propia que encaje: ambiente y concepto (una mesa de trabajo, una pizarra con notas, manos escribiendo, un cuaderno junto al portátil, un lugar, un detalle). Encaja con el estilo documental y con el bodegón. Se prefieren fotos sin rostro, de espaldas o solo de manos.
 
@@ -232,4 +241,4 @@ Para que las piezas no se queden sin imagen cuando no hay foto propia, las skill
 - La foto elegida se descarga con `buscar-foto.py descargar` a la carpeta de assets de la pieza (el archivo, no un enlace a la biblioteca: Pixabay no permite el hotlinking permanente y así la pieza se exporta sin red). El script apunta autor, URL, licencia y fecha en `ORIGEN.md`, junto al archivo.
 - La pieza lleva el crédito (`Foto de NOMBRE en Pexels`, con un enlace visible a la biblioteca; Pexels lo exige y Pixabay pide indicar de dónde salen): en web, en el pie; en slides, en la slide final o en las notas; en carruseles, en el texto del post; en email, en el pie.
 
-**Las claves.** Cada biblioteca da una clave gratuita: `PEXELS_API_KEY` (pexels.com/api) y `PIXABAY_KEY` (pixabay.com/api/docs). Las aporta quien usa la skill, como variables de entorno; no van en el repo, ni en un archivo que se suba, ni en el código de la pieza. Sin clave, o sin acceso a la red (las skills en claude.ai pueden tener la red restringida), se sigue sin foto como antes y se dice al entregar qué fotos faltan y por qué.
+**Las claves.** Cada biblioteca da una clave gratuita: `PEXELS_API_KEY` (pexels.com/api) y `PIXABAY_KEY` (pixabay.com/api/docs). Es solo para cuando ninguna del banco encaja. Las aporta quien usa la skill, como variables de entorno; no van en el repo, ni en un archivo que se suba, ni en el código de la pieza. Sin clave, o sin acceso a la red (las skills en claude.ai pueden tener la red restringida), se sigue sin foto como antes y se dice al entregar qué fotos faltan y por qué.

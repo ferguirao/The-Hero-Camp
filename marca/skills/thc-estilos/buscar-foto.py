@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Busca y descarga fotos de banco (Pexels o Pixabay) para una pieza de THC.
 
+Primero, el banco que viene con la marca (marca/fotografia/banco/): fotos ya
+descargadas, con índice y créditos, que se usan sin red ni clave:
+  python3 buscar-foto.py banco --uso pausa --orientacion vertical
+  python3 buscar-foto.py usar taza-azul-sobre-mesa --a assets/pausa.jpg
+
+Solo si ninguna del banco encaja y hay red y clave, buscar fuera.
 Solo con la biblioteca estándar de Python. Cada biblioteca pide una clave
 gratuita, que se pasa como variable de entorno (nunca se guarda en el repo ni en
 la pieza):
@@ -26,6 +32,7 @@ import argparse
 import datetime
 import json
 import os
+import shutil
 import sys
 import urllib.error
 import urllib.parse
@@ -140,9 +147,67 @@ def descargar(a):
     print(f"Crédito para la pieza: Foto de {autor} en {FUENTES[f]['nombre']} ({FUENTES[f]['web']})")
 
 
+def carpeta_banco():
+    aqui = os.path.dirname(os.path.abspath(__file__))
+    # en el zip de la skill: ./marca/fotografia/banco; en el repo: marca/skills/thc-estilos -> marca/fotografia/banco
+    for c in (os.path.join(aqui, "marca", "fotografia", "banco"), os.path.join(aqui, "..", "..", "fotografia", "banco")):
+        if os.path.isfile(os.path.join(c, "indice.json")):
+            return os.path.normpath(c)
+    salir(5, "No encuentro marca/fotografia/banco/indice.json")
+
+
+def cargar_banco():
+    c = carpeta_banco()
+    with open(os.path.join(c, "indice.json"), encoding="utf-8") as fh:
+        return c, json.load(fh)
+
+
+def banco(a):
+    _, fotos = cargar_banco()
+    sal = []
+    for f in fotos:
+        if a.uso and a.uso not in f["usos"]:
+            continue
+        if a.orientacion and f["orientacion"] != a.orientacion:
+            continue
+        if a.texto and a.texto.lower() not in (f["nombre"] + " " + f["escena"]).lower():
+            continue
+        if not a.con_avisos and f.get("revisar"):
+            continue
+        sal.append({k: f[k] for k in ("nombre", "estilo", "orientacion", "escena", "usos", "personas", "tono", "avisos", "revisar") if k in f})
+    print(json.dumps(sal, ensure_ascii=False, indent=1))
+
+
+def usar(a):
+    c, fotos = cargar_banco()
+    f = next((x for x in fotos if x["nombre"] == a.nombre), None)
+    if not f:
+        salir(5, f"No hay '{a.nombre}' en el banco. Pide la lista con: banco")
+    destino = a.a
+    os.makedirs(os.path.dirname(destino) or ".", exist_ok=True)
+    shutil.copyfile(os.path.join(c, f["archivo"]), destino)
+    origen = os.path.join(os.path.dirname(destino) or ".", "ORIGEN.md")
+    with open(origen, "a", encoding="utf-8") as fh:
+        fh.write(f"- `{os.path.basename(destino)}`: {f['autor']}, {f['enlace_foto']} (Pexels License, banco de THC, {datetime.date.today()})\n")
+    print(f"Copiada en {destino}; crédito añadido a {origen}")
+    print(f"Crédito para la pieza: {f['credito']} (https://www.pexels.com)")
+    if f.get("avisos"):
+        print("Avisos: " + " ".join(f["avisos"]))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="orden", required=True)
+    k = sub.add_parser("banco", help="lista las fotos del banco de la marca (sin red)")
+    k.add_argument("--uso", help="foto-mensaje, lado-foto, pausa, separador, fondo-textura, hero-web")
+    k.add_argument("--orientacion", choices=["horizontal", "vertical"])
+    k.add_argument("--texto", help="palabra en el nombre o la escena")
+    k.add_argument("--con-avisos", action="store_true", help="incluye también las marcadas para revisar")
+    k.set_defaults(f=banco)
+    u = sub.add_parser("usar", help="copia una foto del banco a la pieza y apunta el crédito")
+    u.add_argument("nombre")
+    u.add_argument("--a", required=True, help="archivo de destino, p. ej. assets/pausa.jpg")
+    u.set_defaults(f=usar)
     b = sub.add_parser("buscar")
     b.add_argument("consulta")
     b.add_argument("--fuente", default="pexels", choices=list(FUENTES))
