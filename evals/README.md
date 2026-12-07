@@ -10,20 +10,20 @@ Esta carpeta no viaja en los `.zip` ni en los plugins: es para quien mantiene el
 | --- | --- |
 | [`rubrica.md`](rubrica.md) | Cómo se juzga una pieza: comprobaciones objetivas (pasa o no pasa) y criterios de calidad (1 a 4, con descripción de cada nota) |
 | [`referencias.md`](referencias.md) | El listón: las piezas que THC da por perfectas (la nueva web y la charla Voltron) y cómo se usan al juzgar |
-| [`casos/`](casos/) | Nueve encargos: cinco de web, tres de presentaciones y uno de carrusel. Cada uno dice qué pone a prueba y qué fallo se espera ver si la skill no lo resuelve |
+| [`casos/`](casos/) | Ocho encargos: cinco de web y tres de presentaciones. Cada uno dice qué pone a prueba y qué fallo se espera ver si la skill no lo resuelve |
 | [`resultados/`](resultados/README.md) | El registro de cada pasada: fecha, versión de las skills, modelo y notas |
 
 ## Cuándo se pasan
 
 - **Antes y después de cambiar una skill**: los casos de esa skill, con la versión anterior y con la nueva. Si la nota no sube en ningún criterio, el cambio no se queda.
-- **Al cambiar algo de `marca/` que afecte a todas** (un token, una regla de `guia/`): un caso de cada skill (`web-landing-curso`, `pres-personal`, `carrusel-caso`).
+- **Al cambiar algo de `marca/` que afecte a todas** (un token, una regla de `guia/`): un caso de cada skill (`web-landing-curso`, `pres-personal`).
 - **Antes de subir de versión**: los ocho.
 
 ## Cómo se pasa un caso
 
 1. **Sesión limpia.** Una conversación nueva, sin memoria ni contexto del repo, con las skills instaladas como las tendrá cualquiera de THC (los `.zip` de la release en claude.ai, o los plugins en Claude Code). Apunta el modelo.
 2. **Pega el encargo tal cual** (bloque "Encargo" del caso) y adjunta solo el material que el caso dice que se entrega. No añadas pistas, no corrijas a mitad: lo que se mide es la primera entrega.
-3. **Renderiza** la pieza a imagen: web a 1280 px y a 390 px de ancho, página completa; slides a PNG de 1920 × 1080 en hojas de contacto de seis; carrusel a PNG de 1080 × 1350.
+3. **Renderiza** la pieza a imagen: web a 1280 px y a 390 px de ancho, página completa; slides a PNG de 1920 × 1080 en hojas de contacto de seis.
 4. **Juzga con la rúbrica** mirando las imágenes, no el código. Quien juzga no sabe qué versión de la skill hizo cada pieza: si comparas dos versiones, baraja las carpetas antes.
 5. **Registra** la pasada en `resultados/` (plantilla en su README).
 

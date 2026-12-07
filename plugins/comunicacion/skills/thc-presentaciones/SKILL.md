@@ -127,7 +127,7 @@ Si piden la presentación en otra herramienta (Google Slides, PowerPoint, un tip
 
 - **Fichas de ejercicio y plantillas para alumnos** (A4 o pantalla): fondo blanco, cabecera con "EJERCICIO:" manuscrito en rosa y título en DM Sans 600 verde oscuro, campos con líneas gris claro y etiquetas en H6 (600, mayúsculas). Logo verde oscuro pequeño abajo.
 - **Documentos y propuestas**: fondo blanco, títulos en DM Sans 600 verde oscuro, texto en negro a 10,5–12 pt, un único acento lima en subrayados o separadores. Portada en verde oscuro con logo blanco o lima.
-- **Posts de una sola imagen**: registro expresivo, mismas reglas que un slide de carrusel (ver `thc-carrusel-caso`), 1080 × 1350 o 1080 × 1080.
+- **Posts de una sola imagen**: registro expresivo, con las reglas de `thc-estilos` para piezas de redes (formatos en `guia/05-formatos-y-layouts.md`), 1080 × 1350 o 1080 × 1080.
 - **Webs, landings y emails**: usa la skill `thc-web`.
 
 ## Contenido

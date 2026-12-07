@@ -12,7 +12,7 @@
     {
       "name": "comunicacion",
       "source": "./plugins/comunicacion",
-      "description": "Webs, carruseles de casos in-company y presentaciones de The Hero Camp. Toman la marca del plugin marca (thc-estilos)."
+      "description": "Webs y presentaciones de The Hero Camp. Toman la marca del plugin marca (thc-estilos)."
     }
   ]
 }

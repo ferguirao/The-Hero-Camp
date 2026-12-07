@@ -2,7 +2,7 @@
 
 Cómo escribe The Hero Camp en cualquier pieza: una web, una slide, un carrusel, un post, un email. Vale igual que el resto de la guía: si una skill de formato dice otra cosa sobre cómo se escribe, manda este capítulo.
 
-Este capítulo reúne lo que ya estaba repartido por el repositorio (el concepto de marca, las reglas de escritura de `thc-carrusel-caso` y de `thc-presentaciones`) y lo ordena. Lo que todavía no está decidido (posicionamiento por audiencia, vocabulario propio, tratamiento por país) está al final, en "Pendiente": no se rellena de memoria.
+Este capítulo reúne lo que ya estaba repartido por el repositorio (el concepto de marca, las reglas de escritura de las skills de formato, incluida la de carruseles que se retiró en la 0.6) y lo ordena. Lo que todavía no está decidido (posicionamiento por audiencia, vocabulario propio, tratamiento por país) está al final, en "Pendiente": no se rellena de memoria.
 
 ## La voz sale del concepto
 

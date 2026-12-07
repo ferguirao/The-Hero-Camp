@@ -45,7 +45,7 @@ Sigue los pasos en orden. Cada uno estrecha las opciones del siguiente.
 
 ## Si hay una skill de aplicación
 
-Las skills de un formato concreto (`thc-web`, `thc-presentaciones`, `thc-carrusel-caso`) deciden estructura y componentes de su formato. Los colores, las fuentes, el logo y los garabatos salen siempre de esta guía; si una skill de aplicación da otro valor, manda esta guía (ver `guia/decisiones.md`, punto 1).
+Las skills de un formato concreto (`thc-web`, `thc-presentaciones`) deciden estructura y componentes de su formato. Los colores, las fuentes, el logo y los garabatos salen siempre de esta guía; si una skill de aplicación da otro valor, manda esta guía (ver `guia/decisiones.md`, punto 1).
 
 ## El texto también es marca
 
