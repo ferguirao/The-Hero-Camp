@@ -15,16 +15,17 @@ Tratamiento, proporciones y patrones de composición: `thc-estilos` (`guia/09-fo
 python3 buscar-foto.py temas
 python3 buscar-foto.py buscar --uso lado-foto --orientacion vertical --con-avisos
 python3 buscar-foto.py buscar --tema ia-y-sistemas --destacadas
-python3 buscar-foto.py buscar --texto "pizarra post-it" --sin-personas
+python3 buscar-foto.py buscar --texto "pizarra post-it" --sin-caras
 python3 buscar-foto.py usar pizarra-7984479 --a img/
 ```
 
 1. Decide primero **qué uso** pide el hueco (tabla de abajo) y filtra por él.
 2. Afina por **tema** o **texto** según lo que dice la slide o la sección. La foto tiene que decir algo de ese contenido; si se puede quitar sin perder nada, sobra.
 3. **Abre la imagen** (`fotos/NOMBRE.jpg`) antes de decidir: el índice describe, no sustituye a mirarla.
-4. Lee sus **avisos** (`--con-avisos`) y respétalos. Las marcadas `REVISAR` no se usan sin decir por qué.
-5. Copia con `usar`: deja la foto en la carpeta de la pieza y repite los avisos.
-6. Si ninguna encaja, **sin foto**: cambia la composición y dilo en la entrega. No busques fuera ni generes una.
+4. **Mejor sin caras.** Prefiere fotos sin rostro: de espaldas, siluetas, manos o sin personas. El buscador las pone primero y marca `[CARAS]` las demás. Una con caras, solo si ninguna sin rostro encaja.
+5. Lee sus **avisos** (`--con-avisos`) y respétalos. Las marcadas `REVISAR` no se usan sin decir por qué.
+6. Copia con `usar`: deja la foto en la carpeta de la pieza y repite los avisos.
+7. Si ninguna encaja, **sin foto**: cambia la composición y dilo en la entrega. No busques fuera ni generes una.
 
 ## Usos
 
@@ -66,7 +67,7 @@ python3 buscar-foto.py usar pizarra-7984479 --a img/
 
 - `producto`: post-its, wireframes, dashboards, móviles con la pantalla en blanco (para poner encima una pantalla propia), tableros.
 - `ia-y-sistemas`: código, terminal, placas, prototipos electrónicos, racks.
-- `equipos`: equipos ante notas y pizarras, conversaciones, talleres, mentoría. Pueden mostrar caras; no se les pone nombre ni se presentan como un entrenador, alumno o cliente concretos.
+- `equipos`: equipos ante notas y pizarras, conversaciones, talleres, mentoría. Muchas muestran caras: busca primero las de espaldas o de manos (`--sin-caras`). Nunca se les pone nombre ni se presentan como un entrenador, alumno o cliente concretos.
 - `oficio`: cuadernos, manos escribiendo, escritorios, trabajo en remoto.
 - `paisaje`: bosques con niebla, carreteras, montañas, mar, dunas, cielos. Solo en separadores, pausas, cierres, portadas o cabecera, nunca como foto principal de un contenido.
 - `texturas`: sombras, papel, madera, formas.
@@ -77,6 +78,7 @@ Las marcadas `destacada` son las mejores de cada tema: empieza por ellas.
 
 - Sin crédito en la pieza. La autoría y la licencia de cada foto están en el índice.
 - Las fotos son para piezas de THC. No se ofrecen sueltas ni como banco a terceros: la licencia de Unsplash no deja montar con ellas un servicio parecido al suyo.
+- Se prefieren fotos sin rostro: de espaldas, siluetas, manos o sin personas. Las caras de una pieza de THC son las de su gente (entrenadores, alumnos, clientes, con fotos propias), no las de un banco.
 - Una persona de banco nunca lleva nombre ni hace de entrenador, alumno, ponente o cliente concretos.
 - Nada de texto encima sin velo. El único velo es verde oscuro y el único filtro, el B/N.
 - En una serie (deck, web, carrusel), el mismo tratamiento para todas y fotos de temperatura parecida.
@@ -84,7 +86,7 @@ Las marcadas `destacada` son las mejores de cada tema: empieza por ellas.
 
 ## Qué hay en la carpeta
 
-- `indice.json`: una entrada por foto con `nombre`, `archivo`, `tema`, `estilo`, `escena`, `tags`, `para` (para qué la eligieron), `orientacion`, `ancho`, `alto`, `usos`, `personas`, `tono`, `destacada`, `avisos`, `revisar` (si toca), `fuente`, `autor`, `licencia` y `enlace`.
+- `indice.json`: una entrada por foto con `nombre`, `archivo`, `tema`, `estilo`, `escena`, `tags`, `para` (para qué la eligieron), `orientacion`, `ancho`, `alto`, `usos`, `personas`, `caras` (si se ven rostros), `tono`, `destacada`, `avisos`, `revisar` (si toca), `fuente`, `autor`, `licencia` y `enlace`.
 - `fotos/`: las fotos.
 - `buscar-foto.py`: búsqueda y copia.
 
