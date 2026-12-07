@@ -63,7 +63,7 @@ Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los
 
 ## Sin foto
 
-Que haya foto depende de lo que pida la pieza, no de la plantilla. Si la referencia lleva foto y no hay ninguna, cambia el recurso por otro de las fichas que no la necesite:
+Que haya foto depende de lo que pida la pieza, no de la plantilla. Si la referencia lleva foto y no hay ninguna propia, primero mira si es una foto de ambiente o concepto (hero de campaña, tarjeta de programa, banda de paso, fondo con velo): esas se eligen del banco de la marca con `buscar-foto.py banco` y `usar` de `thc-estilos` (sin red ni clave; si ninguna encaja y hay clave, Pexels o Pixabay con `buscar`), se copian a la carpeta de imágenes de la página y se colocan con la proporción y el tratamiento de `guia/09-fotografia.md`; el crédito va en el pie (`Fotos: NOMBRE en Pexels`, con enlace a la biblioteca). **Nunca** para el muro de retratos, el equipo, los alumnos ni los clientes. Si ninguna del banco encaja y no hay clave (`PEXELS_API_KEY` o `PIXABAY_KEY`) o red, dilo en la entrega y haz lo de abajo. Si la foto no es de ambiente, o no hay ninguna, cambia el recurso por otro de las fichas que no la necesite:
 
 - **Hero:** el centrado de `curso` (chips, titular, botones y, si hay, una fila de caras) o el de `blog` (titular centrado con la expresión en caja lima). No dejes el hueco de la columna derecha.
 - **Resto de secciones:** pasos numerados, cifras, pestañas con cita, acordeón, chips o tarjetas sin foto.

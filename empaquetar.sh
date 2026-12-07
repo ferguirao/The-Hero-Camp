@@ -37,4 +37,5 @@ for z in dist/*.zip; do
     echo "ERROR: $z tiene rutas con caracteres no válidos:"; unzip -Z1 "$z" | LC_ALL=C grep '[^A-Za-z0-9._/-]'; exit 1
   fi
 done
-ls -1 dist
+# Tamaño de cada zip (claude.ai no documenta un límite en MB; si una subida falla por tamaño, ver marca/fotografia/banco/README.md)
+for z in dist/*.zip; do printf '%s  %s MB\n' "$z" "$(du -m "$z" | cut -f1)"; done

@@ -15,3 +15,7 @@ Fotos para ilustrar los patrones de `guia/09-fotografia.md` y la lámina `ejempl
 
 - No es un banco de imágenes: la licencia y el autor de las fotos de la web no están documentados, así que solo ilustran los patrones y no se usan en piezas nuevas (`guia/decisiones.md`).
 - Los retratos del equipo son personas reales: úsalos solo en piezas de THC y con su permiso.
+
+## Banco
+
+`banco/` es otra cosa: 18 fotos de Pexels con licencia y crédito (`banco/ORIGEN.md`), con `banco/indice.json`. Estas sí se usan en piezas nuevas (`guia/09-fotografia.md`, "Banco de la marca").

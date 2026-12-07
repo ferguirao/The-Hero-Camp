@@ -58,9 +58,10 @@ Con `guia/maquetacion.md` y `guia/diseno-elegante.md`: layouts del tema (`portad
 **Sin fotos.** Lo normal es que el material no traiga fotos, y la referencia se apoya mucho en ellas. Sin foto:
 
 - Muchas slides de la referencia que en las hojas parecen imagen están hechas en HTML y SVG: solo 31 de las 88 llevan foto o captura. La columna «Imagen» de la tabla de `referencia/README.md` dice cuáles se pueden copiar sin material; empieza por esas.
-- No dejes huecos grises de foto en la entrega. Una slide que pedía foto cambia de composición, y la foto se pide al entregar.
+- **Fotos de ambiente o concepto: primero el banco de la marca.** Para separadores, pausas, `lado-foto` o `foto-mensaje` de una idea (no de una persona ni de una sesión de THC), elige del banco con `buscar-foto.py banco --uso pausa` de `thc-estilos` (sin red ni clave; respeta los `avisos` y no uses las marcadas `revisar` sin decírselo a la persona) y copia la elegida con `usar NOMBRE --a public/img/nombre.jpg`, que apunta el crédito en `ORIGEN.md`. Si ninguna encaja y hay red y clave (`PEXELS_API_KEY` o `PIXABAY_KEY`), `buscar` y `descargar` (condiciones en `guia/09-fotografia.md`); en B/N y con velo verde oscuro al 78 % si lleva texto. Una slide final (o las notas) con el crédito `Foto de NOMBRE en Pexels`. Una foto de banco no es retrato, ni el ponente, ni un cliente, ni «la sesión».
+- No dejes huecos grises de foto en la entrega. Una slide que pedía foto y no puede llevar una de banco (ninguna del banco encaja, o porque es de personas) cambia de composición, y la foto se pide al entregar.
 - Persona sin retrato: el nombre como titular grande y su recorrido como visual (una línea de tiempo, una cifra de su historia), no un `lado-foto` vacío.
-- Las pausas de ritmo que en la referencia son fotos a sangre se hacen con una frase o una cifra a toda la slide sobre verde oscuro, lima o verde claro, o con una ilustración de línea grande de la marca en portada, separador o cierre.
+- Las pausas de ritmo que en la referencia son fotos a sangre se hacen, si hay foto de banco de ambiente, a sangre con velo; si no, con una frase o una cifra a toda la slide sobre verde oscuro, lima o verde claro, o con una ilustración de línea grande de la marca en portada, separador o cierre.
 - Las fotos de `marca/fotografia/` no se usan en piezas nuevas (`marca/guia/decisiones.md`, punto 14).
 
 ### 5. Revisa y entrega
