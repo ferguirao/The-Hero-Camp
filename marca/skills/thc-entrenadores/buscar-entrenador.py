@@ -24,7 +24,7 @@ def cargar():
 def linea(e):
     cargo = f"{e['rol']} · {e['empresa']}"
     aviso = "" if e["cargo_confirmado"] else "  [cargo por confirmar]"
-    foto = e["retrato"] or "SIN RETRATO"
+    foto = f"{e['retrato']}, {e['resolucion']}" if e["retrato"] else "SIN RETRATO"
     return f"{e['id']:32} {e['nombre']} — {cargo}{aviso}  ({foto})"
 
 
@@ -57,9 +57,13 @@ def usar(a):
     dest.mkdir(parents=True, exist_ok=True)
     shutil.copy2(AQUI / e["retrato"], dest / Path(e["retrato"]).name)
     w, h = e["retrato_px"]
-    print(f"Retrato copiado: {dest / Path(e['retrato']).name} ({w} × {h} px)")
-    if max(w, h) < 600:
-        print("AVISO: retrato pequeño. Úsalo en fichas, miniaturas o avatares, no a sangre ni a gran tamaño.")
+    print(f"Retrato copiado: {dest / Path(e['retrato']).name} ({w} × {h} px, resolución {e['resolucion']})")
+    if e["resolucion"] == "miniatura":
+        print("AVISO: solo miniatura. Úsalo como avatar pequeño y pide el original si la pieza se publica.")
+    elif e["resolucion"] == "media":
+        print("AVISO: resolución media. Vale para tarjetas, fichas y fotos de apoyo en slides; no a sangre.")
+    for av in e.get("avisos_retrato", []):
+        print(f"AVISO: {av}")
 
 
 p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
