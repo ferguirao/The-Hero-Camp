@@ -220,7 +220,7 @@ La skill `thc-fotos` (`marca/skills/thc-fotos/`) tiene 93 fotos de Unsplash, Pex
 - **Usos**: `hero-web` (cabecera de una web), `portada`, `tarjeta-web`, `lado-foto` (foto a un lado y texto al otro), `foto-mensaje` (foto de fondo con velo y texto encima), `separador`, `pausa`, `cierre` y `fondo-textura`. Qué uso pide cada pieza, en el `SKILL.md` de `thc-fotos`.
 - **Tratamiento**: el de esta guía. Con texto encima, B/N y velo verde oscuro al 78 %. Las fotos con color fuera de la paleta (lo dice su aviso) van en B/N o con velo.
 - **Personas**: las fotos de banco pueden mostrar equipos, reuniones o talleres (decisión 34). Lo que no se hace es ponerles nombre ni presentarlas como un entrenador, un alumno o un cliente concretos. Para un entrenador, `thc-entrenadores`.
-- **Sin crédito**: las licencias de Unsplash, Pexels y Pixabay no lo exigen y THC no lo pone (decisión 34). Lo que no se permite es redistribuir las fotos sueltas o como banco: el repositorio y sus releases son privados mientras el banco lleve fotos de Unsplash.
+- **Sin crédito**: las licencias de Unsplash, Pexels y Pixabay no lo exigen y THC no lo pone (decisión 34). Las fotos son para piezas de THC: no se ofrecen sueltas ni como banco a terceros (la licencia de Unsplash no deja montar con ellas un servicio parecido al suyo).
 - Los `avisos` de cada foto se respetan (texto legible, marcas, color). Las marcadas `revisar` no se usan sin decir por qué dudamos.
 - Si ninguna encaja, la pieza va sin foto y se dice al entregar. No se busca fuera ni se genera una.
 - En una serie, un solo tratamiento y fotos de temperatura parecida.

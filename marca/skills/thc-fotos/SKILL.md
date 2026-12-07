@@ -76,7 +76,7 @@ Las marcadas `destacada` son las mejores de cada tema: empieza por ellas.
 ## Reglas
 
 - Sin crédito en la pieza. La autoría y la licencia de cada foto están en el índice.
-- Las fotos no se redistribuyen sueltas ni como banco: la licencia de Unsplash no lo permite. Por eso el repositorio y sus releases son privados mientras el banco lleve fotos de Unsplash.
+- Las fotos son para piezas de THC. No se ofrecen sueltas ni como banco a terceros: la licencia de Unsplash no deja montar con ellas un servicio parecido al suyo.
 - Una persona de banco nunca lleva nombre ni hace de entrenador, alumno, ponente o cliente concretos.
 - Nada de texto encima sin velo. El único velo es verde oscuro y el único filtro, el B/N.
 - En una serie (deck, web, carrusel), el mismo tratamiento para todas y fotos de temperatura parecida.
