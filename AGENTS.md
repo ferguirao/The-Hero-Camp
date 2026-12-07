@@ -30,7 +30,7 @@ Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf
 | Una regla de uso | `marca/guia/<tema>.md` y su resumen en `DESIGN.md`; si cierra una duda, `decisiones.md` | `./empaquetar.sh` |
 | Un logo, garabato o icono | `marca/logos/`, `marca/ilustraciones/` (+ `indice.json`), `marca/iconos/` (+ `indice.json`) | Láminas si salen en ellas, `./empaquetar.sh` |
 | Cómo se aplica la marca a cualquier pieza | `marca/skills/thc-estilos/SKILL.md` | `./empaquetar.sh` |
-| Una skill de formato (web, presentaciones, carrusel) | `plugins/comunicacion/skills/<skill>/` | Los casos de `evals/` de esa skill, antes y después (`evals/README.md`), y `./empaquetar.sh` |
+| Una skill de formato (web, presentaciones) | `plugins/comunicacion/skills/<skill>/` | Los casos de `evals/` de esa skill, antes y después (`evals/README.md`), y `./empaquetar.sh` |
 | Cómo se escribe (voz, titulares, lo que no se escribe) | `marca/guia/12-voz-y-escritura.md` y su resumen en `DESIGN.md` | `./empaquetar.sh` |
 | Un caso de prueba o la rúbrica | `evals/` | Nada: no va en los `.zip` |
 | Una skill nueva | ver "Añadir una skill" en el [README](README.md) | `./empaquetar.sh` y `marketplace.json` si es un plugin nuevo |
@@ -38,7 +38,7 @@ Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf
 ## Reglas
 
 - **Ningún valor de marca fuera de `marca/`.** Las skills de `plugins/` no llevan hex ni tamaños propios: remiten a `thc-estilos` y a `marca/`. Las plantillas HTML los reciben por los bloques sincronizados.
-- **`dist/` no se versiona.** Los `.zip` los genera el CI en cada PR (artefacto descargable) y se publican en Releases solos: al llegar a `main` una versión nueva en los `plugin.json`, `release.yml` crea la etiqueta `vX.Y.Z` y la release con los cuatro zips (si esa versión ya tiene release, no hace nada). Para publicar, sube la versión en el PR; no se crean etiquetas a mano. Comprueba antes de cerrar lo mismo que el CI: `python3 scripts/sincronizar-plantillas.py --check`, `python3 -I scripts/comprobar-hex.py` y `./empaquetar.sh`.
+- **`dist/` no se versiona.** Los `.zip` los genera el CI en cada PR (artefacto descargable) y se publican en Releases solos: al llegar a `main` una versión nueva en los `plugin.json`, `release.yml` crea la etiqueta `vX.Y.Z` y la release con los zips (si esa versión ya tiene release, no hace nada; mientras la versión empiece por 0, la release sale marcada como beta). Para publicar, sube la versión en el PR; no se crean etiquetas a mano. Comprueba antes de cerrar lo mismo que el CI: `python3 scripts/sincronizar-plantillas.py --check`, `python3 -I scripts/comprobar-hex.py` y `./empaquetar.sh`.
 - **El CI** (`.github/workflows/ci.yml`) falla si las plantillas no están sincronizadas, si una skill lleva hex propios (salvo el sticky, decisión 20), si las versiones de los plugins no coinciden o si un zip pasa de 200 archivos o tiene rutas inválidas.
 - **Versión**: si cambia algo que llega a quien usa los plugins, sube la versión en `marca/.claude-plugin/plugin.json` y `plugins/<area>/.claude-plugin/plugin.json` (hoy van a la par).
 - **No muevas carpetas** de `marca/` ni de `plugins/`: las rutas las usan `empaquetar.sh`, `sincronizar-plantillas.py`, los generadores, `marketplace.json` y los `SKILL.md`. Si hace falta, propónlo antes.

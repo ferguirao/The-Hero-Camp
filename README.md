@@ -1,6 +1,6 @@
 # The Hero Camp · marca y skills
 
-Fuente de verdad de la marca de The Hero Camp y skills para que Claude cree material con ella (webs, presentaciones, carruseles, documentos) sin tener que explicárselo cada vez.
+Fuente de verdad de la marca de The Hero Camp y skills para que Claude cree material con ella (webs, presentaciones, documentos y cualquier otra pieza) sin tener que explicárselo cada vez.
 
 ## Por dónde empezar
 
@@ -13,12 +13,12 @@ Fuente de verdad de la marca de The Hero Camp y skills para que Claude cree mate
 El repo separa dos cosas:
 
 - **`marca/`: el branding.** La guía de estilos completa, los tokens, logos, fuentes, ilustraciones, iconos, fotos, láminas de ejemplo, el PDF de referencia y la skill `thc-estilos` para aplicarla a cualquier pieza. **Manda sobre cualquier otro material.**
-- **`plugins/`: las aplicaciones.** Skills de un formato concreto (web, presentaciones, carruseles) que toman la marca de `marca/`.
+- **`plugins/`: las aplicaciones.** Skills de un formato concreto (web, presentaciones) que toman la marca de `marca/`.
 
 | Plugin | Skill | Para qué |
 | --- | --- | --- |
 | `marca` | `thc-estilos` | Cómo aplicar la guía de estilos a cualquier pieza, sea cual sea el formato. Lleva dentro la carpeta `marca/` completa. |
-| `comunicacion` | `thc-carrusel-caso` | Carrusel de LinkedIn/Instagram y texto del post contando una formación in-company. Incluye plantilla HTML. |
+| `marca` | `thc-entrenadores` | Nombre, cargo, empresa y retrato de cada entrenador, con un buscador. Para piezas que presentan a un entrenador concreto. |
 | `comunicacion` | `thc-web` | Webs, landings, campañas y emails con la estructura y los componentes de la web real. Incluye una página de ejemplo con todos los componentes y capturas de la web real (inicio, curso, empresas, blog y más) como referencia. |
 | `comunicacion` | `thc-presentaciones` | Presentaciones de formación y charlas 16:9 en Slidev, fichas de ejercicio, documentos y otras piezas con la marca. Lleva dentro el tema de Slidev, una plantilla de charla, guías de maquetación y la charla de referencia («producto de productos») con sus 88 slides. |
 
@@ -26,7 +26,7 @@ El repo separa dos cosas:
 
 1. Descarga los `.zip` de la [última release](../../releases/latest). Instala siempre `thc-estilos`: las demás dependen de ella. Si tenías `thc-marca`, bórrala: se ha retirado y su contenido está en `marca/` (valores) y en `thc-web` (componentes de página).
 2. En claude.ai, abre la configuración, ve a la sección de Skills y sube cada `.zip`.
-3. Pídele a Claude, por ejemplo: "Haz el carrusel de la formación que hicimos en [empresa]" o "Maqueta esta presentación con la marca de THC".
+3. Pídele a Claude, por ejemplo: "Haz la landing del curso [nombre]" o "Maqueta esta presentación con la marca de THC".
 
 ## Usarlas en Claude Code
 
@@ -63,7 +63,6 @@ plugins/
   comunicacion/                   un plugin por área
     .claude-plugin/plugin.json
     skills/
-      thc-carrusel-caso/          una carpeta por skill: SKILL.md y plantillas/
       thc-web/
       thc-presentaciones/         tema/ (Slidev), plantilla-charla/, guia/, referencia/
 evals/                            casos de prueba y rúbrica para medir lo que generan las skills (no va en los .zip)

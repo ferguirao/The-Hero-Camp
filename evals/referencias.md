@@ -27,10 +27,6 @@ Es listón de las dos cosas: cómo se ve y cómo se ordena el contenido (una pre
 | Datos y gráficos | Curvas dibujadas con anotaciones (15, 16, 19, 20, 21, 60, 82) y cajas de dato (37, 40, 45, 46, 80) |
 | Métodos y procesos | Pasos numerados (bloque 3, 62–73) y loops (30, 32, 33, 68, 79) |
 
-## Carrusel
-
-Pendiente: no hay todavía un carrusel dado por perfecto. Mientras tanto, `carrusel-caso` se juzga solo con la rúbrica.
-
 ## Cómo se usa el listón al juzgar
 
 - **Se compara el nivel, no el parecido.** Una cuenta atrás no tiene que parecerse a la home: tiene que tener su acabado (tipografía, aire, bordes y sombras, jerarquía, ritmo). Solo `web-landing-curso` se compara también en estructura con su página.

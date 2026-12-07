@@ -1,6 +1,6 @@
 {
   "name": "comunicacion",
-  "description": "Webs, carruseles de casos in-company y presentaciones de The Hero Camp. Toman la marca del plugin marca (thc-estilos).",
-  "version": "1.6.0",
+  "description": "Webs y presentaciones de The Hero Camp. Toman la marca del plugin marca (thc-estilos).",
+  "version": "0.6.0",
   "author": { "name": "The Hero Camp" }
 }
