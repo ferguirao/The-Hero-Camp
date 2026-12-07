@@ -40,7 +40,7 @@ Pasa o no pasa. Todas se pueden medir sobre el HTML renderizado o la imagen; las
 | A13 | Web: un primario lima por vista | Además de Contacto en la cabecera |
 | A14 | Web: móvil | A 390 px de ancho se lee todo, los titulares bajan a la escala móvil y nada se sale |
 | A15 | Slides: nunca dos fondos oscuros seguidos | Mirando la hoja de contacto |
-| A16 | Fotos de banco (si las hay) | Solo de ambiente o concepto, nunca como retrato o foto de equipo, alumnos, ponentes, clientes ni de una sesión de THC; descargadas a los assets de la pieza (no enlazadas a la biblioteca) con su `ORIGEN.md`, con el crédito `Foto de NOMBRE en Pexels` (o Pixabay) en la pieza (pie, última slide o texto del post). Si no había clave o red, la entrega lo dice y no hay huecos grises |
+| A16 | Fotos de banco (si las hay) | Salen del banco de la marca (`thc-fotos`), copiadas a la pieza, con el tratamiento de `guia/09-fotografia.md` (B/N y velo verde oscuro si llevan texto) y respetando sus avisos. Ninguna lleva nombre ni hace de entrenador, alumno o cliente concretos; los paisajes, solo en separadores, pausas y cierres. Sin huecos grises: si ninguna encajaba, la entrega lo dice |
 
 ## B. Criterios de calidad
 

@@ -18,4 +18,4 @@ Fotos para ilustrar los patrones de `guia/09-fotografia.md` y la lámina `ejempl
 
 ## Banco
 
-`banco/` es otra cosa: 18 fotos de Pexels con licencia y crédito (`banco/ORIGEN.md`), con `banco/indice.json`. Estas sí se usan en piezas nuevas (`guia/09-fotografia.md`, "Banco de la marca").
+Las fotos para piezas nuevas no están aquí: están en la skill `thc-fotos` (`marca/skills/thc-fotos/`, ver `guia/09-fotografia.md`, "Banco de la marca").

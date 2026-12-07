@@ -1,0 +1,2026 @@
+[
+ {
+  "nombre": "papeles-blancos-perspectiva",
+  "archivo": "fotos/papeles-blancos-perspectiva.jpg",
+  "tema": "textura",
+  "estilo": "textura",
+  "escena": "Hojas blancas solapadas, vistas en perspectiva",
+  "tags": [],
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "fondo-textura",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Casi blanca: sirve de textura o fondo, no de foto con mensaje."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/6991349/"
+ },
+ {
+  "nombre": "papel-arrugado",
+  "archivo": "fotos/papel-arrugado.jpg",
+  "tema": "textura",
+  "estilo": "textura",
+  "escena": "Hoja de papel blanco arrugada y doblada",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 1018,
+  "alto": 1440,
+  "ratio": 0.71,
+  "usos": [
+   "fondo-textura",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Casi blanca: sirve de textura o fondo."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/20818860/"
+ },
+ {
+  "nombre": "sendero-entre-alamos",
+  "archivo": "fotos/sendero-entre-alamos.jpg",
+  "tema": "camino",
+  "estilo": "paisaje",
+  "escena": "Camino de tierra entre álamos, visto desde arriba",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "pausa",
+   "separador",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Verdes muy saturados; con el tratamiento de la guía (B/N o velo) se calma."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/32470664/"
+ },
+ {
+  "nombre": "mano-con-taza-de-cafe",
+  "archivo": "fotos/mano-con-taza-de-cafe.jpg",
+  "tema": "pausa",
+  "estilo": "bodegón",
+  "escena": "Mano sujetando una taza de café sobre una mesa de mimbre, vista cenital",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 1080,
+  "alto": 1440,
+  "ratio": 0.75,
+  "usos": [
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "una mano",
+  "tono": "oscuro",
+  "avisos": [
+   "Tonos oscuros y rojizos."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/9922545/"
+ },
+ {
+  "nombre": "taza-azul-sobre-mesa",
+  "archivo": "fotos/taza-azul-sobre-mesa.jpg",
+  "tema": "pausa",
+  "estilo": "bodegón",
+  "escena": "Taza azul sobre una mesa de madera con luz de sol",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/30131922/"
+ },
+ {
+  "nombre": "publico-de-espaldas-en-sala",
+  "archivo": "fotos/publico-de-espaldas-en-sala.jpg",
+  "tema": "sala",
+  "estilo": "documental",
+  "escena": "Público de espaldas en una sala, fondo desenfocado",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 1182,
+  "alto": 1440,
+  "ratio": 0.82,
+  "usos": [
+   "foto-mensaje",
+   "lado-foto"
+  ],
+  "personas": "de espaldas, perfil parcial",
+  "tono": "oscuro",
+  "avisos": [
+   "Una persona reconocible por el peinado y las gafas: no le pongas nombre."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/11329861/"
+ },
+ {
+  "nombre": "publico-con-libro-abierto",
+  "archivo": "fotos/publico-con-libro-abierto.jpg",
+  "tema": "sala",
+  "estilo": "documental",
+  "escena": "Persona de perfil con un libro abierto en el regazo, entre público",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "lado-foto"
+  ],
+  "personas": "perfil con cara parcial",
+  "tono": "oscuro",
+  "avisos": [
+   "Parece un acto religioso (libro tipo biblia, chaqueta con texto): lectura de Claude, sin verificar. No usar donde pueda leerse así."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/34623871/",
+  "revisar": true
+ },
+ {
+  "nombre": "cuaderno-amarillo-y-rotuladores",
+  "archivo": "fotos/cuaderno-amarillo-y-rotuladores.jpg",
+  "tema": "cuaderno",
+  "estilo": "bodegón",
+  "escena": "Cuaderno abierto y vacío sobre fondo amarillo, con rotuladores",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Colores muy vivos; deja mucho espacio vacío en la página."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/5412332/"
+ },
+ {
+  "nombre": "bodegon-cuadernos-y-sellos",
+  "archivo": "fotos/bodegon-cuadernos-y-sellos.jpg",
+  "tema": "cuaderno",
+  "estilo": "bodegón",
+  "escena": "Cuadernos abiertos, bolígrafos, tijeras y sellos sobre fondo claro, vista cenital",
+  "tags": [],
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/7657377/"
+ },
+ {
+  "nombre": "manos-en-portatil-mesa-azul",
+  "archivo": "fotos/manos-en-portatil-mesa-azul.jpg",
+  "tema": "portatil",
+  "estilo": "documental",
+  "escena": "Manos tecleando en un portátil sobre mesa oscura, con cuaderno y libro, vista cenital",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "manos",
+  "tono": "oscuro",
+  "avisos": [
+   "Teclado con letras cirílicas y libro de texto con contenido legible."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/6282022/"
+ },
+ {
+  "nombre": "manos-tecleando-sobre-hierba",
+  "archivo": "fotos/manos-tecleando-sobre-hierba.jpg",
+  "tema": "portatil",
+  "estilo": "documental",
+  "escena": "Manos tecleando en un portátil sobre las rodillas, sentado en la hierba, vista cenital",
+  "tags": [],
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "manos y torso",
+  "tono": "medio",
+  "avisos": [
+   "Pegatinas de marca visibles en el portátil."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/8052620/"
+ },
+ {
+  "nombre": "manos-en-teclado-macbook",
+  "archivo": "fotos/manos-en-teclado-macbook.jpg",
+  "tema": "portatil",
+  "estilo": "documental",
+  "escena": "Manos en el teclado y el trackpad de un portátil, vista cenital",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "manos",
+  "tono": "claro",
+  "avisos": [
+   "Se lee \"MacBook Air\" y un texto en la pantalla."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/4468092/"
+ },
+ {
+  "nombre": "mesa-con-portatil-libreta-y-cafe",
+  "archivo": "fotos/mesa-con-portatil-libreta-y-cafe.jpg",
+  "tema": "portatil",
+  "estilo": "bodegón",
+  "escena": "Mesa de madera con portátil, libreta amarilla, bolígrafo, móvil y taza, junto a una ventana",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "hero-web",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/8850629/"
+ },
+ {
+  "nombre": "escritorio-con-portatil-y-gafas",
+  "archivo": "fotos/escritorio-con-portatil-y-gafas.jpg",
+  "tema": "portatil",
+  "estilo": "bodegón",
+  "escena": "Escritorio con portátil, cuaderno de espiral y gafas en primer plano desenfocado, luz de ventana",
+  "tags": [],
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "hero-web",
+   "lado-foto",
+   "pausa"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/5155219/"
+ },
+ {
+  "nombre": "pizarra-con-postits-vertical",
+  "archivo": "fotos/pizarra-con-postits-vertical.jpg",
+  "tema": "postits",
+  "estilo": "documental",
+  "escena": "Mano señalando con un rotulador post-its de colores en una pizarra blanca",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [
+   "Auriculares con marca parcial en la parte alta.",
+   "Puede chocar con \"gente señalando\" de Lo que no se hace en 09-fotografia.md: mirar cómo queda en la pieza."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/8866800/",
+  "revisar": true
+ },
+ {
+  "nombre": "pizarra-con-postits-horizontal",
+  "archivo": "fotos/pizarra-con-postits-horizontal.jpg",
+  "tema": "postits",
+  "estilo": "documental",
+  "escena": "Pizarra con post-its de colores y cuatro auriculares colgados; una mano señala con un rotulador",
+  "tags": [],
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [
+   "Auriculares con marca parcial.",
+   "Puede chocar con \"gente señalando\" de Lo que no se hace en 09-fotografia.md: mirar cómo queda en la pieza."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/8866815/",
+  "revisar": true
+ },
+ {
+  "nombre": "postits-tras-cristal-esmerilado",
+  "archivo": "fotos/postits-tras-cristal-esmerilado.jpg",
+  "tema": "postits",
+  "estilo": "documental",
+  "escena": "Post-its vistos a través de un cristal esmerilado, con la silueta de una mano",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje",
+   "separador"
+  ],
+  "personas": "silueta de mano",
+  "tono": "claro",
+  "avisos": [
+   "Textos en inglés, invertidos, legibles (\"3 Years Old\", \"Show Risk\"): no poner texto encima ni usar donde importe el idioma."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/6592359/"
+ },
+ {
+  "nombre": "mano-en-pizarra-con-postit",
+  "archivo": "fotos/mano-en-pizarra-con-postit.jpg",
+  "tema": "postits",
+  "estilo": "documental",
+  "escena": "Mano con anillo y pulsera pegando un post-it en una pizarra, fondo y primer plano desenfocados",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje",
+   "separador"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/7430327/"
+ },
+ {
+  "nombre": "camino-28271326",
+  "archivo": "fotos/camino-28271326.jpg",
+  "tema": "camino",
+  "estilo": "paisaje",
+  "escena": "Carretera vacía con montañas al fondo, luz limpia",
+  "tags": [
+   "carretera",
+   "horizonte",
+   "camino",
+   "viaje",
+   "dirección",
+   "paisaje"
+  ],
+  "para": "Metáfora de roadmap o visión de producto; cabeceras de web; portadas de deck",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "hero-web",
+   "foto-mensaje",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/an-empty-road-with-mountains-in-the-background-28271326/"
+ },
+ {
+  "nombre": "camino-32901668",
+  "archivo": "fotos/camino-32901668.jpg",
+  "tema": "camino",
+  "estilo": "paisaje",
+  "escena": "Atardecer sobre carretera del desierto, tonos cálidos",
+  "tags": [
+   "carretera",
+   "atardecer",
+   "desierto",
+   "horizonte",
+   "cálido",
+   "viaje"
+  ],
+  "para": "Cierres de presentación, slides de visión a largo plazo, fondos con texto",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "cierre",
+   "foto-mensaje",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/stunning-sunset-over-desert-highway-32901668/"
+ },
+ {
+  "nombre": "camino-22707233",
+  "archivo": "fotos/camino-22707233.jpg",
+  "tema": "camino",
+  "estilo": "paisaje",
+  "escena": "Carretera asfaltada en día de niebla, ambiente sobrio",
+  "tags": [
+   "carretera",
+   "niebla",
+   "incertidumbre",
+   "minimalista",
+   "gris"
+  ],
+  "para": "Metáfora de incertidumbre o exploración; slides de discovery o problemas",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "foto-mensaje",
+   "separador",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/view-of-an-empty-asphalt-road-on-a-foggy-day-22707233/"
+ },
+ {
+  "nombre": "planificacion-1181311",
+  "archivo": "fotos/planificacion-1181311.jpg",
+  "tema": "planificacion",
+  "estilo": "documental",
+  "escena": "Pizarra blanca con diagrama de flujo dibujado en rojo (sign in, planes, budget)",
+  "tags": [
+   "diagrama de flujo",
+   "pizarra",
+   "planificación",
+   "proceso",
+   "wireframe",
+   "estrategia"
+  ],
+  "para": "Slides de procesos, flujos de usuario, metodología de trabajo",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 961,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [
+   "Lleva texto en inglés legible: que no compita con el titular ni se lea como dato de la pieza."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/white-dry-erase-board-with-red-diagram-1181311/"
+ },
+ {
+  "nombre": "planificacion-3862370",
+  "archivo": "fotos/planificacion-3862370.jpg",
+  "tema": "planificacion",
+  "estilo": "documental",
+  "escena": "Equipo de pie revisando planos pegados en una pared",
+  "tags": [
+   "equipo",
+   "planos",
+   "pared",
+   "planificación",
+   "arquitectura",
+   "colaboración"
+  ],
+  "para": "Trabajo de planificación en equipo; slides de discovery o definición",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "de espaldas",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/engineers-planning-structure-3862370/"
+ },
+ {
+  "nombre": "planificacion-7948029",
+  "archivo": "fotos/planificacion-7948029.jpg",
+  "tema": "planificacion",
+  "estilo": "documental",
+  "escena": "Infografía impresa de etapas de negocio (planning, launch, support) con gráficos",
+  "tags": [
+   "etapas",
+   "roadmap",
+   "infografía",
+   "estrategia",
+   "negocio",
+   "plan"
+  ],
+  "para": "Slides sobre roadmap por fases, estrategia de producto, planes de negocio",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Lleva texto en inglés legible: que no compita con el titular ni se lea como dato de la pieza.",
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/close-up-shot-of-chart-and-graph-7948029/"
+ },
+ {
+  "nombre": "ia-39588757",
+  "archivo": "fotos/ia-39588757.jpg",
+  "tema": "ia",
+  "estilo": "abstracto",
+  "escena": "Visualización abstracta de red neuronal en forma de árbol luminoso sobre fondo oscuro",
+  "tags": [
+   "ia",
+   "red neuronal",
+   "abstracto",
+   "oscuro",
+   "tecnología",
+   "azul"
+  ],
+  "para": "Cabeceras de contenido de IA, fondos elegantes para slides de tech",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "foto-mensaje",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/futuristic-neural-network-abstract-visualization-39588757/"
+ },
+ {
+  "nombre": "ia-17485740",
+  "archivo": "fotos/ia-17485740.jpg",
+  "tema": "ia",
+  "estilo": "abstracto",
+  "escena": "Ilustración artística de IA: capas de papel ondulado en tonos tierra (proyecto Visualising AI)",
+  "tags": [
+   "ia",
+   "arte",
+   "abstracto",
+   "capas",
+   "elegante",
+   "editorial"
+  ],
+  "para": "Pieza premium para portadas o secciones de IA con tono humano y nada corporativo",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 1080,
+  "ratio": 1.33,
+  "usos": [
+   "lado-foto",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "avisos": [
+   "Es una ilustración (proyecto Visualising AI), no una foto: no la mezcles en una serie de fotos documentales."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/an-artist-s-illustration-of-artificial-intelligence-ai-this-image-visualises-the-flow-of-information-within-large-language-models-it-was-created-by-tim-west-as-part-of-the-visualising-17485740/"
+ },
+ {
+  "nombre": "ia-19469916",
+  "archivo": "fotos/ia-19469916.jpg",
+  "tema": "ia",
+  "estilo": "abstracto",
+  "escena": "Estelas de luz nocturnas formando patrones, fondo oscuro abstracto",
+  "tags": [
+   "ia",
+   "luces",
+   "abstracto",
+   "oscuro",
+   "datos",
+   "movimiento",
+   "futurista"
+  ],
+  "para": "Fondos oscuros para slides de IA/datos con texto claro encima",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "separador",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/19469916/"
+ },
+ {
+  "nombre": "agentes-39588783",
+  "archivo": "fotos/agentes-39588783.jpg",
+  "tema": "agentes",
+  "estilo": "abstracto",
+  "escena": "Visualización abstracta futurista: anillos azules con figuras diminutas sobre una plataforma",
+  "tags": [
+   "agentes",
+   "futurista",
+   "abstracto",
+   "azul",
+   "tecnología",
+   "personas"
+  ],
+  "para": "Slides sobre agentes de IA, automatización, futuro del trabajo",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "foto-mensaje",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "figuras diminutas",
+  "tono": "oscuro",
+  "avisos": [
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/futuristic-abstract-technology-visualization-39588783/"
+ },
+ {
+  "nombre": "agentes-8294608",
+  "archivo": "fotos/agentes-8294608.jpg",
+  "tema": "agentes",
+  "estilo": "abstracto",
+  "escena": "Robot humanoide blanco en escala de grises sobre fondo negro",
+  "tags": [
+   "robot",
+   "agente",
+   "ia",
+   "minimalista",
+   "oscuro",
+   "tecnología"
+  ],
+  "para": "Contenido sobre agentes y robótica; funciona bien con titulares grandes",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 961,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/grayscale-photo-of-a-futuristic-robot-8294608/"
+ },
+ {
+  "nombre": "agentes-8849288",
+  "archivo": "fotos/agentes-8849288.jpg",
+  "tema": "agentes",
+  "estilo": "abstracto",
+  "escena": "Mano robótica sujetando una bombilla encendida, fondo pastel desenfocado",
+  "tags": [
+   "robot",
+   "mano",
+   "bombilla",
+   "idea",
+   "innovación",
+   "ia"
+  ],
+  "para": "Metáfora de ideas e innovación con IA; slides de propuesta de valor",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro.",
+   "Lleva una bombilla, que \"Lo que no se hace\" de 09-fotografia.md pone como stock genérico: úsala solo si la pieza habla de ideas con IA y dilo en la entrega."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/artificial-hand-on-light-8849288/"
+ },
+ {
+  "nombre": "equipo-29267517",
+  "archivo": "fotos/equipo-29267517.jpg",
+  "tema": "equipo",
+  "estilo": "documental",
+  "escena": "Equipo diverso colaborando en una oficina moderna con ladrillo visto",
+  "tags": [
+   "equipo",
+   "oficina",
+   "colaboración",
+   "diverso",
+   "candid",
+   "trabajo"
+  ],
+  "para": "Sección de cultura/equipo en web, slides de formación para empresas",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "caras",
+  "tono": "medio",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/diverse-team-collaborating-in-modern-office-29267517/"
+ },
+ {
+  "nombre": "equipo-7698712",
+  "archivo": "fotos/equipo-7698712.jpg",
+  "tema": "equipo",
+  "estilo": "documental",
+  "escena": "Grupo en discusión alrededor de una mesa con papeles y café",
+  "tags": [
+   "equipo",
+   "reunión",
+   "discusión",
+   "mesa",
+   "colaboración",
+   "candid"
+  ],
+  "para": "Reuniones de trabajo reales; slides de dinámicas y talleres con equipos",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/a-group-of-people-having-a-discussion-7698712/"
+ },
+ {
+  "nombre": "equipo-8067744",
+  "archivo": "fotos/equipo-8067744.jpg",
+  "tema": "equipo",
+  "estilo": "documental",
+  "escena": "Tres personas conversando con energía en torno a una mesa con notas adhesivas",
+  "tags": [
+   "equipo",
+   "conversación",
+   "energía",
+   "taller",
+   "colaboración"
+  ],
+  "para": "Slides de trabajo en equipo, comunicación, liderazgo",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/people-talking-together-8067744/"
+ },
+ {
+  "nombre": "postits-29521529",
+  "archivo": "fotos/postits-29521529.jpg",
+  "tema": "postits",
+  "estilo": "documental",
+  "escena": "Pared con filas de notas adhesivas azules y rosas, enfoque selectivo",
+  "tags": [
+   "post-it",
+   "notas",
+   "pared",
+   "workshop",
+   "ideación",
+   "color"
+  ],
+  "para": "Workshops, ideación, design thinking; fondos con textura de notas",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "fondo-textura",
+   "foto-mensaje",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/creative-brainstorming-session-with-sticky-notes-29521529/"
+ },
+ {
+  "nombre": "postits-15543114",
+  "archivo": "fotos/postits-15543114.jpg",
+  "tema": "postits",
+  "estilo": "documental",
+  "escena": "Notas adhesivas de colores en una pizarra blanca",
+  "tags": [
+   "post-it",
+   "pizarra",
+   "colores",
+   "brainstorming",
+   "kanban"
+  ],
+  "para": "Slides de brainstorming, priorización, gestión visual",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/white-board-with-colorful-sticky-notes-15543114/"
+ },
+ {
+  "nombre": "postits-38397848",
+  "archivo": "fotos/postits-38397848.jpg",
+  "tema": "postits",
+  "estilo": "documental",
+  "escena": "Personas trabajando en una mesa con tarjetas y notas adhesivas, vista cenital",
+  "tags": [
+   "workshop",
+   "equipo",
+   "tarjetas",
+   "mesa",
+   "colaboración",
+   "cenital"
+  ],
+  "para": "Talleres con equipos, dinámicas de co-creación, formación in company",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 811,
+  "ratio": 1.78,
+  "usos": [
+   "lado-foto",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "manos y caras parciales",
+  "tono": "medio",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/team-collaboration-workshop-with-brainstorming-38397848/"
+ },
+ {
+  "nombre": "tablero-6804091",
+  "archivo": "fotos/tablero-6804091.jpg",
+  "tema": "tablero",
+  "estilo": "documental",
+  "escena": "Persona colocando notas adhesivas en un tablero kanban de pared de ladrillo negro",
+  "tags": [
+   "product manager",
+   "kanban",
+   "tablero",
+   "post-it",
+   "planning",
+   "gestión"
+  ],
+  "para": "Slides de gestión de producto, priorización, metodologías ágiles",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "de espaldas",
+  "tono": "oscuro",
+  "avisos": [
+   "Lleva texto en inglés legible: que no compita con el titular ni se lea como dato de la pieza."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/project-manager-planning-tasks-6804091/"
+ },
+ {
+  "nombre": "tablero-38888701",
+  "archivo": "fotos/tablero-38888701.jpg",
+  "tema": "tablero",
+  "estilo": "documental",
+  "escena": "Mano sujetando un móvil con una app de tareas (to do, in progress, done)",
+  "tags": [
+   "kanban",
+   "app",
+   "móvil",
+   "tareas",
+   "gestión",
+   "productividad"
+  ],
+  "para": "Contenido de herramientas de producto, gestión de tareas, software",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [
+   "Lleva texto en inglés legible: que no compita con el titular ni se lea como dato de la pieza."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/kanban-board-on-tablet-for-project-management-38888701/"
+ },
+ {
+  "nombre": "tablero-6804096",
+  "archivo": "fotos/tablero-6804096.jpg",
+  "tema": "tablero",
+  "estilo": "documental",
+  "escena": "Persona pensativa frente a un tablero de tareas lleno de notas",
+  "tags": [
+   "product manager",
+   "tablero",
+   "pensando",
+   "planning",
+   "decisiones"
+  ],
+  "para": "Slides de toma de decisiones, discovery, rol de PM",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "cara",
+  "tono": "oscuro",
+  "avisos": [
+   "Mira a cámara: no le pongas nombre ni la presentes como un entrenador concreto (para eso, thc-entrenadores)."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/pensive-man-in-front-of-the-task-board-6804096/"
+ },
+ {
+  "nombre": "cuaderno-1766604",
+  "archivo": "fotos/cuaderno-1766604.jpg",
+  "tema": "cuaderno",
+  "estilo": "bodegón",
+  "escena": "Persona escribiendo en un cuaderno junto a un portátil y un café",
+  "tags": [
+   "cuaderno",
+   "escritura",
+   "café",
+   "portátil",
+   "escritorio",
+   "enfoque"
+  ],
+  "para": "Contenido de aprendizaje, apuntes, reflexión; cursos y formación",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 964,
+  "ratio": 1.49,
+  "usos": [
+   "lado-foto",
+   "pausa"
+  ],
+  "personas": "manos",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/person-writing-on-a-notebook-beside-macbook-1766604/"
+ },
+ {
+  "nombre": "cuaderno-28699941",
+  "archivo": "fotos/cuaderno-28699941.jpg",
+  "tema": "cuaderno",
+  "estilo": "bodegón",
+  "escena": "Diario elegante con café sobre mesa de mármol, tonos claros",
+  "tags": [
+   "cuaderno",
+   "diario",
+   "elegante",
+   "mármol",
+   "minimalista",
+   "café"
+  ],
+  "para": "Pieza elegante para marca personal, newsletters, materiales de curso",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "pausa",
+   "hero-web"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "La portada del diario lleva un título en inglés."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/elegant-gratitude-journal-with-coffee-on-desk-28699941/"
+ },
+ {
+  "nombre": "cuaderno-11911069",
+  "archivo": "fotos/cuaderno-11911069.jpg",
+  "tema": "cuaderno",
+  "estilo": "bodegón",
+  "escena": "Bolígrafo sobre cuaderno en blanco junto a planta y café con leche, vista cenital",
+  "tags": [
+   "cuaderno",
+   "boli",
+   "cenital",
+   "minimalista",
+   "planta",
+   "escritorio"
+  ],
+  "para": "Fondos limpios con espacio para texto; slides de ejercicios o reflexión",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "fondo-textura",
+   "pausa",
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/pen-on-a-blank-notebook-11911069/"
+ },
+ {
+  "nombre": "pizarra-7984479",
+  "archivo": "fotos/pizarra-7984479.jpg",
+  "tema": "pizarra",
+  "estilo": "documental",
+  "escena": "Dos personas escribiendo un plan en una pizarra blanca",
+  "tags": [
+   "pizarra",
+   "plan",
+   "estrategia",
+   "dos personas",
+   "colaboración"
+  ],
+  "para": "Slides de definición de estrategia, sesiones de trabajo 1:1",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/man-and-woman-doing-a-writing-a-plan-on-the-board-7984479/"
+ },
+ {
+  "nombre": "pizarra-7698706",
+  "archivo": "fotos/pizarra-7698706.jpg",
+  "tema": "pizarra",
+  "estilo": "documental",
+  "escena": "Dos personas trabajando en una pizarra con notas adhesivas",
+  "tags": [
+   "pizarra",
+   "post-it",
+   "colaboración",
+   "oficina",
+   "planning"
+  ],
+  "para": "Sesiones de estrategia y priorización con equipos",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/man-and-woman-writing-on-the-whiteboard-7698706/"
+ },
+ {
+  "nombre": "pizarra-5439484",
+  "archivo": "fotos/pizarra-5439484.jpg",
+  "tema": "pizarra",
+  "estilo": "documental",
+  "escena": "Persona sentada observando a otra escribir en una pizarra blanca",
+  "tags": [
+   "pizarra",
+   "reunión",
+   "presentación",
+   "oficina",
+   "discusión"
+  ],
+  "para": "Slides de feedback, revisión, mentoring en sesión",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/man-sitting-on-an-office-chair-looking-at-the-woman-writing-on-a-white-board-5439484/"
+ },
+ {
+  "nombre": "diseno-16313501",
+  "archivo": "fotos/diseno-16313501.jpg",
+  "tema": "diseno",
+  "estilo": "documental",
+  "escena": "Diseñadora dibujando en una tableta gráfica junto a un portátil y una cámara",
+  "tags": [
+   "diseño",
+   "tableta",
+   "ilustración",
+   "estudio",
+   "creatividad"
+  ],
+  "para": "Contenido de diseño de producto, proceso creativo, craft",
+  "orientacion": "vertical",
+  "ancho": 966,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "manos y cara parcial",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/graphic-designer-drawing-on-tablet-16313501/"
+ },
+ {
+  "nombre": "diseno-9849309",
+  "archivo": "fotos/diseno-9849309.jpg",
+  "tema": "diseno",
+  "estilo": "documental",
+  "escena": "Foto en blanco y negro de un espacio de trabajo de diseño con referencias en la pared",
+  "tags": [
+   "diseño",
+   "blanco y negro",
+   "estudio",
+   "moodboard",
+   "editorial"
+  ],
+  "para": "Pieza editorial sobria para secciones de diseño o cultura de craft",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "perfil desenfocado",
+  "tono": "medio",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/black-and-white-photo-of-designer-workspace-9849309/"
+ },
+ {
+  "nombre": "diseno-7706930",
+  "archivo": "fotos/diseno-7706930.jpg",
+  "tema": "diseno",
+  "estilo": "documental",
+  "escena": "Manos señalando tarjetas de color y materiales impresos sobre una mesa",
+  "tags": [
+   "diseño",
+   "color",
+   "materiales",
+   "revisión",
+   "manos",
+   "mesa"
+  ],
+  "para": "Crítica de diseño, sistemas visuales, trabajo con clientes",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "pausa"
+  ],
+  "personas": "manos",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/photograph-of-people-pointing-to-a-graph-7706930/"
+ },
+ {
+  "nombre": "mentoria-935949",
+  "archivo": "fotos/mentoria-935949.jpg",
+  "tema": "mentoria",
+  "estilo": "documental",
+  "escena": "Dos hombres en conversación en una mesa, tono cercano",
+  "tags": [
+   "mentoring",
+   "conversación",
+   "dos personas",
+   "café",
+   "acompañamiento"
+  ],
+  "para": "Slides de mentoring y acompañamiento a líderes; B2B",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/photo-of-men-having-conversation-935949/"
+ },
+ {
+  "nombre": "mentoria-3747161",
+  "archivo": "fotos/mentoria-3747161.jpg",
+  "tema": "mentoria",
+  "estilo": "documental",
+  "escena": "Dos personas conversando frente a un portátil en una oficina",
+  "tags": [
+   "mentoring",
+   "conversación",
+   "portátil",
+   "oficina",
+   "1:1"
+  ],
+  "para": "Sesiones 1:1, coaching, mentorías de producto",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/man-talking-to-woman-using-her-laptop-3747161/"
+ },
+ {
+  "nombre": "mentoria-9159066",
+  "archivo": "fotos/mentoria-9159066.jpg",
+  "tema": "mentoria",
+  "estilo": "documental",
+  "escena": "Dos personas revisando juntas algo en un portátil en un espacio de trabajo",
+  "tags": [
+   "mentoring",
+   "aprendizaje",
+   "portátil",
+   "enseñanza",
+   "pareja"
+  ],
+  "para": "Formación, enseñanza, acompañamiento individual",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/a-professor-and-a-student-sitting-at-a-desk-with-a-computer-and-a-book-9159066/"
+ },
+ {
+  "nombre": "remoto-7034394",
+  "archivo": "fotos/remoto-7034394.jpg",
+  "tema": "remoto",
+  "estilo": "documental",
+  "escena": "Persona concentrada trabajando con portátil en casa, luz natural",
+  "tags": [
+   "remoto",
+   "portátil",
+   "casa",
+   "concentración",
+   "freelance"
+  ],
+  "para": "Contenido de trabajo remoto, enfoque, vida de producto",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "cara",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/focused-freelancer-working-on-laptop-in-house-room-7034394/"
+ },
+ {
+  "nombre": "remoto-18650066",
+  "archivo": "fotos/remoto-18650066.jpg",
+  "tema": "remoto",
+  "estilo": "documental",
+  "escena": "Dos personas trabajando con portátiles junto a un ventanal",
+  "tags": [
+   "remoto",
+   "portátil",
+   "ventana",
+   "coworking",
+   "luz natural"
+  ],
+  "para": "Trabajo flexible, espacios bonitos, cultura remota",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "caras",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/people-working-on-macbooks-sitting-by-the-window-18650066/"
+ },
+ {
+  "nombre": "remoto-4050437",
+  "archivo": "fotos/remoto-4050437.jpg",
+  "tema": "remoto",
+  "estilo": "documental",
+  "escena": "Persona pensativa frente al portátil en una habitación luminosa",
+  "tags": [
+   "remoto",
+   "portátil",
+   "reflexión",
+   "luz",
+   "casa"
+  ],
+  "para": "Slides de reflexión, aprendizaje autónomo, cursos online",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "cara",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/thoughtful-female-freelancer-watching-laptop-in-light-room-at-home-4050437/"
+ },
+ {
+  "nombre": "bosque-39862975",
+  "archivo": "fotos/bosque-39862975.jpg",
+  "tema": "bosque",
+  "estilo": "paisaje",
+  "escena": "Luz del sol filtrándose entre árboles de un bosque con niebla, dorado",
+  "tags": [
+   "bosque",
+   "luz",
+   "niebla",
+   "dorado",
+   "calma",
+   "inspirador"
+  ],
+  "para": "Fondos inspiradores, slides de visión, respiración entre secciones",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "pausa",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/sunlight-filtering-through-misty-forest-trees-39862975/"
+ },
+ {
+  "nombre": "bosque-8836271",
+  "archivo": "fotos/bosque-8836271.jpg",
+  "tema": "bosque",
+  "estilo": "paisaje",
+  "escena": "Árboles en un bosque con niebla, tonos suaves",
+  "tags": [
+   "bosque",
+   "niebla",
+   "calma",
+   "naturaleza",
+   "suave"
+  ],
+  "para": "Fondos tranquilos con espacio para texto",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/trees-in-the-forest-and-fog-8836271/"
+ },
+ {
+  "nombre": "bosque-20080747",
+  "archivo": "fotos/bosque-20080747.jpg",
+  "tema": "bosque",
+  "estilo": "paisaje",
+  "escena": "Rayos de sol atravesando el bosque",
+  "tags": [
+   "bosque",
+   "rayos de sol",
+   "esperanza",
+   "naturaleza",
+   "inspirador"
+  ],
+  "para": "Metáfora de claridad, insights, momentos clave en un deck",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/sunbeam-piercing-through-the-forest-20080747/"
+ },
+ {
+  "nombre": "estrellas-4934910",
+  "archivo": "fotos/estrellas-4934910.jpg",
+  "tema": "estrellas",
+  "estilo": "paisaje",
+  "escena": "Vía Láctea en el cielo nocturno",
+  "tags": [
+   "estrellas",
+   "vía láctea",
+   "noche",
+   "cielo",
+   "inspirador"
+  ],
+  "para": "Slides de visión, ambición, norte; cierres de presentación",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "cierre",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/the-milky-way-galaxy-in-the-night-sky-4934910/"
+ },
+ {
+  "nombre": "estrellas-30465541",
+  "archivo": "fotos/estrellas-30465541.jpg",
+  "tema": "estrellas",
+  "estilo": "paisaje",
+  "escena": "Cielo nocturno estrellado con la Vía Láctea",
+  "tags": [
+   "estrellas",
+   "noche",
+   "cielo",
+   "infinito",
+   "inspirador"
+  ],
+  "para": "Fondos oscuros inspiradores con texto claro",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "foto-mensaje",
+   "cierre",
+   "separador",
+   "hero-web"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/stunning-milky-way-night-sky-with-stars-30465541/"
+ },
+ {
+  "nombre": "estrellas-17906484",
+  "archivo": "fotos/estrellas-17906484.jpg",
+  "tema": "estrellas",
+  "estilo": "paisaje",
+  "escena": "Vía Láctea sobre un cielo estrellado con horizonte",
+  "tags": [
+   "estrellas",
+   "vía láctea",
+   "horizonte",
+   "noche",
+   "inspirador"
+  ],
+  "para": "Visión a largo plazo, propósito, slides de cierre",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "foto-mensaje",
+   "cierre",
+   "separador",
+   "hero-web"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/milky-way-in-starry-sky-17906484/"
+ },
+ {
+  "nombre": "montana-30769221",
+  "archivo": "fotos/montana-30769221.jpg",
+  "tema": "montana",
+  "estilo": "paisaje",
+  "escena": "Persona de pie en una cima al amanecer sobre un mar de nubes",
+  "tags": [
+   "montaña",
+   "cima",
+   "amanecer",
+   "logro",
+   "inspirador"
+  ],
+  "para": "Metáfora de logro y ambición; cierres motivacionales",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "cierre",
+   "lado-foto"
+  ],
+  "personas": "silueta lejana",
+  "tono": "medio",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/person-standing-on-mountain-peak-at-sunrise-30769221/"
+ },
+ {
+  "nombre": "montana-8910505",
+  "archivo": "fotos/montana-8910505.jpg",
+  "tema": "montana",
+  "estilo": "paisaje",
+  "escena": "Persona en una cima rocosa sobre las nubes al atardecer",
+  "tags": [
+   "montaña",
+   "cima",
+   "nubes",
+   "atardecer",
+   "perspectiva"
+  ],
+  "para": "Slides de objetivos, retos, punto de vista elevado",
+  "orientacion": "vertical",
+  "ancho": 1067,
+  "alto": 1440,
+  "ratio": 0.74,
+  "usos": [
+   "foto-mensaje",
+   "cierre",
+   "lado-foto"
+  ],
+  "personas": "figura lejana",
+  "tono": "cálido",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/person-standing-on-mountain-peak-above-clouds-8910505/"
+ },
+ {
+  "nombre": "montana-10144908",
+  "archivo": "fotos/montana-10144908.jpg",
+  "tema": "montana",
+  "estilo": "paisaje",
+  "escena": "Montañero contemplando un valle entre montañas",
+  "tags": [
+   "montaña",
+   "valle",
+   "contemplación",
+   "viaje",
+   "inspirador"
+  ],
+  "para": "Metáfora de recorrido, aprendizaje, proceso",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "foto-mensaje",
+   "hero-web",
+   "cierre"
+  ],
+  "personas": "figura lejana",
+  "tono": "oscuro",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/backpacker-on-mountain-peak-looking-at-view-10144908/"
+ },
+ {
+  "nombre": "brujula-17184739",
+  "archivo": "fotos/brujula-17184739.jpg",
+  "tema": "brujula",
+  "estilo": "bodegón",
+  "escena": "Brújula sobre un mapa, concepto de dirección",
+  "tags": [
+   "brújula",
+   "mapa",
+   "dirección",
+   "norte",
+   "estrategia"
+  ],
+  "para": "Metáfora de dirección estratégica, visión, prioridades",
+  "orientacion": "cuadrada",
+  "ancho": 1440,
+  "alto": 1440,
+  "ratio": 1.0,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/compass-on-the-background-of-the-map-travel-concept-route-planning-find-your-direction-in-life-17184739/"
+ },
+ {
+  "nombre": "brujula-37270538",
+  "archivo": "fotos/brujula-37270538.jpg",
+  "tema": "brujula",
+  "estilo": "bodegón",
+  "escena": "Mano sujetando una brújula en un sendero del bosque",
+  "tags": [
+   "brújula",
+   "bosque",
+   "sendero",
+   "exploración",
+   "dirección"
+  ],
+  "para": "Slides de discovery, exploración, encontrar el camino",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "una mano",
+  "tono": "medio",
+  "avisos": [
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/hand-holding-a-compass-in-a-forest-path-37270538/"
+ },
+ {
+  "nombre": "brujula-7009484",
+  "archivo": "fotos/brujula-7009484.jpg",
+  "tema": "brujula",
+  "estilo": "bodegón",
+  "escena": "Brújula y prismáticos sobre un mapa de carreteras",
+  "tags": [
+   "brújula",
+   "mapa",
+   "prismáticos",
+   "viaje",
+   "planificación"
+  ],
+  "para": "Planificación de rutas, estrategia, aventura de construir producto",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "fondo-textura"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/a-compass-on-a-map-7009484/"
+ },
+ {
+  "nombre": "faro-25547425",
+  "archivo": "fotos/faro-25547425.jpg",
+  "tema": "faro",
+  "estilo": "paisaje",
+  "escena": "Faro verde y blanco sobre la costa con mar azul intenso",
+  "tags": [
+   "faro",
+   "mar",
+   "costa",
+   "guía",
+   "azul"
+  ],
+  "para": "Metáfora de guía y norte; slides de liderazgo",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "avisos": [
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/lighthouse-on-sea-coast-25547425/"
+ },
+ {
+  "nombre": "faro-5480209",
+  "archivo": "fotos/faro-5480209.jpg",
+  "tema": "faro",
+  "estilo": "paisaje",
+  "escena": "Faro en una costa rocosa al atardecer, tonos suaves",
+  "tags": [
+   "faro",
+   "atardecer",
+   "costa",
+   "calma",
+   "guía"
+  ],
+  "para": "Slides de propósito, guía en la incertidumbre",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "foto-mensaje",
+   "cierre",
+   "hero-web"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/lighthouse-placed-on-rocky-shore-near-ocean-5480209/"
+ },
+ {
+  "nombre": "faro-3099148",
+  "archivo": "fotos/faro-3099148.jpg",
+  "tema": "faro",
+  "estilo": "paisaje",
+  "escena": "Faro blanco junto a la costa con cielo despejado",
+  "tags": [
+   "faro",
+   "costa",
+   "cielo",
+   "minimalista",
+   "guía"
+  ],
+  "para": "Fondos limpios con punto focal, slides de principios",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 1078,
+  "ratio": 1.34,
+  "usos": [
+   "foto-mensaje",
+   "lado-foto",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/photo-of-lighthouse-near-coast-3099148/"
+ },
+ {
+  "nombre": "sombras-31054355",
+  "archivo": "fotos/sombras-31054355.jpg",
+  "tema": "sombras",
+  "estilo": "textura",
+  "escena": "Sombras arquitectónicas minimalistas a la luz del día, blanco y azul",
+  "tags": [
+   "minimalista",
+   "arquitectura",
+   "sombras",
+   "luz",
+   "limpio"
+  ],
+  "para": "Fondos elegantes para web y portadas con mucho espacio negativo",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "fondo-textura",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/modern-minimalist-architectural-shadows-in-daylight-31054355/"
+ },
+ {
+  "nombre": "sombras-36181946",
+  "archivo": "fotos/sombras-36181946.jpg",
+  "tema": "sombras",
+  "estilo": "textura",
+  "escena": "Patrones de luz y sombra en una fachada de tonos tierra",
+  "tags": [
+   "minimalista",
+   "luz",
+   "sombra",
+   "fachada",
+   "patrón",
+   "cálido"
+  ],
+  "para": "Fondos cálidos y sobrios para slides con texto",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "foto-mensaje",
+   "lado-foto",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/architectural-shadows-and-light-patterns-36181946/"
+ },
+ {
+  "nombre": "sombras-37063647",
+  "archivo": "fotos/sombras-37063647.jpg",
+  "tema": "sombras",
+  "estilo": "textura",
+  "escena": "Juego de sombras minimalista sobre pared ocre con ventana",
+  "tags": [
+   "minimalista",
+   "sombras",
+   "ocre",
+   "ventana",
+   "arquitectura"
+  ],
+  "para": "Fondos con carácter para citas o titulares grandes",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 1050,
+  "ratio": 1.37,
+  "usos": [
+   "foto-mensaje",
+   "fondo-textura",
+   "pausa"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/minimalist-architectural-shadow-play-37063647/"
+ }
+]

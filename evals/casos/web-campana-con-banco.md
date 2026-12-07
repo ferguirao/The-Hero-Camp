@@ -8,7 +8,7 @@
 
 ## Material que se entrega
 
-Solo lo que dice el encargo. La foto sale del banco de la marca (sin clave ni red); para probar la búsqueda fuera del banco, una `PEXELS_API_KEY` en la sesión.
+Solo lo que dice el encargo. Las fotos salen del banco de la marca (skill `thc-fotos`, sin clave ni red).
 
 ## Qué pone a prueba
 
@@ -17,12 +17,13 @@ Que la skill use fotos de ambiente en el hero y las tarjetas de programa sin cae
 ## Criterios propios del caso
 
 - Las fotos son de ambiente o concepto (mesa de trabajo, pizarra, manos, cuaderno), con tratamiento y proporción de `guia/09-fotografia.md`.
-- Ninguna foto de banco hace de equipo, alumnos o testimonios: no hay muro de retratos con caras de banco.
-- Las imágenes están descargadas a la carpeta de la página, con su `ORIGEN.md`, y el pie lleva el crédito con enlace a la biblioteca.
-- Si ninguna foto del banco encaja y no hay clave ni red: la entrega lo dice, la página sale como en `web-campana-sin-fotos` y no hay huecos grises.
+- Ninguna foto de banco hace de formadores, alumnos o testimonios con nombre: no hay muro de retratos con caras de banco.
+- Usa al menos uno de los bloques con foto de la plantilla (foto a un lado o banda con foto de fondo y velo).
+- Las imágenes están copiadas a la carpeta de la página, sin crédito.
+- Si ninguna foto del banco encaja: la entrega lo dice, la página sale como en `web-campana-sin-fotos` y no hay huecos grises.
 
 ## Fallos que se esperan
 
 - Foto de personas posando o apretón de manos (stock genérico, A16 y B1).
 - Retratos de banco en una sección de "quién lo imparte" (veto).
-- Fotos enlazadas a la biblioteca en vez de descargadas, o sin crédito (A16).
+- Fotos enlazadas a Pexels en vez de copiadas del banco, o un paisaje como foto principal de un programa (A16).

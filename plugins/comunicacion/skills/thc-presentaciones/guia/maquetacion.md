@@ -62,7 +62,7 @@ Portada y separador, 1 frase. Mensaje, 1 idea. Tarjetas, 3 a 6 de 1 a 2 líneas.
 - Rutas relativas a la sección y **siempre por slot** dentro de layouts (`::foto::`, `::cuerpo::`, `::pantalla::`, `::retrato::`); como atributo de frontmatter no se resuelven.
 - Foto de fondo: `foto-mensaje` con velo oscuro; sin velo solo si la foto ya es oscura o muy limpia.
 - Diagramas de terceros: se acreditan en `fuente`. Siempre que se pueda, **reconstruir** los sencillos (cascadas, cadenas, tablas) en HTML y tokens de marca en vez de pegar la captura.
-- Fotos nuevas: de bibliotecas libres (Pexels, Unsplash, Pixabay), con su crédito en `assets/ORIGEN.md`. Las imágenes de terceros ya extraídas valen solo para uso interno de formación.
+- Fotos nuevas: del banco de la marca (skill `thc-fotos`), sin crédito. Las imágenes de terceros ya extraídas valen solo para uso interno de formación.
 - Máximo 1600 px de lado en assets.
 
 ## Trampas técnicas
