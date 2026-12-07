@@ -1,0 +1,1476 @@
+{
+ "actualizado": "2026-12-07",
+ "origen": "Directorio de entrenadores reunido por Fer a partir de las fichas de cursos de theherocamp.com, perfiles profesionales públicos y la programación de THC",
+ "entrenadores": [
+  {
+   "id": "alejandro-carbajo",
+   "nombre": "Alejandro Carbajo",
+   "rol": "Head of Product",
+   "empresa": "Suntransfers",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/alejandro-carbajo.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/",
+    "https://es.linkedin.com/in/alexcarbajo"
+   ]
+  },
+  {
+   "id": "alejandro-chicharro",
+   "nombre": "Alejandro Chicharro",
+   "rol": "Product Manager, Checkout",
+   "empresa": "Telefónica",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/alejandro-chicharro.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "alejandro-lopez-besteiro",
+   "nombre": "Alejandro López Besteiro",
+   "rol": "Product Designer",
+   "empresa": "Whalar",
+   "cargo_confirmado": true,
+   "verificacion": "Última ficha de curso localizada",
+   "retrato": "fotos/alejandro-lopez-besteiro.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "alejandro-magro",
+   "nombre": "Alejandro Magro",
+   "rol": "Autor de Super Product Designer; cargo actual por confirmar",
+   "empresa": "Eleva AI (según perfil)",
+   "cargo_confirmado": false,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/alejandro-magro.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://www.superproductdesigner.com/",
+   "fuentes": [
+    "https://es.linkedin.com/posts/the-hero-camp_digital-product-designer-%C3%BAltima-plaza-activity-7381569063002660864-kCjC",
+    "https://es.linkedin.com/in/alejandromagro"
+   ]
+  },
+  {
+   "id": "alejandro-malagon",
+   "nombre": "Alejandro Malagón",
+   "rol": "Design Strategist",
+   "empresa": "Propelland",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/alejandro-malagon.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "alexandra-valdivieso",
+   "nombre": "Alexandra Valdivieso",
+   "rol": "Product Design Director",
+   "empresa": "Factorial",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/alexandra-valdivieso.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-designer-pro/",
+    "https://www.alexandravaldivieso.com/about-me"
+   ]
+  },
+  {
+   "id": "alvaro-mattos",
+   "nombre": "Álvaro Mattos",
+   "rol": "Principal Product Manager, Acquisition",
+   "empresa": "KingMakers",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/alvaro-mattos.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-product-manager/"
+   ]
+  },
+  {
+   "id": "ana-carracosa",
+   "nombre": "Ana Carracosa",
+   "rol": "Cofundadora, Research & Service Design",
+   "empresa": "Materia Prima",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/ana-carracosa.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
+   "fuentes": [
+    "https://theherocamp.com/product-discovery-remotetraining/",
+    "https://www.materiaprima.net/"
+   ]
+  },
+  {
+   "id": "andrea-melisa-baudon",
+   "nombre": "Andrea Melisa Baudon",
+   "rol": "Product Designer",
+   "empresa": "American Express Global Business Travel",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y calendario AI Designer Pro",
+   "retrato": "fotos/andrea-melisa-baudon.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-designer-pro/",
+    "https://melbaudon.com/"
+   ]
+  },
+  {
+   "id": "angel-ramos",
+   "nombre": "Ángel Ramos",
+   "rol": "Manager of CX Engineering",
+   "empresa": "DoiT",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/angel-ramos.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager-ed-57-ai-edition/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager-ed-57-ai-edition/",
+    "https://www.doit.com/meet/angel"
+   ]
+  },
+  {
+   "id": "angela-romero",
+   "nombre": "Ángela Romero",
+   "rol": "Product Designer",
+   "empresa": "Frenetic",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/angela-romero.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
+   "fuentes": [
+    "https://theherocamp.com/product-discovery-remotetraining/",
+    "https://es.linkedin.com/in/aromeropd"
+   ]
+  },
+  {
+   "id": "ariadna-gotanegra-galbany",
+   "nombre": "Ariadna Gotanegra Galbany",
+   "rol": "Head of UX (última referencia)",
+   "empresa": "Adevinta Spain",
+   "cargo_confirmado": false,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/ariadna-gotanegra-galbany.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
+   "fuentes": [
+    "https://theherocamp.com/product-discovery-remotetraining/",
+    "https://es.linkedin.com/in/ariadnagotanegra"
+   ]
+  },
+  {
+   "id": "barbara-lopez-garcia",
+   "nombre": "Bárbara López García",
+   "rol": "Senior Director, Product & AI",
+   "empresa": "Lighthouse",
+   "cargo_confirmado": true,
+   "verificacion": "Cargo contrastado con la ficha docente",
+   "retrato": "fotos/barbara-lopez-garcia.jpg",
+   "retrato_px": [
+    400,
+    267
+   ],
+   "fuente_retrato": "https://www.hosteltur.com/academy/profesionales/barbara-lopez-garcia",
+   "fuentes": [
+    "https://theherocamp.com/product-leader/",
+    "https://www.hosteltur.com/academy/profesionales/barbara-lopez-garcia"
+   ]
+  },
+  {
+   "id": "blanca-melian",
+   "nombre": "Blanca Melián",
+   "rol": "Consultora y facilitadora de cambio",
+   "empresa": "The Hero Camp",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/blanca-melian.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/"
+   ]
+  },
+  {
+   "id": "carlos-jimenez",
+   "nombre": "Carlos Jiménez",
+   "rol": "VP of Products",
+   "empresa": "KingMakers",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/carlos-jimenez.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/",
+    "https://www.linkedin.com/in/cjimenez"
+   ]
+  },
+  {
+   "id": "carmen-bouza-fernandez",
+   "nombre": "Carmen Bouza Fernández",
+   "rol": "Senior Product Designer",
+   "empresa": "Accenture Song",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/carmen-bouza-fernandez.jpg",
+   "retrato_px": [
+    300,
+    400
+   ],
+   "fuente_retrato": "https://asociaciondag.github.io/site/es/socios/carmen-bouza/",
+   "fuentes": [
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
+    "https://www.linkedin.com/in/carmenbouza/"
+   ]
+  },
+  {
+   "id": "carolina-lopez-tomas",
+   "nombre": "Carolina López Tomás",
+   "rol": "Lead UX Researcher",
+   "empresa": "ADP",
+   "cargo_confirmado": true,
+   "verificacion": "Nombre contrastado con el perfil enlazado desde DPM64",
+   "retrato": "fotos/carolina-lopez-tomas.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
+    "https://www.linkedin.com/in/carolinalopeztomas/"
+   ]
+  },
+  {
+   "id": "claudia-cuevas-rodriguez",
+   "nombre": "Claudia Cuevas Rodríguez",
+   "rol": "Cargo por confirmar",
+   "empresa": "Feniria",
+   "cargo_confirmado": false,
+   "verificacion": "Empresa en perfil profesional; cargo sin confirmar",
+   "retrato": "fotos/claudia-cuevas-rodriguez.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/",
+    "https://es.linkedin.com/in/claudia-cuevas"
+   ]
+  },
+  {
+   "id": "claudia-infantes-villafranca",
+   "nombre": "Claudia Infantes Villafranca",
+   "rol": "AI Product Lead",
+   "empresa": "IAG Transform",
+   "cargo_confirmado": true,
+   "verificacion": "Coincide con el calendario de DPM64",
+   "retrato": "fotos/claudia-infantes-villafranca.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
+    "https://www.linkedin.com/in/claudiainfantes/"
+   ]
+  },
+  {
+   "id": "cristina-santamarina",
+   "nombre": "Cristina Santamarina",
+   "rol": "Consultora de producto e IA",
+   "empresa": "CristinaSantamarina.com",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/cristina-santamarina.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/",
+    "https://theherocamp.com/product-leader/",
+    "https://theherocamp.com/curso-ai-product-manager/",
+    "https://theherocamp.com/product-analytics-remotetraining/"
+   ]
+  },
+  {
+   "id": "daniel-diestre-tomas",
+   "nombre": "Daniel Diestre Tomás",
+   "rol": "CEO y cofundador",
+   "empresa": "Autentic",
+   "cargo_confirmado": true,
+   "verificacion": "Nombre completo según The Hero Camp",
+   "retrato": "fotos/daniel-diestre-tomas.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-product-manager/",
+    "https://es.linkedin.com/posts/the-hero-camp_producto-activity-7495728474607841280-gKFj"
+   ]
+  },
+  {
+   "id": "daniel-prudenciano-saez",
+   "nombre": "Daniel Prudenciano Sáez",
+   "rol": "Head of Product",
+   "empresa": "Inditex",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/daniel-prudenciano-saez.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/"
+   ]
+  },
+  {
+   "id": "david-de-santiago",
+   "nombre": "David de Santiago",
+   "rol": "Head of Partnerships",
+   "empresa": "MyPublicInbox",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/david-de-santiago.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager/"
+   ]
+  },
+  {
+   "id": "david-sanjuan",
+   "nombre": "David Sanjuan",
+   "rol": "Senior Product Manager",
+   "empresa": "Adevinta Spain",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/david-sanjuan.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/",
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://theherocamp.com/product-leader/",
+    "https://es.linkedin.com/in/sanjuandavid"
+   ]
+  },
+  {
+   "id": "eloy-rodriguez",
+   "nombre": "Eloy Rodríguez",
+   "rol": "Lead Designer",
+   "empresa": "Roche",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/eloy-rodriguez.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "enrique-plaza",
+   "nombre": "Enrique Plaza",
+   "rol": "Business Acquisition & Venture Development",
+   "empresa": "Por confirmar",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/enrique-plaza.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/product-leader/",
+   "fuentes": [
+    "https://theherocamp.com/product-leader/"
+   ]
+  },
+  {
+   "id": "estefania-santin",
+   "nombre": "Estefanía Santín",
+   "rol": "Lead Product Manager",
+   "empresa": "LIFULL Connect",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/estefania-santin.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-designer-pro/",
+    "https://theherocamp.com/product-analytics-remotetraining/",
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit"
+   ]
+  },
+  {
+   "id": "fernando-guirao-de-gregorio",
+   "nombre": "Fernando Guirao de Gregorio",
+   "rol": "CPO",
+   "empresa": "The Hero Camp",
+   "cargo_confirmado": true,
+   "verificacion": "Ficha interna de The Hero Camp",
+   "retrato": "fotos/fernando-guirao-de-gregorio.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/product-leader/",
+   "fuentes": [
+    "https://theherocamp.com/product-leader/",
+    "https://theherocamp.com/empresas/",
+    "https://theherocamp.com/product-analytics-remotetraining/",
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
+    "https://app.notion.com/p/4104e25e3c85811eba11f271c491c38b"
+   ]
+  },
+  {
+   "id": "fito-arevalo",
+   "nombre": "Fito Arévalo",
+   "rol": "Chief Product & Technology Officer",
+   "empresa": "Cuideo",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/fito-arevalo.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "fran-morilla",
+   "nombre": "Fran Morilla",
+   "rol": "Digital Product Manager",
+   "empresa": "Zinkee",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/fran-morilla.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/quienes-somos/",
+   "fuentes": [
+    "https://theherocamp.com/quienes-somos/"
+   ]
+  },
+  {
+   "id": "gema-marin-vidal",
+   "nombre": "Gema Marín Vidal",
+   "rol": "Product Manager, Accounts & Payments",
+   "empresa": "MyInvestor",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/gema-marin-vidal.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://es.linkedin.com/in/gema-marin-vidal"
+   ]
+  },
+  {
+   "id": "irene-beitia",
+   "nombre": "Irene Beitia",
+   "rol": "Product Designer",
+   "empresa": "Docplanner (Doctoralia)",
+   "cargo_confirmado": true,
+   "verificacion": "Portfolio corporativo 2026",
+   "retrato": "fotos/irene-beitia.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-designer-pro/",
+    "https://drive.google.com/file/d/1cwne3czbK0APi3pNMU4ZD209lv5prdD-/view"
+   ]
+  },
+  {
+   "id": "irene-davila",
+   "nombre": "Irene Dávila",
+   "rol": "Product Manager",
+   "empresa": "Oneclick",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/irene-davila.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/quienes-somos/",
+   "fuentes": [
+    "https://theherocamp.com/quienes-somos/"
+   ]
+  },
+  {
+   "id": "isabel-garate-ortiz",
+   "nombre": "Isabel Gárate Ortiz",
+   "rol": "Chief Product Officer",
+   "empresa": "Beedigital",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/isabel-garate-ortiz.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-product-manager/",
+    "https://theherocamp.com/product-leader/",
+    "https://www.beedigital.es/quienes-somos/"
+   ]
+  },
+  {
+   "id": "ivan-sanchez",
+   "nombre": "Iván Sánchez",
+   "rol": "Senior Product Manager (última referencia)",
+   "empresa": "Clicars (anterior)",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/ivan-sanchez.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "jacobo-busto",
+   "nombre": "Jacobo Busto",
+   "rol": "Product & UX Strategist",
+   "empresa": "Consultoría independiente",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/jacobo-busto.jpg",
+   "retrato_px": [
+    184,
+    184
+   ],
+   "fuente_retrato": "https://www.malt.com/profile/jacobobusto",
+   "fuentes": [
+    "https://es.linkedin.com/posts/the-hero-camp_digital-product-designer-%C3%BAltima-plaza-activity-7381569063002660864-kCjC",
+    "https://www.malt.com/profile/jacobobusto"
+   ]
+  },
+  {
+   "id": "jesus-carreras",
+   "nombre": "Jesús Carreras",
+   "rol": "Consultor y facilitador de cambio",
+   "empresa": "The Hero Camp",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/jesus-carreras.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/"
+   ]
+  },
+  {
+   "id": "jose-manuel-perez-prado",
+   "nombre": "José Manuel Pérez Prado",
+   "rol": "CEO y fundador",
+   "empresa": "The Hero Camp",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/jose-manuel-perez-prado.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/quienes-somos/",
+   "fuentes": [
+    "https://theherocamp.com/quienes-somos/",
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
+    "https://theherocamp.com/entrevista-jose-manuel-perez-prado-yosu/"
+   ]
+  },
+  {
+   "id": "jose-rodriguez-perez",
+   "nombre": "José Rodríguez Pérez",
+   "rol": "Head of Product, Living Apps",
+   "empresa": "Telefónica",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/jose-rodriguez-perez.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/",
+    "https://theherocamp.com/digital-product-designer/",
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://es.linkedin.com/in/rodriguezperezjose"
+   ]
+  },
+  {
+   "id": "jose-tomas-cuenca",
+   "nombre": "José Tomás Cuenca",
+   "rol": "Head of Product Experience Lab",
+   "empresa": "Kelea",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/jose-tomas-cuenca.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-product-manager/",
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
+    "https://josetomascuenca.com/"
+   ]
+  },
+  {
+   "id": "juan-campillo",
+   "nombre": "Juan Campillo",
+   "rol": "Cybersecurity Products & Services Director",
+   "empresa": "Telefónica Tech",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/juan-campillo.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/",
+    "https://theherocamp.com/product-leader/"
+   ]
+  },
+  {
+   "id": "juan-carlos-cantarero",
+   "nombre": "Juan Carlos Cantarero",
+   "rol": "Product Manager",
+   "empresa": "Babel",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/juan-carlos-cantarero.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/quienes-somos/",
+   "fuentes": [
+    "https://theherocamp.com/quienes-somos/"
+   ]
+  },
+  {
+   "id": "juan-merono",
+   "nombre": "Juan Meroño",
+   "rol": "Product Manager",
+   "empresa": "ODILO",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/juan-merono.jpg",
+   "retrato_px": [
+    327,
+    327
+   ],
+   "fuente_retrato": "https://theherocamp.com/quienes-somos/",
+   "fuentes": [
+    "https://theherocamp.com/quienes-somos/"
+   ]
+  },
+  {
+   "id": "juanjo-lopez",
+   "nombre": "Juanjo López",
+   "rol": "Global Product Manager",
+   "empresa": "Santander",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/juanjo-lopez.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager/"
+   ]
+  },
+  {
+   "id": "judith-janssen",
+   "nombre": "Judith Janssen",
+   "rol": "Fundadora",
+   "empresa": "U-turn Coaching",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/judith-janssen.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/"
+   ]
+  },
+  {
+   "id": "julia-collado-martin",
+   "nombre": "Julia Collado Martín",
+   "rol": "Senior Talent Acquisition Partner",
+   "empresa": "Groupon",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/julia-collado-martin.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit"
+   ]
+  },
+  {
+   "id": "laura-garcia-garcia",
+   "nombre": "Laura García García",
+   "rol": "Product Director",
+   "empresa": "CoverWallet (Aon)",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/laura-garcia-garcia.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/",
+    "https://theherocamp.com/product-leader/",
+    "https://es.linkedin.com/in/lauragargar"
+   ]
+  },
+  {
+   "id": "lilibeth-bustos-linares",
+   "nombre": "Lilibeth Bustos Linares",
+   "rol": "Fundadora y Lead Product Designer",
+   "empresa": "SoulDoodles",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/lilibeth-bustos-linares.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-designer-pro/",
+    "https://www.souldoodles.org/team"
+   ]
+  },
+  {
+   "id": "luis-aranceta",
+   "nombre": "Luis Aranceta",
+   "rol": "Senior Product Designer",
+   "empresa": "Cloud District",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/luis-aranceta.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "luis-fernandez",
+   "nombre": "Luis Fernández",
+   "rol": "Consultor de innovación y cambio",
+   "empresa": "Por confirmar",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/luis-fernandez.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/quienes-somos/",
+   "fuentes": [
+    "https://theherocamp.com/quienes-somos/"
+   ]
+  },
+  {
+   "id": "maddie-de-la-gangara",
+   "nombre": "Maddie de la Gángara",
+   "rol": "Head of Product",
+   "empresa": "The Lab Ventures",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/maddie-de-la-gangara.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "manuel-aguilar-amat-orna",
+   "nombre": "Manuel Aguilar-Amat Orna",
+   "rol": "Product Coach & Training Coordinator",
+   "empresa": "The Hero Camp",
+   "cargo_confirmado": true,
+   "verificacion": "Ficha de equipo",
+   "retrato": "fotos/manuel-aguilar-amat-orna.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/quienes-somos/",
+   "fuentes": [
+    "https://theherocamp.com/quienes-somos/"
+   ]
+  },
+  {
+   "id": "manuel-arjo",
+   "nombre": "Manuel Arjó",
+   "rol": "Head of Core Product",
+   "empresa": "Grupo Interflora",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/manuel-arjo.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/",
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
+    "https://es.linkedin.com/in/manuarjo/en"
+   ]
+  },
+  {
+   "id": "manuel-lopez",
+   "nombre": "Manuel López",
+   "rol": "VP of Product (última referencia)",
+   "empresa": "Lookiero (anterior)",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/manuel-lopez.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "marcel-queralt",
+   "nombre": "Marcel Queralt",
+   "rol": "VP Strategic Partnerships & Corporate Development",
+   "empresa": "Factorial",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/marcel-queralt.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/"
+   ]
+  },
+  {
+   "id": "maria-berrio",
+   "nombre": "María Berrio",
+   "rol": "Senior Product Manager",
+   "empresa": "Plytix",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/maria-berrio.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit"
+   ]
+  },
+  {
+   "id": "maria-carrasco",
+   "nombre": "María Carrasco",
+   "rol": "Design Researcher",
+   "empresa": "Materia Prima",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/maria-carrasco.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
+   "fuentes": [
+    "https://theherocamp.com/product-discovery-remotetraining/"
+   ]
+  },
+  {
+   "id": "maria-clara-dias",
+   "nombre": "María Clara Dias",
+   "rol": "Entrenadora de producto y diseño; cargo externo por confirmar",
+   "empresa": "Por confirmar",
+   "cargo_confirmado": false,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": null,
+   "retrato_px": null,
+   "fuente_retrato": null,
+   "fuentes": [
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
+    "https://www.linkedin.com/in/mariaclaradias/"
+   ]
+  },
+  {
+   "id": "marina-lorenzo-sanchez",
+   "nombre": "Marina Lorenzo Sánchez",
+   "rol": "Investigadora y cofundadora",
+   "empresa": "Materia Prima",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/marina-lorenzo-sanchez.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
+   "fuentes": [
+    "https://theherocamp.com/product-discovery-remotetraining/",
+    "https://www.materiaprima.net/"
+   ]
+  },
+  {
+   "id": "marta-conde-dieguez",
+   "nombre": "Marta Conde Diéguez",
+   "rol": "Consultora independiente de Design Systems",
+   "empresa": "Práctica propia",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional",
+   "retrato": "fotos/marta-conde-dieguez.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/",
+    "https://www.martaconde.com/about"
+   ]
+  },
+  {
+   "id": "merche-lloret",
+   "nombre": "Merche Lloret",
+   "rol": "Head of Product",
+   "empresa": "FindNido",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": null,
+   "retrato_px": null,
+   "fuente_retrato": null,
+   "fuentes": [
+    "https://es.linkedin.com/posts/the-hero-camp_theherocamp-activity-7534516545666895872-Z0lS",
+    "https://theherocamp.com/figma-make-vs-lovable/"
+   ]
+  },
+  {
+   "id": "miriam-moreno-bellido",
+   "nombre": "Miriam Moreno Bellido",
+   "rol": "Fundadora",
+   "empresa": "Change Navigators",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/miriam-moreno-bellido.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/"
+   ]
+  },
+  {
+   "id": "nieves-abalos-serrano",
+   "nombre": "Nieves Ábalos Serrano",
+   "rol": "Cofundadora",
+   "empresa": "Monoceros Labs",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/nieves-abalos-serrano.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-designer-pro/",
+    "https://monoceroslabs.com/en/team/nieves-abalos/"
+   ]
+  },
+  {
+   "id": "noemi-santos",
+   "nombre": "Noemí Santos",
+   "rol": "Head of Product",
+   "empresa": "PandaGo",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/noemi-santos.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/",
+    "https://es.linkedin.com/in/noemisantos"
+   ]
+  },
+  {
+   "id": "nuria-isart",
+   "nombre": "Nuria Isart",
+   "rol": "Researcher & UX Designer",
+   "empresa": "Fotocasa (Adevinta Spain)",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/nuria-isart.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
+   "fuentes": [
+    "https://theherocamp.com/product-discovery-remotetraining/"
+   ]
+  },
+  {
+   "id": "oscar-sola",
+   "nombre": "Óscar Sola",
+   "rol": "Head of Product",
+   "empresa": "Amazon",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/oscar-sola.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/"
+   ]
+  },
+  {
+   "id": "oscar-vega",
+   "nombre": "Óscar Vega",
+   "rol": "Lead Product Designer",
+   "empresa": "Leapwork",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": null,
+   "retrato_px": null,
+   "fuente_retrato": null,
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "oto-whitehead",
+   "nombre": "Oto Whitehead",
+   "rol": "CEO",
+   "empresa": "Woko",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/oto-whitehead.jpg",
+   "retrato_px": [
+    290,
+    317
+   ],
+   "fuente_retrato": "https://www.hiexperience.es/the-product-experts",
+   "fuentes": [
+    "https://es.linkedin.com/posts/the-hero-camp_digital-product-designer-%C3%BAltima-plaza-activity-7381569063002660864-kCjC",
+    "https://theorg.com/org/woko-1/person/oto-whitehead"
+   ]
+  },
+  {
+   "id": "pablo-de-lucas-martin",
+   "nombre": "Pablo de Lucas Martín",
+   "rol": "Senior Product Manager",
+   "empresa": "Kleinanzeigen",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/pablo-de-lucas-martin.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://es.linkedin.com/in/pablo-de-lucas-product-manager"
+   ]
+  },
+  {
+   "id": "paloma-sanchez",
+   "nombre": "Paloma Sánchez",
+   "rol": "Lead Product Manager",
+   "empresa": "Panel Sistemas Informáticos",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/paloma-sanchez.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager-ed-57-ai-edition/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager-ed-57-ai-edition/",
+    "https://es.linkedin.com/in/palomasanchezeds"
+   ]
+  },
+  {
+   "id": "ramon-andrio-viloria",
+   "nombre": "Ramón Andrió Viloria",
+   "rol": "Head of Product",
+   "empresa": "Cabify",
+   "cargo_confirmado": true,
+   "verificacion": "Nombre completo según The Hero Camp",
+   "retrato": "fotos/ramon-andrio-viloria.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-product-manager/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-product-manager/",
+    "https://es.linkedin.com/posts/the-hero-camp_producto-activity-7495728474607841280-gKFj"
+   ]
+  },
+  {
+   "id": "ramon-pravia",
+   "nombre": "Ramón Pravia",
+   "rol": "Product & Tech",
+   "empresa": "Xceed",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": null,
+   "retrato_px": null,
+   "fuente_retrato": null,
+   "fuentes": [
+    "https://theherocamp.com/product-leader/"
+   ]
+  },
+  {
+   "id": "raquel-lorenzo-castineiras",
+   "nombre": "Raquel Lorenzo Castiñeiras",
+   "rol": "Growth Manager",
+   "empresa": "Cloud District",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/raquel-lorenzo-castineiras.jpg",
+   "retrato_px": [
+    300,
+    400
+   ],
+   "fuente_retrato": "https://clouddistrict.com/",
+   "fuentes": [
+    "https://es.linkedin.com/posts/the-hero-camp_digital-product-designer-%C3%BAltima-plaza-activity-7381569063002660864-kCjC",
+    "https://es.linkedin.com/in/raquel-lorenzo-castineiras"
+   ]
+  },
+  {
+   "id": "raquel-torres-lopez",
+   "nombre": "Raquel Torres López",
+   "rol": "Lead Product Manager y fundadora",
+   "empresa": "Product Legends",
+   "cargo_confirmado": false,
+   "verificacion": "Perfil profesional; la web de THC recoge un cargo anterior",
+   "retrato": "fotos/raquel-torres-lopez.jpg",
+   "retrato_px": [
+    191,
+    400
+   ],
+   "fuente_retrato": "https://raqueltorreslopez.com/",
+   "fuentes": [
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
+    "https://raqueltorreslopez.com/"
+   ]
+  },
+  {
+   "id": "santiago-lopez",
+   "nombre": "Santiago López",
+   "rol": "Project Manager",
+   "empresa": "White Vega",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/santiago-lopez.jpg",
+   "retrato_px": [
+    160,
+    160
+   ],
+   "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
+   "fuentes": [
+    "https://theherocamp.com/product-discovery-remotetraining/"
+   ]
+  },
+  {
+   "id": "sergio-alonso-garcia",
+   "nombre": "Sergio Alonso García",
+   "rol": "VP of Strategy",
+   "empresa": "Beatport",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/sergio-alonso-garcia.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/",
+    "https://theherocamp.com/digital-product-designer/",
+    "https://theherocamp.com/product-analytics-remotetraining/",
+    "https://theherocamp.com/curso-digital-product-manager/",
+    "https://uk.linkedin.com/in/sergioalonsogarcia"
+   ]
+  },
+  {
+   "id": "sergio-hueso",
+   "nombre": "Sergio Hueso",
+   "rol": "Associate Product Director",
+   "empresa": "Leadtech",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/sergio-hueso.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "silvia-lopez-serra",
+   "nombre": "Silvia López Serra",
+   "rol": "Head of Customer Products",
+   "empresa": "Telefónica",
+   "cargo_confirmado": true,
+   "verificacion": "Portfolio corporativo 2026",
+   "retrato": "fotos/silvia-lopez-serra.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
+   "fuentes": [
+    "https://theherocamp.com/curso-ai-designer-pro/",
+    "https://theherocamp.com/empresas/",
+    "https://drive.google.com/file/d/1cwne3czbK0APi3pNMU4ZD209lv5prdD-/view"
+   ]
+  },
+  {
+   "id": "sofia-taibo",
+   "nombre": "Sofía Taibo",
+   "rol": "Digital Product & Business Innovation",
+   "empresa": "Por confirmar",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/sofia-taibo.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/quienes-somos/",
+   "fuentes": [
+    "https://theherocamp.com/quienes-somos/"
+   ]
+  },
+  {
+   "id": "tabita-luis",
+   "nombre": "Tabita Luis",
+   "rol": "Cofundadora",
+   "empresa": "WeAll",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/tabita-luis.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/empresas/",
+   "fuentes": [
+    "https://theherocamp.com/empresas/",
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "valeria-yanez",
+   "nombre": "Valeria Yáñez",
+   "rol": "Product Management Instructor",
+   "empresa": "La Nave Nodriza",
+   "cargo_confirmado": true,
+   "verificacion": "Perfil profesional y ficha de THC",
+   "retrato": "fotos/valeria-yanez.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/product-leader/",
+   "fuentes": [
+    "https://theherocamp.com/product-leader/",
+    "https://lanavenodriza.com/formacion/product-management-con-ia-aplicada"
+   ]
+  },
+  {
+   "id": "victor-guinea",
+   "nombre": "Víctor Guinea",
+   "rol": "Senior UX Researcher",
+   "empresa": "Amazon Business",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/victor-guinea.jpg",
+   "retrato_px": [
+    150,
+    150
+   ],
+   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuentes": [
+    "https://theherocamp.com/digital-product-designer/"
+   ]
+  },
+  {
+   "id": "yaiza-barta",
+   "nombre": "Yaiza Barta",
+   "rol": "Product Designer",
+   "empresa": "Usyncro",
+   "cargo_confirmado": false,
+   "verificacion": "Último dato de THC; vigencia sin confirmar",
+   "retrato": "fotos/yaiza-barta.jpg",
+   "retrato_px": [
+    400,
+    400
+   ],
+   "fuente_retrato": "https://theherocamp.com/quienes-somos/",
+   "fuentes": [
+    "https://theherocamp.com/quienes-somos/"
+   ]
+  }
+ ]
+}

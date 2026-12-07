@@ -11,6 +11,11 @@ trap 'rm -rf "$tmp"' EXIT
 
 for d in marca/skills/*/; do
   n=$(basename "$d")
+  # Una skill de marca que no necesita la copia de marca/ (thc-entrenadores) lleva un archivo .sin-copia-de-marca
+  if [ -f "$d/.sin-copia-de-marca" ]; then
+    (cd marca/skills && zip -qr "$raiz/dist/$n.zip" "$n" -x "$n/.sin-copia-de-marca")
+    continue
+  fi
   mkdir -p "$tmp/$n/marca"
   cp -R "$d". "$tmp/$n/"
   (cd marca && tar cf - --exclude=skills --exclude=.claude-plugin --exclude=referencia --exclude=ejemplos/fuente --exclude=fuente-hoja.html .) | (cd "$tmp/$n/marca" && tar xf -)
