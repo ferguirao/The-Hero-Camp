@@ -1,0 +1,2975 @@
+[
+ {
+  "nombre": "papeles-blancos-perspectiva",
+  "archivo": "fotos/papeles-blancos-perspectiva.jpg",
+  "tema": "texturas",
+  "estilo": "textura",
+  "escena": "Hojas blancas solapadas, vistas en perspectiva",
+  "tags": [],
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "fondo-textura",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Casi blanca: sirve de textura o fondo, no de foto con mensaje."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/6991349/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "papel-arrugado",
+  "archivo": "fotos/papel-arrugado.jpg",
+  "tema": "texturas",
+  "estilo": "textura",
+  "escena": "Hoja de papel blanco arrugada y doblada",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 1018,
+  "alto": 1440,
+  "ratio": 0.71,
+  "usos": [
+   "fondo-textura",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Casi blanca: sirve de textura o fondo."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/20818860/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "sendero-entre-alamos",
+  "archivo": "fotos/sendero-entre-alamos.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Camino de tierra entre álamos, visto desde arriba",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "pausa",
+   "separador",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [
+   "Verdes muy saturados; con el tratamiento de la guía (B/N o velo) se calma."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/32470664/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "mano-con-taza-de-cafe",
+  "archivo": "fotos/mano-con-taza-de-cafe.jpg",
+  "tema": "oficio",
+  "estilo": "bodegón",
+  "escena": "Mano sujetando una taza de café sobre una mesa de mimbre, vista cenital",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 1080,
+  "alto": 1440,
+  "ratio": 0.75,
+  "usos": [
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "una mano",
+  "tono": "oscuro",
+  "avisos": [
+   "Tonos oscuros y rojizos."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/9922545/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "taza-azul-sobre-mesa",
+  "archivo": "fotos/taza-azul-sobre-mesa.jpg",
+  "tema": "oficio",
+  "estilo": "bodegón",
+  "escena": "Taza azul sobre una mesa de madera con luz de sol",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/30131922/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "publico-de-espaldas-en-sala",
+  "archivo": "fotos/publico-de-espaldas-en-sala.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Público de espaldas en una sala, fondo desenfocado",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 1182,
+  "alto": 1440,
+  "ratio": 0.82,
+  "usos": [
+   "foto-mensaje",
+   "lado-foto"
+  ],
+  "personas": "de espaldas, perfil parcial",
+  "tono": "oscuro",
+  "avisos": [
+   "Una persona reconocible por el peinado y las gafas: no le pongas nombre."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/11329861/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "publico-con-libro-abierto",
+  "archivo": "fotos/publico-con-libro-abierto.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Persona de perfil con un libro abierto en el regazo, entre público",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "foto-mensaje",
+   "lado-foto"
+  ],
+  "personas": "perfil con cara parcial",
+  "tono": "oscuro",
+  "avisos": [
+   "Parece un acto religioso (libro tipo biblia, chaqueta con texto): lectura de Claude, sin verificar. No usar donde pueda leerse así."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/34623871/",
+  "revisar": true,
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "cuaderno-amarillo-y-rotuladores",
+  "archivo": "fotos/cuaderno-amarillo-y-rotuladores.jpg",
+  "tema": "oficio",
+  "estilo": "bodegón",
+  "escena": "Cuaderno abierto y vacío sobre fondo amarillo, con rotuladores",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [
+   "Colores muy vivos; deja mucho espacio vacío en la página."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/5412332/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "bodegon-cuadernos-y-sellos",
+  "archivo": "fotos/bodegon-cuadernos-y-sellos.jpg",
+  "tema": "oficio",
+  "estilo": "bodegón",
+  "escena": "Cuadernos abiertos, bolígrafos, tijeras y sellos sobre fondo claro, vista cenital",
+  "tags": [],
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/7657377/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "manos-en-portatil-mesa-azul",
+  "archivo": "fotos/manos-en-portatil-mesa-azul.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Manos tecleando en un portátil sobre mesa oscura, con cuaderno y libro, vista cenital",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "manos",
+  "tono": "oscuro",
+  "avisos": [
+   "Teclado con letras cirílicas y libro de texto con contenido legible."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/6282022/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "manos-tecleando-sobre-hierba",
+  "archivo": "fotos/manos-tecleando-sobre-hierba.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Manos tecleando en un portátil sobre las rodillas, sentado en la hierba, vista cenital",
+  "tags": [],
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "manos y torso",
+  "tono": "medio",
+  "avisos": [
+   "Pegatinas de marca visibles en el portátil."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/8052620/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "manos-en-teclado-macbook",
+  "archivo": "fotos/manos-en-teclado-macbook.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Manos en el teclado y el trackpad de un portátil, vista cenital",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "manos",
+  "tono": "claro",
+  "avisos": [
+   "Se lee \"MacBook Air\" y un texto en la pantalla."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/4468092/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "mesa-con-portatil-libreta-y-cafe",
+  "archivo": "fotos/mesa-con-portatil-libreta-y-cafe.jpg",
+  "tema": "oficio",
+  "estilo": "bodegón",
+  "escena": "Mesa de madera con portátil, libreta amarilla, bolígrafo, móvil y taza, junto a una ventana",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "hero-web",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/8850629/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "escritorio-con-portatil-y-gafas",
+  "archivo": "fotos/escritorio-con-portatil-y-gafas.jpg",
+  "tema": "oficio",
+  "estilo": "bodegón",
+  "escena": "Escritorio con portátil, cuaderno de espiral y gafas en primer plano desenfocado, luz de ventana",
+  "tags": [],
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "hero-web",
+   "lado-foto",
+   "pausa"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/5155219/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "pizarra-con-postits-vertical",
+  "archivo": "fotos/pizarra-con-postits-vertical.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Mano señalando con un rotulador post-its de colores en una pizarra blanca",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [
+   "Auriculares con marca parcial en la parte alta.",
+   "Puede chocar con \"gente señalando\" de Lo que no se hace en 09-fotografia.md: mirar cómo queda en la pieza."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/8866800/",
+  "revisar": true,
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "pizarra-con-postits-horizontal",
+  "archivo": "fotos/pizarra-con-postits-horizontal.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Pizarra con post-its de colores y cuatro auriculares colgados; una mano señala con un rotulador",
+  "tags": [],
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [
+   "Auriculares con marca parcial.",
+   "Puede chocar con \"gente señalando\" de Lo que no se hace en 09-fotografia.md: mirar cómo queda en la pieza."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/8866815/",
+  "revisar": true,
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "postits-tras-cristal-esmerilado",
+  "archivo": "fotos/postits-tras-cristal-esmerilado.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Post-its vistos a través de un cristal esmerilado, con la silueta de una mano",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje",
+   "separador"
+  ],
+  "personas": "silueta de mano",
+  "tono": "claro",
+  "avisos": [
+   "Textos en inglés, invertidos, legibles (\"3 Years Old\", \"Show Risk\"): no poner texto encima ni usar donde importe el idioma."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/6592359/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "mano-en-pizarra-con-postit",
+  "archivo": "fotos/mano-en-pizarra-con-postit.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Mano con anillo y pulsera pegando un post-it en una pizarra, fondo y primer plano desenfocados",
+  "tags": [],
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje",
+   "separador"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/7430327/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "ia-17485740",
+  "archivo": "fotos/ia-17485740.jpg",
+  "tema": "ia-y-sistemas",
+  "estilo": "abstracto",
+  "escena": "Ilustración artística de IA: capas de papel ondulado en tonos tierra (proyecto Visualising AI)",
+  "tags": [
+   "ia",
+   "arte",
+   "abstracto",
+   "capas",
+   "elegante",
+   "editorial"
+  ],
+  "para": "Pieza premium para portadas o secciones de IA con tono humano y nada corporativo",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 1080,
+  "ratio": 1.33,
+  "usos": [
+   "lado-foto",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "avisos": [
+   "Es una ilustración (proyecto Visualising AI), no una foto: no la mezcles en una serie de fotos documentales."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/an-artist-s-illustration-of-artificial-intelligence-ai-this-image-visualises-the-flow-of-information-within-large-language-models-it-was-created-by-tim-west-as-part-of-the-visualising-17485740/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "postits-38397848",
+  "archivo": "fotos/postits-38397848.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Personas trabajando en una mesa con tarjetas y notas adhesivas, vista cenital",
+  "tags": [
+   "workshop",
+   "equipo",
+   "tarjetas",
+   "mesa",
+   "colaboración",
+   "cenital"
+  ],
+  "para": "Talleres con equipos, dinámicas de co-creación, formación in company",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 811,
+  "ratio": 1.78,
+  "usos": [
+   "lado-foto",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "manos y caras parciales",
+  "tono": "medio",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/team-collaboration-workshop-with-brainstorming-38397848/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "tablero-6804091",
+  "archivo": "fotos/tablero-6804091.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Persona colocando notas adhesivas en un tablero kanban de pared de ladrillo negro",
+  "tags": [
+   "product manager",
+   "kanban",
+   "tablero",
+   "post-it",
+   "planning",
+   "gestión"
+  ],
+  "para": "Slides de gestión de producto, priorización, metodologías ágiles",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "de espaldas",
+  "tono": "oscuro",
+  "avisos": [
+   "Lleva texto en inglés legible: que no compita con el titular ni se lea como dato de la pieza."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/project-manager-planning-tasks-6804091/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "tablero-38888701",
+  "archivo": "fotos/tablero-38888701.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Mano sujetando un móvil con una app de tareas (to do, in progress, done)",
+  "tags": [
+   "kanban",
+   "app",
+   "móvil",
+   "tareas",
+   "gestión",
+   "productividad"
+  ],
+  "para": "Contenido de herramientas de producto, gestión de tareas, software",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "una mano",
+  "tono": "claro",
+  "avisos": [
+   "Lleva texto en inglés legible: que no compita con el titular ni se lea como dato de la pieza."
+  ],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/kanban-board-on-tablet-for-project-management-38888701/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "cuaderno-1766604",
+  "archivo": "fotos/cuaderno-1766604.jpg",
+  "tema": "oficio",
+  "estilo": "bodegón",
+  "escena": "Persona escribiendo en un cuaderno junto a un portátil y un café",
+  "tags": [
+   "cuaderno",
+   "escritura",
+   "café",
+   "portátil",
+   "escritorio",
+   "enfoque"
+  ],
+  "para": "Contenido de aprendizaje, apuntes, reflexión; cursos y formación",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 964,
+  "ratio": 1.49,
+  "usos": [
+   "lado-foto",
+   "pausa"
+  ],
+  "personas": "manos",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/person-writing-on-a-notebook-beside-macbook-1766604/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "cuaderno-11911069",
+  "archivo": "fotos/cuaderno-11911069.jpg",
+  "tema": "oficio",
+  "estilo": "bodegón",
+  "escena": "Bolígrafo sobre cuaderno en blanco junto a planta y café con leche, vista cenital",
+  "tags": [
+   "cuaderno",
+   "boli",
+   "cenital",
+   "minimalista",
+   "planta",
+   "escritorio"
+  ],
+  "para": "Fondos limpios con espacio para texto; slides de ejercicios o reflexión",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "fondo-textura",
+   "pausa",
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/pen-on-a-blank-notebook-11911069/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "pizarra-7984479",
+  "archivo": "fotos/pizarra-7984479.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Dos personas escribiendo un plan en una pizarra blanca",
+  "tags": [
+   "pizarra",
+   "plan",
+   "estrategia",
+   "dos personas",
+   "colaboración"
+  ],
+  "para": "Slides de definición de estrategia, sesiones de trabajo 1:1",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/man-and-woman-doing-a-writing-a-plan-on-the-board-7984479/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "pizarra-7698706",
+  "archivo": "fotos/pizarra-7698706.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Dos personas trabajando en una pizarra con notas adhesivas",
+  "tags": [
+   "pizarra",
+   "post-it",
+   "colaboración",
+   "oficina",
+   "planning"
+  ],
+  "para": "Sesiones de estrategia y priorización con equipos",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/man-and-woman-writing-on-the-whiteboard-7698706/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "mentoria-3747161",
+  "archivo": "fotos/mentoria-3747161.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Dos personas conversando frente a un portátil en una oficina",
+  "tags": [
+   "mentoring",
+   "conversación",
+   "portátil",
+   "oficina",
+   "1:1"
+  ],
+  "para": "Sesiones 1:1, coaching, mentorías de producto",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/man-talking-to-woman-using-her-laptop-3747161/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "mentoria-9159066",
+  "archivo": "fotos/mentoria-9159066.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Dos personas revisando juntas algo en un portátil en un espacio de trabajo",
+  "tags": [
+   "mentoring",
+   "aprendizaje",
+   "portátil",
+   "enseñanza",
+   "pareja"
+  ],
+  "para": "Formación, enseñanza, acompañamiento individual",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "caras",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/a-professor-and-a-student-sitting-at-a-desk-with-a-computer-and-a-book-9159066/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "remoto-18650066",
+  "archivo": "fotos/remoto-18650066.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Dos personas trabajando con portátiles junto a un ventanal",
+  "tags": [
+   "remoto",
+   "portátil",
+   "ventana",
+   "coworking",
+   "luz natural"
+  ],
+  "para": "Trabajo flexible, espacios bonitos, cultura remota",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "hero-web"
+  ],
+  "personas": "caras",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/people-working-on-macbooks-sitting-by-the-window-18650066/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "remoto-4050437",
+  "archivo": "fotos/remoto-4050437.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Persona pensativa frente al portátil en una habitación luminosa",
+  "tags": [
+   "remoto",
+   "portátil",
+   "reflexión",
+   "luz",
+   "casa"
+  ],
+  "para": "Slides de reflexión, aprendizaje autónomo, cursos online",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto"
+  ],
+  "personas": "cara",
+  "tono": "claro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/thoughtful-female-freelancer-watching-laptop-in-light-room-at-home-4050437/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "sombras-36181946",
+  "archivo": "fotos/sombras-36181946.jpg",
+  "tema": "texturas",
+  "estilo": "textura",
+  "escena": "Patrones de luz y sombra en una fachada de tonos tierra",
+  "tags": [
+   "minimalista",
+   "luz",
+   "sombra",
+   "fachada",
+   "patrón",
+   "cálido"
+  ],
+  "para": "Fondos cálidos y sobrios para slides con texto",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "foto-mensaje",
+   "lado-foto",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/architectural-shadows-and-light-patterns-36181946/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "sombras-37063647",
+  "archivo": "fotos/sombras-37063647.jpg",
+  "tema": "texturas",
+  "estilo": "textura",
+  "escena": "Juego de sombras minimalista sobre pared ocre con ventana",
+  "tags": [
+   "minimalista",
+   "sombras",
+   "ocre",
+   "ventana",
+   "arquitectura"
+  ],
+  "para": "Fondos con carácter para citas o titulares grandes",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 1050,
+  "ratio": 1.37,
+  "usos": [
+   "foto-mensaje",
+   "fondo-textura",
+   "pausa"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "avisos": [],
+  "fuente": "Pexels",
+  "enlace": "https://www.pexels.com/photo/minimalist-architectural-shadow-play-37063647/",
+  "licencia": "Pexels License",
+  "destacada": false
+ },
+ {
+  "nombre": "muro-post-its-en-perspectiva",
+  "archivo": "fotos/muro-post-its-en-perspectiva.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Filas de notas verdes y rosas en una pared, vistas en perspectiva.",
+  "tags": [
+   "post-its",
+   "pared",
+   "priorización",
+   "afinidad",
+   "perspectiva"
+  ],
+  "para": "Dar contexto a un roadmap, un taller de priorización o un mapa de hipótesis.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "destacada": true,
+  "avisos": [
+   "Hay escritura; no asumir que es un roadmap real ni reutilizar el contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Christian Brok",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-bulletin-board-covered-in-sticky-notes-in-an-office-FIWW1Cjj23I"
+ },
+ {
+  "nombre": "wireframes-manos-cenital",
+  "archivo": "fotos/wireframes-manos-cenital.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Manos dibujando pantallas en papel junto a un teclado y una taza.",
+  "tags": [
+   "wireframe",
+   "bocetos",
+   "papel",
+   "manos",
+   "teclado",
+   "cenital"
+  ],
+  "para": "Mostrar prototipado temprano y cómo se pasa de idea a interfaz.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web",
+   "foto-mensaje"
+  ],
+  "personas": "manos",
+  "tono": "oscuro",
+  "destacada": true,
+  "avisos": [
+   "No presentar los bocetos como material o trabajo de THC."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Kelly Sikkema",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-next-to-a-keyboard-Cg60_WXjvC4"
+ },
+ {
+  "nombre": "analisis-panel-en-mesa",
+  "archivo": "fotos/analisis-panel-en-mesa.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Persona trabajando con dos gráficos visibles en el portátil, fotografiada de lado.",
+  "tags": [
+   "analítica",
+   "dashboard",
+   "gráficos",
+   "persona",
+   "decisión"
+  ],
+  "para": "Visual de ritual de revisión de métricas o trabajo de Product Analytics.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 806,
+  "ratio": 1.79,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "sí",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "Revisar el gráfico si se recorta muy cerca; no usar los datos como evidencia."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Apex Virtual Education",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/woman-working-on-laptop-with-charts-and-graphs-KNQUEQwTCY4"
+ },
+ {
+  "nombre": "diseno-tableta-escritorio",
+  "archivo": "fotos/diseno-tableta-escritorio.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Persona dibujando con una tableta y un monitor, de espaldas.",
+  "tags": [
+   "product designer",
+   "tableta",
+   "monitor",
+   "escritorio",
+   "dibujo"
+  ],
+  "para": "Ilustrar ejecución de diseño, sistemas visuales o paso de papel a digital.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 1197,
+  "ratio": 1.2,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "sí",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "No usar la interfaz visible como ejemplo de un software concreto."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Mahmudul Hasan",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/man-working-at-a-desk-with-computer-and-tablet-Mo08jadTWYc"
+ },
+ {
+  "nombre": "mesa-ux-notas-y-portatil",
+  "archivo": "fotos/mesa-ux-notas-y-portatil.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Persona inclinada sobre una mesa con bocetos, notas de colores y portátil.",
+  "tags": [
+   "diseño de producto",
+   "bocetos",
+   "post-its",
+   "mesa",
+   "prototipo"
+  ],
+  "para": "Abrir una sección de diseño en equipo o discovery visual.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "sí",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Encuadre cargado; colocar texto fuera de la imagen."
+  ],
+  "fuente": "Unsplash",
+  "autor": "UX Indonesia",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/man-designing-wireframes-at-desk-with-laptop-pqzRfBhd9r0"
+ },
+ {
+  "nombre": "movil-pantalla-vacia-luz-lateral",
+  "archivo": "fotos/movil-pantalla-vacia-luz-lateral.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Mano sosteniendo un teléfono con pantalla blanca en un interior con luz lateral.",
+  "tags": [
+   "móvil",
+   "mockup",
+   "mano",
+   "pantalla vacía",
+   "luz natural"
+  ],
+  "para": "Un mockup más oscuro para enseñar interacción móvil o un resultado del prototipo.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "manos",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "No atribuir la fotografía a una prueba real con usuarios."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Jakub Żerdzicki",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/person-holding-a-blank-screen-smartphone-indoors-08TJqR3mSrE"
+ },
+ {
+  "nombre": "movil-pantalla-vacia-vegetacion",
+  "archivo": "fotos/movil-pantalla-vacia-vegetacion.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Mano con un móvil de pantalla blanca delante de vegetación desenfocada.",
+  "tags": [
+   "móvil",
+   "prototipo",
+   "mockup",
+   "mano",
+   "verde"
+  ],
+  "para": "Insertar una pantalla ficticia propia para explicar una mejora, prueba o UI.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "manos",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "Comprobar perspectiva y contraste antes de superponer una pantalla."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Jakub Żerdzicki",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/hand-holding-a-smartphone-with-a-blank-screen-jSQCLQA99Og"
+ },
+ {
+  "nombre": "panel-metricas-en-portatil",
+  "archivo": "fotos/panel-metricas-en-portatil.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Portátil inclinado con un panel de métricas y un gráfico de áreas.",
+  "tags": [
+   "dashboard",
+   "métricas",
+   "gráfico",
+   "portátil",
+   "analítica"
+  ],
+  "para": "Ilustrar lectura de tendencias, medición de adopción o decisiones con datos.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Interfaz externa: no citar datos ni mostrarla como producto de THC."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Swello",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-laptop-screen-displays-data-analytics-charts-and-statistics-fDisDvdiqrQ"
+ },
+ {
+  "nombre": "tablero-post-its-azules-naranjas",
+  "archivo": "fotos/tablero-post-its-azules-naranjas.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Notas adhesivas azules y naranjas ordenadas en un panel claro.",
+  "tags": [
+   "post-its",
+   "tablero",
+   "orden",
+   "priorización",
+   "notas"
+  ],
+  "para": "Ilustrar un tablero de trabajo, backlog o planificación visual.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 954,
+  "ratio": 1.51,
+  "usos": [
+   "tarjeta-web",
+   "lado-foto",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "destacada": false,
+  "avisos": [
+   "Texto manuscrito visible; encuadrar como ambiente, no como evidencia.",
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Paymo",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-wall-with-several-sticky-notes-attached-to-it-AmhxmYXwbZM"
+ },
+ {
+  "nombre": "wireframe-web-en-papel",
+  "archivo": "fotos/wireframe-web-en-papel.jpg",
+  "tema": "producto",
+  "estilo": "documental",
+  "escena": "Boceto minucioso de una web sobre papel con bolígrafo naranja.",
+  "tags": [
+   "wireframe",
+   "web",
+   "boceto",
+   "apuntes",
+   "detalle"
+  ],
+  "para": "Explicar una hipótesis de interfaz antes de enseñar el diseño final.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 1080,
+  "ratio": 1.33,
+  "usos": [
+   "tarjeta-web",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "destacada": false,
+  "avisos": [
+   "Detalle con anotaciones; útil como apoyo y no como fondo de texto."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Compagnons",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/website-wireframe-sketch-on-paper-4UGmm3WRUoQ"
+ },
+ {
+  "nombre": "desarrollo-monitores-noche",
+  "archivo": "fotos/desarrollo-monitores-noche.jpg",
+  "tema": "ia-y-sistemas",
+  "estilo": "documental",
+  "escena": "Persona de perfil trabajando con varios monitores iluminados en una sala oscura.",
+  "tags": [
+   "programación",
+   "monitores",
+   "persona",
+   "tecnología",
+   "noche"
+  ],
+  "para": "Foto editorial del trabajo de implementación, automatización o debugging.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 1080,
+  "ratio": 1.33,
+  "usos": [
+   "lado-foto",
+   "separador",
+   "portada"
+  ],
+  "personas": "sí",
+  "tono": "oscuro",
+  "destacada": true,
+  "avisos": [
+   "Pantallas visibles; revisar texto y marcas en el recorte. No identifica a nadie de THC."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Abu Saeid",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-man-sitting-in-front-of-three-computer-monitors-fdGTi4IcaJc"
+ },
+ {
+  "nombre": "manos-montando-circuito",
+  "archivo": "fotos/manos-montando-circuito.jpg",
+  "tema": "ia-y-sistemas",
+  "estilo": "documental",
+  "escena": "Manos trabajando sobre una placa de circuito, con el primer plano desenfocado.",
+  "tags": [
+   "placa electrónica",
+   "manos",
+   "montaje",
+   "componentes",
+   "taller"
+  ],
+  "para": "Metáfora de ensamblar herramientas, testar integraciones o pasar de demo a uso real.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje",
+   "tarjeta-web"
+  ],
+  "personas": "manos",
+  "tono": "cálido",
+  "destacada": true,
+  "avisos": [
+   "No presentar como dispositivo propio ni ejemplo técnico del curso."
+  ],
+  "fuente": "Unsplash",
+  "autor": "gomi",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-person-is-working-on-some-electronics-on-a-table-f9a8Ed_3omQ"
+ },
+ {
+  "nombre": "placa-trazas-macro",
+  "archivo": "fotos/placa-trazas-macro.jpg",
+  "tema": "ia-y-sistemas",
+  "estilo": "documental",
+  "escena": "Macro de una placa electrónica oscura, con pistas, chips y pequeños componentes.",
+  "tags": [
+   "circuito",
+   "placa electrónica",
+   "macro",
+   "trazas",
+   "hardware"
+  ],
+  "para": "Metáfora de las capas de un sistema de IA o las conexiones entre agentes.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "fondo-textura",
+   "separador",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": true,
+  "avisos": [
+   "Detalle denso; si lleva texto, usar velo o márgenes sólidos."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Alexandre Debiève",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/macro-photography-of-black-circuit-board-FO7JIlwjOtU"
+ },
+ {
+  "nombre": "terminal-monitor-negro",
+  "archivo": "fotos/terminal-monitor-negro.jpg",
+  "tema": "ia-y-sistemas",
+  "estilo": "documental",
+  "escena": "Pantalla con líneas de terminal en un extremo, junto a una zona casi negra.",
+  "tags": [
+   "terminal",
+   "monitor",
+   "oscuridad",
+   "contraste",
+   "espacio negativo"
+  ],
+  "para": "Portada sobria para herramientas de IA, automatización o flujos de agentes.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "portada",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": true,
+  "avisos": [
+   "Zona útil de texto a la derecha; revisar que siga libre tras el recorte."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Harshit Katiyar",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/computer-monitor-displaying-code-in-a-dark-room-gEtJoCN1qpM"
+ },
+ {
+  "nombre": "editor-codigo-primer-plano",
+  "archivo": "fotos/editor-codigo-primer-plano.jpg",
+  "tema": "ia-y-sistemas",
+  "estilo": "documental",
+  "escena": "Editor oscuro con código y paneles técnicos vistos muy de cerca.",
+  "tags": [
+   "código",
+   "editor",
+   "terminal",
+   "pantalla",
+   "macro"
+  ],
+  "para": "Acompañar contenido sobre pruebas, instrumentación o revisión de cambios.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "fondo-textura",
+   "tarjeta-web"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "El código visible no representa ningún producto del que se hable."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Lazar Stankovic",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/computer-code-on-dark-screen-dvi4TDiXLiQ"
+ },
+ {
+  "nombre": "manos-soldando-en-taller",
+  "archivo": "fotos/manos-soldando-en-taller.jpg",
+  "tema": "ia-y-sistemas",
+  "estilo": "documental",
+  "escena": "Dos manos, herramientas y un soldador en contacto con una pieza pequeña.",
+  "tags": [
+   "soldadura",
+   "manos",
+   "herramientas",
+   "electrónica",
+   "taller"
+  ],
+  "para": "Mostrar cultura maker, experimentación y trabajo iterativo.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "manos",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Opción humana sin mostrar caras."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Svitlanka Dlinnaya",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-person-is-working-on-some-electrical-equipment-Ou6MDRwsFOY"
+ },
+ {
+  "nombre": "prototipo-electronico-mesa-oscura",
+  "archivo": "fotos/prototipo-electronico-mesa-oscura.jpg",
+  "tema": "ia-y-sistemas",
+  "estilo": "documental",
+  "escena": "Placa de desarrollo y protoboard con cables sobre una superficie negra.",
+  "tags": [
+   "electrónica",
+   "protoboard",
+   "cables",
+   "placa",
+   "prototipo"
+  ],
+  "para": "Metáfora tangible de conectar módulos y construir un primer sistema agéntico.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 1081,
+  "ratio": 1.33,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "Hardware de prototipado real, no fotografía de un agente de IA."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Vishnu Mohanan",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-circuit-board-with-a-soldering-tool-attached-to-it-0iRfjG7IGeo"
+ },
+ {
+  "nombre": "racks-sistemas-en-fila",
+  "archivo": "fotos/racks-sistemas-en-fila.jpg",
+  "tema": "ia-y-sistemas",
+  "estilo": "documental",
+  "escena": "Fila de racks abiertos con cableado y equipos electrónicos.",
+  "tags": [
+   "servidores",
+   "infraestructura",
+   "cables",
+   "rack",
+   "backend"
+  ],
+  "para": "Acompañar material sobre despliegue, dependencias o infraestructura de sistemas.",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "Vertical; la foto no muestra una arquitectura concreta atribuible a THC.",
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Eric Stoynov",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/two-server-racks-filled-with-electronic-components-and-wires-k27hkqXuveo"
+ },
+ {
+  "nombre": "dos-personas-notas-en-pared",
+  "archivo": "fotos/dos-personas-notas-en-pared.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Dos personas de espaldas junto a una pared de notas en un estudio con luz cálida.",
+  "tags": [
+   "personas de espaldas",
+   "post-its",
+   "descubrimiento",
+   "estudio",
+   "colaboración"
+  ],
+  "para": "Acompañar una escena de síntesis, discovery o trabajo de un product trio.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "hero-web",
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "sí",
+  "tono": "medio",
+  "destacada": true,
+  "avisos": [
+   "Foto de contexto, no sesión propia. Buen recorte si se preservan ambas figuras."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Vitaly Gariev",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/two-people-brainstorming-with-sticky-notes-on-wall-ynkz9cpyvzI"
+ },
+ {
+  "nombre": "conversacion-estudio-notas-cristal",
+  "archivo": "fotos/conversacion-estudio-notas-cristal.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Personas en una mesa vistas a través de un cristal con notas al fondo.",
+  "tags": [
+   "conversación",
+   "estudio",
+   "cristal",
+   "portátil",
+   "post-its"
+  ],
+  "para": "Mostrar escucha, dinámica de equipo o contraste de ideas.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "sí",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Evitar logos y textos de pantalla en cortes cerrados."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Vitaly Gariev",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/two-women-collaborate-over-a-laptop-in-an-office-irfWcn-sF48"
+ },
+ {
+  "nombre": "conversacion-mesa-ventana",
+  "archivo": "fotos/conversacion-mesa-ventana.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Dos personas conversando en un estudio con un portátil y plantas.",
+  "tags": [
+   "entrevista",
+   "conversación",
+   "mesa",
+   "equipo",
+   "estudio"
+  ],
+  "para": "Apertura para una pieza sobre entrevistas, mentoría o feedback.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web",
+   "foto-mensaje"
+  ],
+  "personas": "sí",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Personas reconocibles; no sugerir que son clientes o alumnas."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Vitaly Gariev",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/two-women-are-discussing-something-over-a-laptop-pCWMJziO9kk"
+ },
+ {
+  "nombre": "dos-personas-pizarra-planificacion",
+  "archivo": "fotos/dos-personas-pizarra-planificacion.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Dos personas de lado y de espaldas frente a una pizarra gris con notas.",
+  "tags": [
+   "equipo",
+   "pizarra",
+   "post-its",
+   "debate",
+   "planificación"
+  ],
+  "para": "Ilustrar alineamiento entre disciplinas o preparación de un sprint.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web",
+   "foto-mensaje"
+  ],
+  "personas": "sí",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "No presentar como miembros del equipo ni como una sesión de THC."
+  ],
+  "fuente": "Unsplash",
+  "autor": "airfocus",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/people-collaborating-on-project-plan-v89zhr0iBFY"
+ },
+ {
+  "nombre": "equipo-en-mesa-de-trabajo",
+  "archivo": "fotos/equipo-en-mesa-de-trabajo.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Grupo conversando alrededor de una mesa con notas, portátiles y luz natural.",
+  "tags": [
+   "equipo",
+   "mesa",
+   "notas",
+   "portátiles",
+   "colaboración"
+  ],
+  "para": "Contexto de colaboración, alineamiento o formación in-company.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web",
+   "hero-web"
+  ],
+  "personas": "sí",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Caras visibles; usar como escena de stock, nunca como equipo real."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Vitaly Gariev",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/diverse-team-collaborates-around-a-table-in-office-fm4B1xWEIsU"
+ },
+ {
+  "nombre": "equipo-revisando-notas-en-estudio",
+  "archivo": "fotos/equipo-revisando-notas-en-estudio.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Dos personas de pie conversando frente a notas, con mobiliario de estudio al fondo.",
+  "tags": [
+   "discovery",
+   "equipo",
+   "post-its",
+   "conversación",
+   "estudio"
+  ],
+  "para": "Ilustrar una síntesis, revisión de prioridades o reunión de equipo pequeña.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "sí",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Personas visibles; no atribuirles relación con la escuela."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Vitaly Gariev",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/two-colleagues-brainstorming-with-sticky-notes-on-wall-JDQQVA9-Nw0"
+ },
+ {
+  "nombre": "equipo-revisando-pantalla-estudio",
+  "archivo": "fotos/equipo-revisando-pantalla-estudio.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Escena de estudio con iluminación cálida y una pantalla en primer plano.",
+  "tags": [
+   "equipo",
+   "revisión",
+   "pantalla",
+   "estudio",
+   "luz cálida"
+  ],
+  "para": "Ilustrar una demo, una revisión entre pares o el momento de enseñar trabajo.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "Pantalla difusa; no tratarla como un caso real."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Nasik Lababan",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/people-are-working-on-a-laptop-in-a-modern-office-Mgjum08dZx8"
+ },
+ {
+  "nombre": "siluetas-ante-pizarra",
+  "archivo": "fotos/siluetas-ante-pizarra.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Siluetas alrededor de una pizarra iluminada en blanco y negro.",
+  "tags": [
+   "siluetas",
+   "taller",
+   "pizarra",
+   "contraste",
+   "blanco y negro"
+  ],
+  "para": "Ilustrar un taller o el momento de contrastar ideas con el grupo.",
+  "orientacion": "vertical",
+  "ancho": 1080,
+  "alto": 1440,
+  "ratio": 0.75,
+  "usos": [
+   "lado-foto",
+   "pausa",
+   "separador"
+  ],
+  "personas": "figura lejana o silueta",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "Personas no identificables a este tamaño; no presentarlo como un evento propio."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Muhammed Nishal",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-white-board-x7ZD34QEQyM"
+ },
+ {
+  "nombre": "taller-en-una-sala-con-pizarra",
+  "archivo": "fotos/taller-en-una-sala-con-pizarra.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Sesión de trabajo en una sala de madera, con pizarra, mesas y personas.",
+  "tags": [
+   "taller",
+   "facilitación",
+   "aprendizaje",
+   "pizarra",
+   "mesa"
+  ],
+  "para": "Visual de formato práctico, presencial o formación de equipos.",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "sí",
+  "tono": "cálido",
+  "destacada": false,
+  "avisos": [
+   "No usar como foto de una edición o taller de THC."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Frederick Shaw",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/teacher-leading-class-discussion-near-whiteboard-kqRfYVxNANI"
+ },
+ {
+  "nombre": "videollamada-mesa-cuaderno",
+  "archivo": "fotos/videollamada-mesa-cuaderno.jpg",
+  "tema": "equipos",
+  "estilo": "documental",
+  "escena": "Persona gesticulando ante un portátil, junto a un cuaderno abierto.",
+  "tags": [
+   "videollamada",
+   "portátil",
+   "trabajo remoto",
+   "cuaderno",
+   "gesto"
+  ],
+  "para": "Ilustrar formación online, mentoría o una revisión en remoto sin mostrar una interfaz inventada.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web"
+  ],
+  "personas": "sí",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Persona reconocible; solo ambiente genérico."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Vitaly Gariev",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/woman-gesturing-while-on-a-video-call-at-desk-dMiw0B4v6iQ"
+ },
+ {
+  "nombre": "cuaderno-abierto-mesa-oscura",
+  "archivo": "fotos/cuaderno-abierto-mesa-oscura.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Cuaderno abierto sin escribir, bolígrafo y teclado en una mesa oscura.",
+  "tags": [
+   "cuaderno",
+   "bolígrafo",
+   "teclado",
+   "notas",
+   "espacio negativo"
+  ],
+  "para": "Pieza sobre preparar preguntas, anotar decisiones o empezar una sesión.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "foto-mensaje",
+   "portada",
+   "tarjeta-web"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": true,
+  "avisos": [
+   "La página vacía funciona de espacio de apoyo, con velo si hay texto encima."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Amanda Lawrence",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/an-open-notebook-sitting-on-top-of-a-desk-next-to-a-keyboard-gc3MKGke_9g"
+ },
+ {
+  "nombre": "escritorio-junto-al-ventanal",
+  "archivo": "fotos/escritorio-junto-al-ventanal.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Persona trabajando en una mesa junto a un ventanal alto, encuadre vertical.",
+  "tags": [
+   "trabajo individual",
+   "ventana",
+   "estudio",
+   "portátil",
+   "luz natural"
+  ],
+  "para": "Acompañar un carrusel sobre hábitos de PM, escritura o preparación de un taller.",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "lado-foto",
+   "pausa"
+  ],
+  "personas": "sí",
+  "tono": "medio",
+  "destacada": true,
+  "avisos": [
+   "Respetar el ventanal y la figura en el recorte vertical."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Andrew Neel",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/woman-working-on-laptop-in-workspace-QLqNalPe0RA"
+ },
+ {
+  "nombre": "hoja-en-blanco-manos-mesa",
+  "archivo": "fotos/hoja-en-blanco-manos-mesa.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Papel blanco sobre mesa negra con una mano a cada lado.",
+  "tags": [
+   "papel",
+   "manos",
+   "espacio negativo",
+   "mesa",
+   "cenital"
+  ],
+  "para": "Bodegón para una pregunta de apertura, un ejercicio o una plantilla.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 952,
+  "ratio": 1.51,
+  "usos": [
+   "foto-mensaje",
+   "fondo-textura",
+   "portada"
+  ],
+  "personas": "manos",
+  "tono": "medio",
+  "destacada": true,
+  "avisos": [
+   "Cara no visible; detalle limpio para titular con tratamiento de marca."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Kelly Sikkema",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/person-writing-on-white-paper-chPCPU84OBQ"
+ },
+ {
+  "nombre": "cuaderno-minimal-fondo-claro",
+  "archivo": "fotos/cuaderno-minimal-fondo-claro.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Cuaderno y bolígrafo sobre blanco, con encuadre muy limpio.",
+  "tags": [
+   "cuaderno",
+   "bolígrafo",
+   "bodegón",
+   "blanco",
+   "minimalismo"
+  ],
+  "para": "Ilustrar plantilla, checklist, una nota editorial o ejercicio descargable.",
+  "orientacion": "vertical",
+  "ancho": 1080,
+  "alto": 1440,
+  "ratio": 0.75,
+  "usos": [
+   "lado-foto",
+   "fondo-textura",
+   "foto-mensaje"
+  ],
+  "personas": "no",
+  "tono": "claro",
+  "destacada": false,
+  "avisos": [
+   "Útil en media slide o vertical, no como paisaje."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Adrian Regeci",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/notebook-with-a-pencil-on-top-kNTu4tGXlEA"
+ },
+ {
+  "nombre": "cuaderno-rayado-madera",
+  "archivo": "fotos/cuaderno-rayado-madera.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Cuaderno abierto sobre madera cálida, con bolígrafo y lápices a un lado.",
+  "tags": [
+   "cuaderno",
+   "material",
+   "escritura",
+   "madera",
+   "mesa"
+  ],
+  "para": "Notas de investigación, síntesis o preparar el siguiente experimento.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "lado-foto",
+   "foto-mensaje",
+   "tarjeta-web"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "destacada": false,
+  "avisos": [
+   "Mantener el color natural para que la madera aporte calidez."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Clay Banks",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/open-notebook-with-pen-and-pencils-on-desk-n9AaeihA9HI"
+ },
+ {
+  "nombre": "mano-anotando-junto-al-portatil",
+  "archivo": "fotos/mano-anotando-junto-al-portatil.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Vista cenital de una mano con bolígrafo y otra sobre el portátil.",
+  "tags": [
+   "cuaderno",
+   "mano",
+   "portátil",
+   "apuntes",
+   "cenital"
+  ],
+  "para": "Acompañar una guía sobre hábitos de PM o preparación de entrevistas.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 1045,
+  "ratio": 1.38,
+  "usos": [
+   "lado-foto",
+   "tarjeta-web",
+   "foto-mensaje"
+  ],
+  "personas": "manos",
+  "tono": "cálido",
+  "destacada": false,
+  "avisos": [
+   "Revisar teclado, pantalla y marcas si la imagen se usa muy ampliada."
+  ],
+  "fuente": "Unsplash",
+  "autor": "MJ Duford",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/person-is-working-on-a-laptop-and-writing-in-a-notebook-45u1mboQtQE"
+ },
+ {
+  "nombre": "mesa-nocturna-llamada",
+  "archivo": "fotos/mesa-nocturna-llamada.jpg",
+  "tema": "oficio",
+  "estilo": "documental",
+  "escena": "Persona con gafas ante un portátil y una lámpara cálida en un escritorio oscuro.",
+  "tags": [
+   "portátil",
+   "llamada",
+   "escritorio",
+   "foco",
+   "luz cálida"
+  ],
+  "para": "Mostrar seguimiento de trabajo, decisiones en remoto o concentración.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 810,
+  "ratio": 1.78,
+  "usos": [
+   "lado-foto",
+   "separador"
+  ],
+  "personas": "sí",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "Persona reconocible; no usar como retrato ni asociarla con una historia real de THC."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Vitaly Gariev",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/woman-talking-on-phone-at-desk-with-laptop-and-coffee-32HbasUeSA4"
+ },
+ {
+  "nombre": "agua-verde-ondulaciones",
+  "archivo": "fotos/agua-verde-ondulaciones.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Superficie oscura verde azulada con ondas cortas y brillos.",
+  "tags": [
+   "agua",
+   "ondas",
+   "verde",
+   "patrón",
+   "ritmo"
+  ],
+  "para": "Textura sobria para bucles, propagación del cambio o feedback.",
+  "orientacion": "cuadrada",
+  "ancho": 1440,
+  "alto": 1423,
+  "ratio": 1.01,
+  "usos": [
+   "fondo-textura",
+   "separador",
+   "pausa"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": true,
+  "avisos": [
+   "Usar velo si se pone texto encima de las ondas.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Nastia Petruk",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/dark-teal-water-ripples-creating-a-moody-seascape-NpnvBv9HkxU"
+ },
+ {
+  "nombre": "bosque-niebla-troncos",
+  "archivo": "fotos/bosque-niebla-troncos.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Troncos altos en un bosque con neblina y luz suave entre los árboles.",
+  "tags": [
+   "bosque",
+   "niebla",
+   "árboles",
+   "luz difusa",
+   "verde"
+  ],
+  "para": "Ilustrar discovery en incertidumbre o abrir una pausa visual.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 954,
+  "ratio": 1.51,
+  "usos": [
+   "separador",
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": true,
+  "avisos": [
+   "Ramas detalladas: separar el titular o aplicar velo.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "autor": "Pixabay",
+  "licencia": "CC0 1.0",
+  "enlace": "https://www.pexels.com/photo/sun-piercing-on-trees-235635/"
+ },
+ {
+  "nombre": "carretera-curva-bosque-otonal",
+  "archivo": "fotos/carretera-curva-bosque-otonal.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Carretera en curva entre árboles multicolores vista desde arriba.",
+  "tags": [
+   "carretera",
+   "curvas",
+   "bosque",
+   "otoño",
+   "aérea"
+  ],
+  "para": "Alternativa conceptual para roadmap, secuencia de decisiones o camino no lineal.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 959,
+  "ratio": 1.5,
+  "usos": [
+   "portada",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "destacada": true,
+  "avisos": [
+   "La carretera es el elemento principal: no cortarla con el marco ni taparla con texto.",
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Bernd 📷 Dittrich",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-winding-road-in-the-middle-of-a-forest-GtlVPu-_Yqk"
+ },
+ {
+  "nombre": "persona-dunas-blancas",
+  "archivo": "fotos/persona-dunas-blancas.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Una figura pequeña cruza dunas claras ante una cordillera lejana.",
+  "tags": [
+   "dunas",
+   "escala",
+   "recorrido",
+   "persona",
+   "blanco"
+  ],
+  "para": "Metáfora de empezar algo grande, foco o distancia entre intención y ejecución.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 961,
+  "ratio": 1.5,
+  "usos": [
+   "portada",
+   "hero-web",
+   "pausa"
+  ],
+  "personas": "figura lejana o silueta",
+  "tono": "claro",
+  "destacada": true,
+  "avisos": [
+   "Mucho aire; preservar la figura para no perder la escala.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Royce Fonseca",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-lone-person-walks-across-vast-white-sand-dunes-PSm91HOFnN0"
+ },
+ {
+  "nombre": "pinos-con-niebla-y-sol",
+  "archivo": "fotos/pinos-con-niebla-y-sol.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Copas de coníferas oscuras bajo luz cálida y niebla clara.",
+  "tags": [
+   "coníferas",
+   "bosque",
+   "neblina",
+   "contraluz",
+   "paisaje"
+  ],
+  "para": "Contraste visual para abrir un bloque sobre visión o dirección.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "hero-web",
+   "portada",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "destacada": true,
+  "avisos": [
+   "Zona clara arriba; con texto a sangre aplicar el velo de marca.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Johannes Plenio",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/green-pine-trees-covered-with-fog-GN26A6QXrZ0"
+ },
+ {
+  "nombre": "sendero-bosque-invierno-niebla",
+  "archivo": "fotos/sendero-bosque-invierno-niebla.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Sendero oscuro entre árboles sin hojas en un bosque cubierto por niebla, en blanco y negro.",
+  "tags": [
+   "bosque",
+   "sendero",
+   "niebla",
+   "invierno",
+   "blanco y negro"
+  ],
+  "para": "Metáfora vertical para navegar incertidumbre o detectar una señal.",
+  "orientacion": "vertical",
+  "ancho": 852,
+  "alto": 1280,
+  "ratio": 0.67,
+  "usos": [
+   "pausa",
+   "separador",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": true,
+  "avisos": [
+   "Foto vertical; conservar la profundidad del sendero al recortar.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido.",
+   "Pequeña (852 × 1280 px): para tarjetas o media pieza, no a sangre."
+  ],
+  "fuente": "Pixabay",
+  "autor": "brenkee",
+  "licencia": "CC0 1.0",
+  "enlace": "https://pixabay.com/photos/autumn-fog-forest-trees-mist-2989943/"
+ },
+ {
+  "nombre": "via-lactea-horizonte-bajo",
+  "archivo": "fotos/via-lactea-horizonte-bajo.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Cielo estrellado horizontal con la Vía Láctea y horizonte bajo oscuro.",
+  "tags": [
+   "estrellas",
+   "vía láctea",
+   "noche",
+   "horizonte",
+   "escala"
+  ],
+  "para": "Abrir un tema de visión, futuro de producto o ambición compartida.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "hero-web",
+   "portada",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": true,
+  "avisos": [
+   "Usar velo verde con texto; el horizonte se presta a formatos anchos.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Tobias Rademacher",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/milky-way-and-stars-in-a-dark-night-sky-oQR1B87HsNs"
+ },
+ {
+  "nombre": "bosque-escondido-en-niebla",
+  "archivo": "fotos/bosque-escondido-en-niebla.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Copas de pinos vistas a lo lejos, borradas de forma gradual por niebla blanca.",
+  "tags": [
+   "bosque",
+   "pinos",
+   "niebla",
+   "espacio negativo",
+   "verde oscuro"
+  ],
+  "para": "Representar incertidumbre, señales que emergen o hipótesis por validar.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "hero-web",
+   "portada",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Buen aire en la mitad superior; encuadrar conservando la línea de árboles.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Alex Kulikov",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/pine-forest-in-thick-mist-GvvhfzaiEHg"
+ },
+ {
+  "nombre": "carretera-bosque-desde-arriba",
+  "archivo": "fotos/carretera-bosque-desde-arriba.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Ruta estrecha entre coníferas oscuras en una toma aérea vertical.",
+  "tags": [
+   "bosque",
+   "carretera",
+   "verde oscuro",
+   "aérea",
+   "trayectoria"
+  ],
+  "para": "Roadmap conceptual o transición en un carrusel vertical.",
+  "orientacion": "vertical",
+  "ancho": 810,
+  "alto": 1440,
+  "ratio": 0.56,
+  "usos": [
+   "pausa",
+   "lado-foto",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "Conservar la ruta central al pasar a 4:5.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Dejan Zakic",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/an-aerial-view-of-a-road-winding-through-a-forest-pIJyorTFgI8"
+ },
+ {
+  "nombre": "cielo-estrellado-montanas-vertical",
+  "archivo": "fotos/cielo-estrellado-montanas-vertical.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Cielo vertical sobre montañas oscuras, con estrellas en el centro.",
+  "tags": [
+   "montañas",
+   "noche",
+   "estrellas",
+   "azul oscuro",
+   "vertical"
+  ],
+  "para": "Pausa contemplativa o portada de carrusel sobre horizonte de largo plazo.",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "pausa",
+   "separador",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "No recortar la montaña si aporta escala al encuadre.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Filip Kvasnak",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/milky-way-galaxy-over-silhouetted-mountains-at-night-UeRIcbTthwE"
+ },
+ {
+  "nombre": "claro-bosque-contraluz",
+  "archivo": "fotos/claro-bosque-contraluz.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Claro en bosque de coníferas con sol entrando entre los troncos.",
+  "tags": [
+   "coníferas",
+   "bosque",
+   "contraluz",
+   "claro",
+   "verde"
+  ],
+  "para": "Pausa vertical sobre foco, aprendizaje o claridad en medio del ruido.",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1280,
+  "ratio": 0.75,
+  "usos": [
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Encuadre vertical; no forzar un hero horizontal.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido.",
+   "Pequeña (960 × 1280 px): para tarjetas o media pieza, no a sangre."
+  ],
+  "fuente": "Pixabay",
+  "autor": "nikolayhg",
+  "licencia": "CC0 1.0",
+  "enlace": "https://pixabay.com/photos/tree-snow-sun-woods-coniferous-17589/"
+ },
+ {
+  "nombre": "cordillera-azul-amanecer",
+  "archivo": "fotos/cordillera-azul-amanecer.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Cordilleras en capas azuladas y turquesas bajo un cielo naranja suave.",
+  "tags": [
+   "montañas",
+   "capas",
+   "horizonte",
+   "amanecer",
+   "calma"
+  ],
+  "para": "Visión de largo plazo, perspectiva o evolución de un producto.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 698,
+  "ratio": 2.06,
+  "usos": [
+   "portada",
+   "hero-web",
+   "pausa"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "La silueta funciona a sangre; dejar margen al pico más alto.",
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Willian Justen de Vasconcellos",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/landscape-photography-of-mountains-with-fog-_MMP5j_fCqw"
+ },
+ {
+  "nombre": "costa-bruma-ultimo-sol",
+  "archivo": "fotos/costa-bruma-ultimo-sol.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Costa rocosa y agua alisada por la exposición, con luz naranja al fondo.",
+  "tags": [
+   "costa",
+   "rocas",
+   "mar",
+   "atardecer",
+   "bruma"
+  ],
+  "para": "Cierre editorial de una sesión sobre cambio, paciencia o reflexión.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "pausa",
+   "separador",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "cálido",
+  "destacada": false,
+  "avisos": [
+   "El detalle de las rocas queda abajo; proteger el horizonte en el recorte.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "autor": "Flickr",
+  "licencia": "CC0 1.0",
+  "enlace": "https://www.pexels.com/photo/brown-and-black-rock-formations-with-fog-during-sunset-156793/"
+ },
+ {
+  "nombre": "dunas-relieve-figura-distante",
+  "archivo": "fotos/dunas-relieve-figura-distante.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Dunas de relieve cálido con una figura diminuta hacia el centro.",
+  "tags": [
+   "desierto",
+   "dunas",
+   "escala",
+   "capas",
+   "recorrido"
+  ],
+  "para": "Pausa vertical para estrategia, decisión o resiliencia.",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "figura lejana o silueta",
+  "tono": "cálido",
+  "destacada": false,
+  "avisos": [
+   "La figura no es protagonista de identidad; no encuadrar tan cerrado que desaparezca.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Rafael Peier",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/person-in-red-cloak-on-sand-dune-i_J0c5m6yvc"
+ },
+ {
+  "nombre": "estrellas-cielo-malva",
+  "archivo": "fotos/estrellas-cielo-malva.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Cielo nocturno malva con estrellas finas y un borde de nubes iluminadas.",
+  "tags": [
+   "cielo nocturno",
+   "estrellas",
+   "nube",
+   "malva",
+   "espacio negativo"
+  ],
+  "para": "Abrir un bloque sobre visión, ambición o futuro sin recurrir a una imagen literal.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "portada",
+   "separador",
+   "fondo-textura"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "La zona más limpia está arriba; no confundir con una fotografía astronómica explicativa.",
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "autor": "Free Nature Stock",
+  "licencia": "CC0 1.0",
+  "enlace": "https://www.pexels.com/photo/starry-night-sky-982384/"
+ },
+ {
+  "nombre": "luz-abriendose-sobre-campo",
+  "archivo": "fotos/luz-abriendose-sobre-campo.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Nubes grises densas con rayos de luz sobre un campo verde.",
+  "tags": [
+   "cielo",
+   "nubes",
+   "rayos de luz",
+   "campo",
+   "horizonte"
+  ],
+  "para": "Representar la claridad que aparece tras ordenar un problema complejo.",
+  "orientacion": "horizontal",
+  "ancho": 1280,
+  "alto": 843,
+  "ratio": 1.52,
+  "usos": [
+   "pausa",
+   "separador",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Horizonte bajo; comprobar el peso del cielo al superponer un titular.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido.",
+   "Pequeña (1280 × 843 px): para tarjetas o media pieza, no a sangre."
+  ],
+  "fuente": "Pixabay",
+  "autor": "brenkee",
+  "licencia": "CC0 1.0",
+  "enlace": "https://pixabay.com/photos/clouds-green-beautiful-landscape-1280438/"
+ },
+ {
+  "nombre": "mar-espuma-cenital",
+  "archivo": "fotos/mar-espuma-cenital.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Agua azul oscura con espuma blanca en primer plano.",
+  "tags": [
+   "mar",
+   "olas",
+   "espuma",
+   "azul",
+   "movimiento"
+  ],
+  "para": "Metáfora de feedback loops, ciclos de demanda o energía de lanzamiento.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "pausa",
+   "separador",
+   "fondo-textura"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Ubicar el texto en el agua oscura, no sobre la espuma.",
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Pexels",
+  "autor": "JÉSHOOTS",
+  "licencia": "CC0 1.0",
+  "enlace": "https://www.pexels.com/photo/ocean-sea-waves-7509/"
+ },
+ {
+  "nombre": "montanas-capas-luz-suave",
+  "archivo": "fotos/montanas-capas-luz-suave.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Capas de montañas desenfocadas con un primer plano oscuro y cielo claro.",
+  "tags": [
+   "montañas",
+   "perspectiva",
+   "capas",
+   "horizonte",
+   "espacio negativo"
+  ],
+  "para": "Introducir estrategia, niveles de decisión o planificación por horizontes.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 960,
+  "ratio": 1.5,
+  "usos": [
+   "portada",
+   "hero-web",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "El lado superior tiene más aire, sujeto al recorte.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Frank Eiffert",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/mountain-ridges-in-misty-landscape-umoOIoSRaDc"
+ },
+ {
+  "nombre": "orilla-marea-vertical",
+  "archivo": "fotos/orilla-marea-vertical.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Orilla y agua vistas desde arriba con una línea fina de espuma.",
+  "tags": [
+   "mar",
+   "arena",
+   "espuma",
+   "límite",
+   "vista aérea"
+  ],
+  "para": "Pausa minimalista, metáfora de umbral o transición entre bloques.",
+  "orientacion": "vertical",
+  "ancho": 1080,
+  "alto": 1440,
+  "ratio": 0.75,
+  "usos": [
+   "fondo-textura",
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Composición vertical; mantener la línea de la orilla.",
+   "Color fuera de la paleta: úsala en B/N o con el velo verde oscuro.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Hameen Reynolds",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/aerial-view-of-waves-crashing-on-a-sandy-beach-zWFa7mlQAYk"
+ },
+ {
+  "nombre": "prado-valla-luz-tarde",
+  "archivo": "fotos/prado-valla-luz-tarde.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Prado al final del día con una valla baja, árboles y luz cálida de fondo.",
+  "tags": [
+   "prado",
+   "valla",
+   "árboles",
+   "luz cálida",
+   "calma"
+  ],
+  "para": "Separador de reflexión o última slide sobre qué hacer a continuación.",
+  "orientacion": "horizontal",
+  "ancho": 1280,
+  "alto": 835,
+  "ratio": 1.53,
+  "usos": [
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "Tonos oscuros y claros mezclados; texto fuera o con el velo de marca.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido.",
+   "Pequeña (1280 × 835 px): para tarjetas o media pieza, no a sangre."
+  ],
+  "fuente": "Pixabay",
+  "autor": "brenkee",
+  "licencia": "CC0 1.0",
+  "enlace": "https://pixabay.com/photos/quiet-place-nature-landscape-1279642/"
+ },
+ {
+  "nombre": "silueta-ciudad-ultimas-luces",
+  "archivo": "fotos/silueta-ciudad-ultimas-luces.jpg",
+  "tema": "paisaje",
+  "estilo": "paisaje",
+  "escena": "Figura oscura recortada contra el cielo del anochecer, con luces urbanas desenfocadas abajo.",
+  "tags": [
+   "ciudad",
+   "silueta",
+   "atardecer",
+   "luces",
+   "horizonte"
+  ],
+  "para": "Pausa sobre visión de futuro, mirar fuera del equipo o tomar perspectiva.",
+  "orientacion": "horizontal",
+  "ancho": 1280,
+  "alto": 853,
+  "ratio": 1.5,
+  "usos": [
+   "pausa",
+   "lado-foto",
+   "separador"
+  ],
+  "personas": "figura lejana o silueta",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "La figura ocupa la izquierda; el aire está a la derecha. Mejor para media pieza que para un hero muy ancho.",
+   "Paisaje: como metáfora en separadores, pausas, cierres o cabecera, no como foto principal de un contenido.",
+   "Pequeña (1280 × 853 px): para tarjetas o media pieza, no a sangre."
+  ],
+  "fuente": "Pixabay",
+  "autor": "brenkee",
+  "licencia": "CC0 1.0",
+  "enlace": "https://pixabay.com/photos/above-the-city-dark-night-sky-city-1287208/"
+ },
+ {
+  "nombre": "silueta-en-umbral-de-luz",
+  "archivo": "fotos/silueta-en-umbral-de-luz.jpg",
+  "tema": "texturas",
+  "estilo": "textura",
+  "escena": "Silueta en movimiento cruzando una franja de luz entre planos oscuros.",
+  "tags": [
+   "silueta",
+   "umbral",
+   "luz",
+   "sombra",
+   "movimiento"
+  ],
+  "para": "Metáfora visual del cambio de rol o del salto de PM a líder.",
+  "orientacion": "vertical",
+  "ancho": 1152,
+  "alto": 1440,
+  "ratio": 0.8,
+  "usos": [
+   "separador",
+   "pausa",
+   "lado-foto"
+  ],
+  "personas": "figura lejana o silueta",
+  "tono": "oscuro",
+  "destacada": true,
+  "avisos": [
+   "Vertical y sin uso de la arquitectura como reclamo corporativo."
+  ],
+  "fuente": "Unsplash",
+  "autor": "ulziibayar badamdorj",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/a-person-walks-through-a-sunlit-architectural-space-ewDkY8ZPAMk"
+ },
+ {
+  "nombre": "sombras-en-planos-verdes",
+  "archivo": "fotos/sombras-en-planos-verdes.jpg",
+  "tema": "texturas",
+  "estilo": "textura",
+  "escena": "Planos verdes con sombras geométricas y contraste, en vertical.",
+  "tags": [
+   "verde",
+   "sombra",
+   "abstracto",
+   "planos",
+   "textura"
+  ],
+  "para": "Fondo de pausa sobre sistemas de diseño, capas o decisiones interdependientes.",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "fondo-textura",
+   "separador",
+   "pausa"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": true,
+  "avisos": [
+   "No teñir el archivo maestro; usar el tratamiento de la pieza si corresponde."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Veronica",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/green-leaf-with-sunlight-and-shadow-patterns-9q9HglduUhA"
+ },
+ {
+  "nombre": "fibras-vegetales-contraluz",
+  "archivo": "fotos/fibras-vegetales-contraluz.jpg",
+  "tema": "texturas",
+  "estilo": "textura",
+  "escena": "Fibras o tallos difuminados en contraluz dorado y sombras oscuras.",
+  "tags": [
+   "contraluz",
+   "textura vegetal",
+   "detalle",
+   "desenfoque natural",
+   "dorado"
+  ],
+  "para": "Separador menos literal sobre cambio, descubrimiento o una idea que empieza a tomar forma.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 961,
+  "ratio": 1.5,
+  "usos": [
+   "fondo-textura",
+   "pausa",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "oscuro",
+  "destacada": false,
+  "avisos": [
+   "Aire útil a la izquierda; no añadir otro efecto fuera de marca."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Liana S",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/sunlight-filtering-through-green-leaves-and-shadows-StbRd1g8Kr0"
+ },
+ {
+  "nombre": "madera-desgastada-cenital",
+  "archivo": "fotos/madera-desgastada-cenital.jpg",
+  "tema": "texturas",
+  "estilo": "textura",
+  "escena": "Superficie de madera oscura con uniones y marcas de uso.",
+  "tags": [
+   "madera",
+   "textura",
+   "superficie",
+   "material",
+   "retícula"
+  ],
+  "para": "Fondo para una pieza sobre oficio o una pausa entre bloques.",
+  "orientacion": "horizontal",
+  "ancho": 1440,
+  "alto": 886,
+  "ratio": 1.63,
+  "usos": [
+   "fondo-textura",
+   "separador"
+  ],
+  "personas": "no",
+  "tono": "medio",
+  "destacada": false,
+  "avisos": [
+   "Reducir contraste detrás de texto."
+  ],
+  "fuente": "Pexels",
+  "autor": "Pixabay",
+  "licencia": "CC0 1.0",
+  "enlace": "https://www.pexels.com/photo/brown-wooden-surface-210546/"
+ },
+ {
+  "nombre": "pasos-sombras-geometricas",
+  "archivo": "fotos/pasos-sombras-geometricas.jpg",
+  "tema": "texturas",
+  "estilo": "textura",
+  "escena": "Piernas en un suelo de losas con líneas y sombras diagonales duras.",
+  "tags": [
+   "pasos",
+   "sombra",
+   "geometría",
+   "suelo",
+   "diagonal"
+  ],
+  "para": "Metáfora de un paso concreto, transición o progresión.",
+  "orientacion": "vertical",
+  "ancho": 960,
+  "alto": 1440,
+  "ratio": 0.67,
+  "usos": [
+   "pausa",
+   "lado-foto",
+   "fondo-textura"
+  ],
+  "personas": "piernas, sin cara",
+  "tono": "cálido",
+  "destacada": false,
+  "avisos": [
+   "Mantener el pie y la diagonal en el recorte."
+  ],
+  "fuente": "Unsplash",
+  "autor": "Jan Jobczyk",
+  "licencia": "Unsplash License",
+  "enlace": "https://unsplash.com/photos/person-walking-on-tiled-ground-with-strong-sunlight-and-shadows-GvlXhdvQSHA"
+ }
+]

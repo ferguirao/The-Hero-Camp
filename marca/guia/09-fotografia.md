@@ -190,7 +190,7 @@ Para un evento o una edición, pide como mínimo:
 
 Láminas: `ejemplos/imagenes-en-composicion.png` (fila "Lo que no se hace") y `ejemplos/fotografia-tratamiento.png`.
 
-- Stock genérico que no enseña ni personas ni oficio (edificios, aviones, apretones de manos, bombillas, puzles, dianas).
+- Stock genérico que no enseña ni personas ni oficio (edificios, aviones, apretones de manos, bombillas, puzles, dianas). Los paisajes del banco de la marca (tema `paisaje`) son la excepción: valen como metáfora en separadores, pausas y cierres, no como foto principal de un contenido (decisión 34).
 - Posados rígidos de banco de imágenes: grupos sonriendo a cámara alrededor de un portátil.
 - Texto sobre una foto cargada sin velo.
 - Tintes, duotonos o degradados de colores que no son de la marca; filtros de Instagram, viñetas, desenfoques artificiales. El único velo es verde oscuro y el único filtro, el B/N.
@@ -203,42 +203,25 @@ Láminas: `ejemplos/imagenes-en-composicion.png` (fila "Lo que no se hace") y `e
 
 ## Fotos de ejemplo
 
-`fotografia/` tiene fotos sacadas de la web actual para ilustrar los patrones (ver su README). Sirven de ejemplo, no de banco de imágenes. La subcarpeta `fotografia/banco/` es distinta: son 18 fotos de Pexels con licencia y crédito, listas para piezas nuevas (ver "Banco de la marca").
+`fotografia/` tiene fotos sacadas de la web actual para ilustrar los patrones (ver su README). Sirven de ejemplo, no de banco de imágenes. Las fotos listas para piezas nuevas están en la skill `thc-fotos` (ver "Banco de la marca").
 
 ## Fuentes de imágenes
 
-- Propias (sesiones, eventos, retratos del equipo): primera opción. Los retratos del equipo están en la web (`the-hero-camp-website/public/assets/equipo-*.png`).
-- Bancos con licencia clara: Pexels, Unsplash, Pixabay (las skills usan Pexels y Pixabay). Guarda autor, URL y licencia junto a la imagen. Los bancos que usan las skills son Pexels y Pixabay (siguiente sección).
+- Propias (sesiones, eventos, retratos del equipo): primera opción.
+- Entrenadores: nombre, cargo y retrato salen de la skill `thc-entrenadores` (decisión 33).
+- El banco de la marca (`thc-fotos`): fotos de Unsplash, Pexels y Pixabay elegidas para THC, para cuando no hay foto propia.
 - Nunca: Google Imágenes ni capturas de terceros.
 
 ## Banco de la marca
 
-`fotografia/banco/` tiene 18 fotos de Pexels ya descargadas (1440 px, sin metadatos), con `indice.json` (escena, estilo, orientación, usos, personas, avisos) y `ORIGEN.md` (autor, enlace y licencia). Es la primera opción cuando no hay foto propia: funciona sin red ni clave, y también en las skills de claude.ai.
+La skill `thc-fotos` (`marca/skills/thc-fotos/`) tiene 93 fotos de Unsplash, Pexels y Pixabay (1440 px, sin metadatos) con `indice.json`: tema, escena, etiquetas, orientación, tono, si salen personas, usos, si es destacada, avisos, autor y licencia. Funciona sin red ni clave, también en claude.ai.
 
-- Listar y elegir: `buscar-foto.py banco --uso pausa --orientacion vertical` (usos: `foto-mensaje`, `lado-foto`, `pausa`, `separador`, `fondo-textura`, `hero-web`). Copiar a la pieza con su crédito: `buscar-foto.py usar NOMBRE --a assets/pausa.jpg`.
-- Las marcadas `revisar` no se usan sin decirle a la persona por qué dudamos; los `avisos` de cada foto se respetan (texto legible, marcas, personas reconocibles).
-- Valen las mismas reglas de abajo: ambiente y concepto, nunca retrato ni foto de una sesión de THC, tratamiento B/N o velo, crédito en la pieza.
-- Ampliarlo: añade la foto a la carpeta, una entrada en `indice.json` y una línea en `ORIGEN.md`. Cada foto pesa unos 100 KB y va dentro de los zips de `thc-estilos` y `thc-web`.
-
-## Fotos de banco con Pexels y Pixabay
-
-Si ninguna del banco de la marca encaja, las skills pueden buscar y descargar fotos con `buscar-foto.py` (junto al `SKILL.md` de `thc-estilos`). Lo de "Real antes que stock" y "Lo que no se hace" sigue valiendo: el banco completa, no sustituye. Las fuentes son Pexels (por defecto) y Pixabay; Unsplash se descartó (decisión 31).
-
-**Cuándo sí.** La pieza gana con una foto y no hay una propia que encaje: ambiente y concepto (una mesa de trabajo, una pizarra con notas, manos escribiendo, un cuaderno junto al portátil, un lugar, un detalle). Encaja con el estilo documental y con el bodegón. Se prefieren fotos sin rostro, de espaldas o solo de manos.
-
-**Cuándo no.**
-- Como retrato o foto de personas concretas: equipo, alumnos, ponentes, clientes. Esas son propias o no hay foto (nombre como titular, ver `thc-web` y `thc-presentaciones`).
-- Como foto de un evento o sesión de THC: una foto de banco nunca se presenta como lo que no es. En un caso de cliente, la sesión se cuenta con fotos de la sesión.
-- Una persona de banco con cara visible no se usa como si fuera de THC ni se le pone nombre.
-- Lo ya prohibido arriba: edificios, aviones, apretones de manos, bombillas, puzles, dianas, grupos posando.
-
-**Cómo se busca.**
-- Consulta concreta y en inglés, describiendo la escena como un documental: `hands writing on whiteboard with sticky notes`, `open notebook and laptop on wooden desk, natural light`. Sin conceptos abstractos (`innovation`, `teamwork`), que devuelven justo el stock genérico que la marca no quiere.
-- Orientación por formato: `landscape` en slides, hero y tarjetas de web; `portrait` en redes 4:5 y 9:16; `squarish` en 1:1. Se piden 6 y se elige por luz natural, color natural, encuadre limpio, sin logos ni texto legible; se mira cómo queda ya colocada en la pieza.
-- Tratamiento y composición, los de esta guía: B/N si lleva algo encima, velo verde oscuro al 78 % si lleva texto, proporción de "Layouts por formato". Se aplican con CSS sobre la imagen guardada.
-
-**Descarga y crédito.**
-- La foto elegida se descarga con `buscar-foto.py descargar` a la carpeta de assets de la pieza (el archivo, no un enlace a la biblioteca: Pixabay no permite el hotlinking permanente y así la pieza se exporta sin red). El script apunta autor, URL, licencia y fecha en `ORIGEN.md`, junto al archivo.
-- La pieza lleva el crédito (`Foto de NOMBRE en Pexels`, con un enlace visible a la biblioteca; Pexels lo exige y Pixabay pide indicar de dónde salen): en web, en el pie; en slides, en la slide final o en las notas; en carruseles, en el texto del post; en email, en el pie.
-
-**Las claves.** Cada biblioteca da una clave gratuita: `PEXELS_API_KEY` (pexels.com/api) y `PIXABAY_KEY` (pixabay.com/api/docs). Es solo para cuando ninguna del banco encaja. Las aporta quien usa la skill, como variables de entorno; no van en el repo, ni en un archivo que se suba, ni en el código de la pieza. Sin clave, o sin acceso a la red (las skills en claude.ai pueden tener la red restringida), se sigue sin foto como antes y se dice al entregar qué fotos faltan y por qué.
+- Elegir: `buscar-foto.py buscar --uso foto-mensaje --orientacion horizontal`, `--tema ia`, `--texto "brújula"`, `--sin-personas`. Copiar a la pieza: `buscar-foto.py usar NOMBRE --a img/`.
+- **Usos**: `hero-web` (cabecera de una web), `portada`, `tarjeta-web`, `lado-foto` (foto a un lado y texto al otro), `foto-mensaje` (foto de fondo con velo y texto encima), `separador`, `pausa`, `cierre` y `fondo-textura`. Qué uso pide cada pieza, en el `SKILL.md` de `thc-fotos`.
+- **Tratamiento**: el de esta guía. Con texto encima, B/N y velo verde oscuro al 78 %. Las fotos con color fuera de la paleta (lo dice su aviso) van en B/N o con velo.
+- **Personas**: las fotos de banco pueden mostrar equipos, reuniones o talleres (decisión 34). Lo que no se hace es ponerles nombre ni presentarlas como un entrenador, un alumno o un cliente concretos. Para un entrenador, `thc-entrenadores`.
+- **Sin crédito**: las licencias de Unsplash, Pexels y Pixabay no lo exigen y THC no lo pone (decisión 34). Las fotos son para piezas de THC: no se ofrecen sueltas ni como banco a terceros (la licencia de Unsplash no deja montar con ellas un servicio parecido al suyo).
+- Los `avisos` de cada foto se respetan (texto legible, marcas, color). Las marcadas `revisar` no se usan sin decir por qué dudamos.
+- Si ninguna encaja, la pieza va sin foto y se dice al entregar. No se busca fuera ni se genera una.
+- En una serie, un solo tratamiento y fotos de temperatura parecida.
+- Ampliarlo: añade la foto a `fotos/` (1440 px en el lado largo, JPEG, sin metadatos, nombre que describa la escena) y su entrada en `indice.json`. Cada foto pesa unos 120 KB; el zip no puede pasar de 200 archivos.

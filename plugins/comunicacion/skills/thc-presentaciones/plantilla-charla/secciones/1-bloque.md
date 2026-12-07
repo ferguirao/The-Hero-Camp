@@ -18,7 +18,7 @@ caja: false
 ---
 
 ::foto::
-<div class="hueco-foto">FOTO: [descripción]. Sustitúyelo por <code>&lt;img src="/img/archivo.jpg" alt="…" /&gt;</code></div>
+<div class="hueco-foto">FOTO del banco (thc-fotos, uso foto-mensaje): <code>buscar-foto.py usar NOMBRE --a public/img/</code>. Sustitúyelo por <code>&lt;img src="/img/archivo.jpg" alt="…" /&gt;</code></div>
 
 ::default::
 
@@ -51,6 +51,22 @@ class: p-titulo-fino
     <span>[Una línea]</span>
   </div>
 </div>
+
+---
+layout: lado-foto
+lado: der
+ancho: 42%
+kicker: "[Contexto]"
+---
+
+::foto::
+<div class="hueco-foto">FOTO del banco (thc-fotos, uso lado-foto): <code>buscar-foto.py usar NOMBRE --a public/img/</code>. Sustitúyelo por <code>&lt;img src="/img/archivo.jpg" alt="…" /&gt;</code></div>
+
+::default::
+
+# [Titular que afirma algo concreto]
+
+[Como mucho dos frases cortas. La foto acompaña la idea, no la repite.]
 
 ---
 layout: pregunta
