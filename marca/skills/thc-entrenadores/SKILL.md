@@ -32,11 +32,16 @@ python3 buscar-entrenador.py usar ID --a carpeta/de/la/pieza/
 2. **Cargo sin confirmar** (`cargo_confirmado: false`): úsalo, pero avisa en la entrega de que hay que comprobarlo antes de publicar. Si la empresa es "Por confirmar", no la pongas: solo el nombre y el rol.
 3. **Sin retrato** (`retrato: null`): deja el hueco marcado y pide la foto. Nunca otra foto en su lugar, ni una generada, ni una silueta que parezca esa persona.
 4. **No está en el índice**: no inventes cargo ni busques una foto por tu cuenta. Pregunta.
-5. **Tamaño**: los retratos actuales son pequeños (de 150 a 400 px). Valen para fichas, avatares y miniaturas; no a sangre ni a gran tamaño. Si la pieza lo necesita, pide una foto mayor.
+5. **Tamaño**: cada retrato dice su `resolucion`.
+   - `alta` (1000 px o más): retrato grande, por ejemplo media slide o una ficha destacada.
+   - `media` (600–999 px): tarjeta web, ficha o foto de apoyo en una slide; no a sangre.
+   - `miniatura`: solo avatar pequeño; pide el original si la pieza se publica.
+   
+   Lee también `avisos_retrato`: hay encuadres abiertos o circulares que no sirven para un primer plano.
 6. **Varios entrenadores en una misma pieza**: mismo encuadre, mismo tamaño y mismo tratamiento para todos (las reglas de series de `thc-estilos`).
 
 ## Qué hay en la carpeta
 
-- `indice.json`: un registro por entrenador con `id`, `nombre`, `rol`, `empresa`, `cargo_confirmado`, `verificacion` (de dónde sale el dato), `retrato`, `retrato_px`, `fuente_retrato` y `fuentes`.
+- `indice.json`: un registro por entrenador con `id`, `nombre`, `rol`, `empresa`, `cargo_confirmado`, `verificacion` (de dónde sale el dato), `retrato`, `retrato_px`, `resolucion`, `uso_retrato`, `avisos_retrato`, `fuente_retrato` y `fuentes`.
 - `fotos/`: los retratos, sin metadatos.
 - `buscar-entrenador.py`: búsqueda y copia.

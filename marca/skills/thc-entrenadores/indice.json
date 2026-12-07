@@ -11,14 +11,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/alejandro-carbajo.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/",
     "https://es.linkedin.com/in/alexcarbajo"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "alejandro-chicharro",
@@ -29,13 +31,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/alejandro-chicharro.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "alejandro-lopez-besteiro",
@@ -46,13 +50,15 @@
    "verificacion": "Última ficha de curso localizada",
    "retrato": "fotos/alejandro-lopez-besteiro.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "alejandro-magro",
@@ -63,14 +69,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/alejandro-magro.jpg",
    "retrato_px": [
-    400,
-    400
+    1200,
+    1200
    ],
    "fuente_retrato": "https://www.superproductdesigner.com/",
    "fuentes": [
     "https://es.linkedin.com/posts/the-hero-camp_digital-product-designer-%C3%BAltima-plaza-activity-7381569063002660864-kCjC",
     "https://es.linkedin.com/in/alejandromagro"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "alejandro-malagon",
@@ -81,13 +89,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/alejandro-malagon.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "alexandra-valdivieso",
@@ -98,14 +108,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/alexandra-valdivieso.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-designer-pro/",
     "https://www.alexandravaldivieso.com/about-me"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "alvaro-mattos",
@@ -116,13 +128,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/alvaro-mattos.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-product-manager/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "ana-carracosa",
@@ -133,14 +147,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/ana-carracosa.jpg",
    "retrato_px": [
-    400,
-    400
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
    "fuentes": [
     "https://theherocamp.com/product-discovery-remotetraining/",
     "https://www.materiaprima.net/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "andrea-melisa-baudon",
@@ -151,14 +167,16 @@
    "verificacion": "Perfil profesional y calendario AI Designer Pro",
    "retrato": "fotos/andrea-melisa-baudon.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-designer-pro/",
     "https://melbaudon.com/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "angel-ramos",
@@ -176,6 +194,10 @@
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager-ed-57-ai-edition/",
     "https://www.doit.com/meet/angel"
+   ],
+   "resolucion": "miniatura",
+   "avisos_retrato": [
+    "La foto grande que se encontró es un avatar ilustrado, no una foto: se mantiene la de 400 px. Pedir un retrato."
    ]
   },
   {
@@ -187,14 +209,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/angela-romero.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
    "fuentes": [
     "https://theherocamp.com/product-discovery-remotetraining/",
     "https://es.linkedin.com/in/aromeropd"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "ariadna-gotanegra-galbany",
@@ -205,14 +229,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/ariadna-gotanegra-galbany.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
    "fuentes": [
     "https://theherocamp.com/product-discovery-remotetraining/",
     "https://es.linkedin.com/in/ariadnagotanegra"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "barbara-lopez-garcia",
@@ -223,14 +249,16 @@
    "verificacion": "Cargo contrastado con la ficha docente",
    "retrato": "fotos/barbara-lopez-garcia.jpg",
    "retrato_px": [
-    400,
-    267
+    450,
+    300
    ],
    "fuente_retrato": "https://www.hosteltur.com/academy/profesionales/barbara-lopez-garcia",
    "fuentes": [
     "https://theherocamp.com/product-leader/",
     "https://www.hosteltur.com/academy/profesionales/barbara-lopez-garcia"
-   ]
+   ],
+   "resolucion": "miniatura",
+   "uso_retrato": "Solo avatar pequeño; pedir original para publicar"
   },
   {
    "id": "blanca-melian",
@@ -241,13 +269,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/blanca-melian.jpg",
    "retrato_px": [
-    150,
-    150
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "carlos-jimenez",
@@ -258,14 +288,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/carlos-jimenez.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/",
     "https://www.linkedin.com/in/cjimenez"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "carmen-bouza-fernandez",
@@ -276,14 +308,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/carmen-bouza-fernandez.jpg",
    "retrato_px": [
-    300,
-    400
+    900,
+    1200
    ],
    "fuente_retrato": "https://asociaciondag.github.io/site/es/socios/carmen-bouza/",
    "fuentes": [
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
     "https://www.linkedin.com/in/carmenbouza/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "carolina-lopez-tomas",
@@ -294,15 +328,17 @@
    "verificacion": "Nombre contrastado con el perfil enlazado desde DPM64",
    "retrato": "fotos/carolina-lopez-tomas.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
     "https://www.linkedin.com/in/carolinalopeztomas/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "claudia-cuevas-rodriguez",
@@ -313,14 +349,16 @@
    "verificacion": "Empresa en perfil profesional; cargo sin confirmar",
    "retrato": "fotos/claudia-cuevas-rodriguez.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/",
     "https://es.linkedin.com/in/claudia-cuevas"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "claudia-infantes-villafranca",
@@ -331,15 +369,17 @@
    "verificacion": "Coincide con el calendario de DPM64",
    "retrato": "fotos/claudia-infantes-villafranca.jpg",
    "retrato_px": [
-    150,
-    150
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
     "https://www.linkedin.com/in/claudiainfantes/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "cristina-santamarina",
@@ -350,8 +390,8 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/cristina-santamarina.jpg",
    "retrato_px": [
-    150,
-    150
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
@@ -359,7 +399,9 @@
     "https://theherocamp.com/product-leader/",
     "https://theherocamp.com/curso-ai-product-manager/",
     "https://theherocamp.com/product-analytics-remotetraining/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "daniel-diestre-tomas",
@@ -370,14 +412,16 @@
    "verificacion": "Nombre completo según The Hero Camp",
    "retrato": "fotos/daniel-diestre-tomas.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-product-manager/",
     "https://es.linkedin.com/posts/the-hero-camp_producto-activity-7495728474607841280-gKFj"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "daniel-prudenciano-saez",
@@ -388,13 +432,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/daniel-prudenciano-saez.jpg",
    "retrato_px": [
-    150,
-    150
+    319,
+    319
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/"
-   ]
+   ],
+   "resolucion": "miniatura",
+   "uso_retrato": "Solo avatar pequeño; pedir original para publicar"
   },
   {
    "id": "david-de-santiago",
@@ -405,13 +451,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/david-de-santiago.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "david-sanjuan",
@@ -422,8 +470,8 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/david-sanjuan.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
@@ -431,7 +479,9 @@
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://theherocamp.com/product-leader/",
     "https://es.linkedin.com/in/sanjuandavid"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "eloy-rodriguez",
@@ -442,13 +492,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/eloy-rodriguez.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "enrique-plaza",
@@ -459,13 +511,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/enrique-plaza.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/product-leader/",
    "fuentes": [
     "https://theherocamp.com/product-leader/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "estefania-santin",
@@ -476,8 +530,8 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/estefania-santin.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
    "fuentes": [
@@ -485,7 +539,9 @@
     "https://theherocamp.com/product-analytics-remotetraining/",
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "fernando-guirao-de-gregorio",
@@ -496,17 +552,19 @@
    "verificacion": "Ficha interna de The Hero Camp",
    "retrato": "fotos/fernando-guirao-de-gregorio.jpg",
    "retrato_px": [
-    150,
-    150
+    1200,
+    1200
    ],
-   "fuente_retrato": "https://theherocamp.com/product-leader/",
+   "fuente_retrato": "https://app.notion.com/p/4104e25e3c85811eba11f271c491c38b",
    "fuentes": [
     "https://theherocamp.com/product-leader/",
     "https://theherocamp.com/empresas/",
     "https://theherocamp.com/product-analytics-remotetraining/",
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
     "https://app.notion.com/p/4104e25e3c85811eba11f271c491c38b"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "fito-arevalo",
@@ -517,13 +575,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/fito-arevalo.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "fran-morilla",
@@ -534,13 +594,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/fran-morilla.jpg",
    "retrato_px": [
-    400,
-    400
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/quienes-somos/",
    "fuentes": [
     "https://theherocamp.com/quienes-somos/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "gema-marin-vidal",
@@ -551,14 +613,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/gema-marin-vidal.jpg",
    "retrato_px": [
-    150,
-    150
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://es.linkedin.com/in/gema-marin-vidal"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "irene-beitia",
@@ -569,14 +633,16 @@
    "verificacion": "Portfolio corporativo 2026",
    "retrato": "fotos/irene-beitia.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-designer-pro/",
     "https://drive.google.com/file/d/1cwne3czbK0APi3pNMU4ZD209lv5prdD-/view"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "irene-davila",
@@ -587,13 +653,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/irene-davila.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/quienes-somos/",
    "fuentes": [
     "https://theherocamp.com/quienes-somos/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "isabel-garate-ortiz",
@@ -604,15 +672,17 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/isabel-garate-ortiz.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-product-manager/",
     "https://theherocamp.com/product-leader/",
     "https://www.beedigital.es/quienes-somos/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "ivan-sanchez",
@@ -623,13 +693,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/ivan-sanchez.jpg",
    "retrato_px": [
-    150,
-    150
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "jacobo-busto",
@@ -640,14 +712,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/jacobo-busto.jpg",
    "retrato_px": [
-    184,
-    184
+    1200,
+    1200
    ],
    "fuente_retrato": "https://www.malt.com/profile/jacobobusto",
    "fuentes": [
     "https://es.linkedin.com/posts/the-hero-camp_digital-product-designer-%C3%BAltima-plaza-activity-7381569063002660864-kCjC",
     "https://www.malt.com/profile/jacobobusto"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "jesus-carreras",
@@ -658,13 +732,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/jesus-carreras.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "jose-manuel-perez-prado",
@@ -675,15 +751,17 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/jose-manuel-perez-prado.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/quienes-somos/",
    "fuentes": [
     "https://theherocamp.com/quienes-somos/",
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
     "https://theherocamp.com/entrevista-jose-manuel-perez-prado-yosu/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "jose-rodriguez-perez",
@@ -694,8 +772,8 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/jose-rodriguez-perez.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
@@ -703,7 +781,9 @@
     "https://theherocamp.com/digital-product-designer/",
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://es.linkedin.com/in/rodriguezperezjose"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "jose-tomas-cuenca",
@@ -714,15 +794,17 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/jose-tomas-cuenca.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-product-manager/",
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
     "https://josetomascuenca.com/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "juan-campillo",
@@ -733,14 +815,16 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/juan-campillo.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/",
     "https://theherocamp.com/product-leader/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "juan-carlos-cantarero",
@@ -751,13 +835,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/juan-carlos-cantarero.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/quienes-somos/",
    "fuentes": [
     "https://theherocamp.com/quienes-somos/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "juan-merono",
@@ -774,6 +860,11 @@
    "fuente_retrato": "https://theherocamp.com/quienes-somos/",
    "fuentes": [
     "https://theherocamp.com/quienes-somos/"
+   ],
+   "resolucion": "miniatura",
+   "uso_retrato": "Solo avatar pequeño; pedir original para publicar",
+   "avisos_retrato": [
+    "Encuadre abierto; no recomendado para un retrato protagonista."
    ]
   },
   {
@@ -785,13 +876,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/juanjo-lopez.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "judith-janssen",
@@ -802,13 +895,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/judith-janssen.jpg",
    "retrato_px": [
-    150,
-    150
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "julia-collado-martin",
@@ -819,14 +914,16 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/julia-collado-martin.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "laura-garcia-garcia",
@@ -837,15 +934,17 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/laura-garcia-garcia.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/",
     "https://theherocamp.com/product-leader/",
     "https://es.linkedin.com/in/lauragargar"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "lilibeth-bustos-linares",
@@ -856,14 +955,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/lilibeth-bustos-linares.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-designer-pro/",
     "https://www.souldoodles.org/team"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "luis-aranceta",
@@ -874,13 +975,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/luis-aranceta.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "luis-fernandez",
@@ -891,12 +994,17 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/luis-fernandez.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/quienes-somos/",
    "fuentes": [
     "https://theherocamp.com/quienes-somos/"
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide",
+   "avisos_retrato": [
+    "Encuadre abierto; no recomendado para un retrato protagonista."
    ]
   },
   {
@@ -908,13 +1016,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/maddie-de-la-gangara.jpg",
    "retrato_px": [
-    150,
-    150
+    324,
+    324
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "miniatura",
+   "uso_retrato": "Solo avatar pequeño; pedir original para publicar"
   },
   {
    "id": "manuel-aguilar-amat-orna",
@@ -925,13 +1035,15 @@
    "verificacion": "Ficha de equipo",
    "retrato": "fotos/manuel-aguilar-amat-orna.jpg",
    "retrato_px": [
-    400,
-    400
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/quienes-somos/",
    "fuentes": [
     "https://theherocamp.com/quienes-somos/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "manuel-arjo",
@@ -942,15 +1054,17 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/manuel-arjo.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/",
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
     "https://es.linkedin.com/in/manuarjo/en"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "manuel-lopez",
@@ -961,13 +1075,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/manuel-lopez.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "marcel-queralt",
@@ -978,13 +1094,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/marcel-queralt.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "maria-berrio",
@@ -995,14 +1113,16 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/maria-berrio.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "maria-carrasco",
@@ -1013,13 +1133,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/maria-carrasco.jpg",
    "retrato_px": [
-    400,
-    400
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
    "fuentes": [
     "https://theherocamp.com/product-discovery-remotetraining/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "maria-clara-dias",
@@ -1034,7 +1156,8 @@
    "fuentes": [
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
     "https://www.linkedin.com/in/mariaclaradias/"
-   ]
+   ],
+   "resolucion": null
   },
   {
    "id": "marina-lorenzo-sanchez",
@@ -1045,14 +1168,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/marina-lorenzo-sanchez.jpg",
    "retrato_px": [
-    400,
-    400
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
    "fuentes": [
     "https://theherocamp.com/product-discovery-remotetraining/",
     "https://www.materiaprima.net/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "marta-conde-dieguez",
@@ -1063,14 +1188,16 @@
    "verificacion": "Perfil profesional",
    "retrato": "fotos/marta-conde-dieguez.jpg",
    "retrato_px": [
-    150,
-    150
+    1089,
+    1200
    ],
-   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuente_retrato": "https://www.martaconde.com/about",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/",
     "https://www.martaconde.com/about"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "merche-lloret",
@@ -1079,13 +1206,18 @@
    "empresa": "FindNido",
    "cargo_confirmado": true,
    "verificacion": "Perfil profesional y ficha de THC",
-   "retrato": null,
-   "retrato_px": null,
-   "fuente_retrato": null,
+   "retrato": "fotos/merche-lloret.jpg",
+   "retrato_px": [
+    668,
+    778
+   ],
+   "fuente_retrato": "https://labaelprado.webflow.io/equipo",
    "fuentes": [
     "https://es.linkedin.com/posts/the-hero-camp_theherocamp-activity-7534516545666895872-Z0lS",
     "https://theherocamp.com/figma-make-vs-lovable/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "miriam-moreno-bellido",
@@ -1096,13 +1228,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/miriam-moreno-bellido.jpg",
    "retrato_px": [
-    150,
-    150
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "nieves-abalos-serrano",
@@ -1113,14 +1247,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/nieves-abalos-serrano.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-designer-pro/",
     "https://monoceroslabs.com/en/team/nieves-abalos/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "noemi-santos",
@@ -1131,14 +1267,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/noemi-santos.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/",
     "https://es.linkedin.com/in/noemisantos"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "nuria-isart",
@@ -1149,13 +1287,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/nuria-isart.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
    "fuentes": [
     "https://theherocamp.com/product-discovery-remotetraining/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "oscar-sola",
@@ -1166,13 +1306,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/oscar-sola.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "oscar-vega",
@@ -1186,7 +1328,8 @@
    "fuente_retrato": null,
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": null
   },
   {
    "id": "oto-whitehead",
@@ -1197,13 +1340,18 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/oto-whitehead.jpg",
    "retrato_px": [
-    290,
-    317
+    1140,
+    635
    ],
-   "fuente_retrato": "https://www.hiexperience.es/the-product-experts",
+   "fuente_retrato": "https://ipmark.com/entrevista/entrevista-a-oto-whitehead-ceo-de-woko/",
    "fuentes": [
     "https://es.linkedin.com/posts/the-hero-camp_digital-product-designer-%C3%BAltima-plaza-activity-7381569063002660864-kCjC",
     "https://theorg.com/org/woko-1/person/oto-whitehead"
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide",
+   "avisos_retrato": [
+    "La foto de la fuente es horizontal y el rostro ocupa parte del encuadre. Usar abierta o pedir un retrato para un encuadre cercano."
    ]
   },
   {
@@ -1215,14 +1363,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/pablo-de-lucas-martin.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://es.linkedin.com/in/pablo-de-lucas-product-manager"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "paloma-sanchez",
@@ -1233,14 +1383,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/paloma-sanchez.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-digital-product-manager-ed-57-ai-edition/",
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager-ed-57-ai-edition/",
     "https://es.linkedin.com/in/palomasanchezeds"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "ramon-andrio-viloria",
@@ -1251,14 +1403,16 @@
    "verificacion": "Nombre completo según The Hero Camp",
    "retrato": "fotos/ramon-andrio-viloria.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-product-manager/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-product-manager/",
     "https://es.linkedin.com/posts/the-hero-camp_producto-activity-7495728474607841280-gKFj"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "ramon-pravia",
@@ -1272,7 +1426,8 @@
    "fuente_retrato": null,
    "fuentes": [
     "https://theherocamp.com/product-leader/"
-   ]
+   ],
+   "resolucion": null
   },
   {
    "id": "raquel-lorenzo-castineiras",
@@ -1283,14 +1438,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/raquel-lorenzo-castineiras.jpg",
    "retrato_px": [
-    300,
-    400
+    600,
+    800
    ],
    "fuente_retrato": "https://clouddistrict.com/",
    "fuentes": [
     "https://es.linkedin.com/posts/the-hero-camp_digital-product-designer-%C3%BAltima-plaza-activity-7381569063002660864-kCjC",
     "https://es.linkedin.com/in/raquel-lorenzo-castineiras"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "raquel-torres-lopez",
@@ -1301,15 +1458,17 @@
    "verificacion": "Perfil profesional; la web de THC recoge un cargo anterior",
    "retrato": "fotos/raquel-torres-lopez.jpg",
    "retrato_px": [
-    191,
-    400
+    574,
+    1200
    ],
    "fuente_retrato": "https://raqueltorreslopez.com/",
    "fuentes": [
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://docs.google.com/spreadsheets/d/1v1yRNb5_QRVSAR9tP5c2Wa12HoqBKe6JA449vOSJQdg/edit",
     "https://raqueltorreslopez.com/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "santiago-lopez",
@@ -1326,7 +1485,9 @@
    "fuente_retrato": "https://theherocamp.com/product-discovery-remotetraining/",
    "fuentes": [
     "https://theherocamp.com/product-discovery-remotetraining/"
-   ]
+   ],
+   "resolucion": "miniatura",
+   "uso_retrato": "Solo avatar pequeño; pedir original para publicar"
   },
   {
    "id": "sergio-alonso-garcia",
@@ -1337,8 +1498,8 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/sergio-alonso-garcia.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
@@ -1347,7 +1508,9 @@
     "https://theherocamp.com/product-analytics-remotetraining/",
     "https://theherocamp.com/curso-digital-product-manager/",
     "https://uk.linkedin.com/in/sergioalonsogarcia"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "sergio-hueso",
@@ -1358,13 +1521,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/sergio-hueso.jpg",
    "retrato_px": [
-    150,
-    150
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "silvia-lopez-serra",
@@ -1375,15 +1540,17 @@
    "verificacion": "Portfolio corporativo 2026",
    "retrato": "fotos/silvia-lopez-serra.jpg",
    "retrato_px": [
-    150,
-    150
+    1080,
+    1080
    ],
    "fuente_retrato": "https://theherocamp.com/curso-ai-designer-pro/",
    "fuentes": [
     "https://theherocamp.com/curso-ai-designer-pro/",
     "https://theherocamp.com/empresas/",
     "https://drive.google.com/file/d/1cwne3czbK0APi3pNMU4ZD209lv5prdD-/view"
-   ]
+   ],
+   "resolucion": "alta",
+   "uso_retrato": "Retrato grande si el encuadre lo permite"
   },
   {
    "id": "sofia-taibo",
@@ -1394,13 +1561,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/sofia-taibo.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/quienes-somos/",
    "fuentes": [
     "https://theherocamp.com/quienes-somos/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "tabita-luis",
@@ -1411,14 +1580,16 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/tabita-luis.jpg",
    "retrato_px": [
-    150,
-    150
+    945,
+    945
    ],
    "fuente_retrato": "https://theherocamp.com/empresas/",
    "fuentes": [
     "https://theherocamp.com/empresas/",
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "valeria-yanez",
@@ -1429,14 +1600,16 @@
    "verificacion": "Perfil profesional y ficha de THC",
    "retrato": "fotos/valeria-yanez.jpg",
    "retrato_px": [
-    150,
-    150
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/product-leader/",
    "fuentes": [
     "https://theherocamp.com/product-leader/",
     "https://lanavenodriza.com/formacion/product-management-con-ia-aplicada"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "victor-guinea",
@@ -1447,13 +1620,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/victor-guinea.jpg",
    "retrato_px": [
-    150,
-    150
+    600,
+    710
    ],
-   "fuente_retrato": "https://theherocamp.com/digital-product-designer/",
+   "fuente_retrato": "https://www.redbility.com/victor-guinea-chief-experience-officer/",
    "fuentes": [
     "https://theherocamp.com/digital-product-designer/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   },
   {
    "id": "yaiza-barta",
@@ -1464,13 +1639,15 @@
    "verificacion": "Último dato de THC; vigencia sin confirmar",
    "retrato": "fotos/yaiza-barta.jpg",
    "retrato_px": [
-    400,
-    400
+    720,
+    720
    ],
    "fuente_retrato": "https://theherocamp.com/quienes-somos/",
    "fuentes": [
     "https://theherocamp.com/quienes-somos/"
-   ]
+   ],
+   "resolucion": "media",
+   "uso_retrato": "Tarjeta web o foto de apoyo en slide"
   }
  ]
 }
