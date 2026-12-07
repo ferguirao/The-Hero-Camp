@@ -18,6 +18,7 @@ El repo separa dos cosas:
 | Plugin | Skill | Para qué |
 | --- | --- | --- |
 | `marca` | `thc-estilos` | Cómo aplicar la guía de estilos a cualquier pieza, sea cual sea el formato. Lleva dentro la carpeta `marca/` completa. |
+| `marca` | `thc-entrenadores` | Nombre, cargo, empresa y retrato de cada entrenador, con un buscador. Para piezas que presentan a un entrenador concreto. |
 | `comunicacion` | `thc-web` | Webs, landings, campañas y emails con la estructura y los componentes de la web real. Incluye una página de ejemplo con todos los componentes y capturas de la web real (inicio, curso, empresas, blog y más) como referencia. |
 | `comunicacion` | `thc-presentaciones` | Presentaciones de formación y charlas 16:9 en Slidev, fichas de ejercicio, documentos y otras piezas con la marca. Lleva dentro el tema de Slidev, una plantilla de charla, guías de maquetación y la charla de referencia («producto de productos») con sus 88 slides. |
 
