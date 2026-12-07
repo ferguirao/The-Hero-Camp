@@ -190,7 +190,7 @@ Para un evento o una edición, pide como mínimo:
 
 Láminas: `ejemplos/imagenes-en-composicion.png` (fila "Lo que no se hace") y `ejemplos/fotografia-tratamiento.png`.
 
-- Stock genérico que no enseña ni personas ni oficio (edificios, aviones, apretones de manos, bombillas, puzles, dianas). Los paisajes del banco de la marca (camino, bosque, montaña, estrellas, faro, brújula) son la excepción: valen como metáfora en separadores, pausas y cierres, no como foto principal de un contenido (decisión 34).
+- Stock genérico que no enseña ni personas ni oficio (edificios, aviones, apretones de manos, bombillas, puzles, dianas). Los paisajes del banco de la marca (tema `paisaje`) son la excepción: valen como metáfora en separadores, pausas y cierres, no como foto principal de un contenido (decisión 34).
 - Posados rígidos de banco de imágenes: grupos sonriendo a cámara alrededor de un portátil.
 - Texto sobre una foto cargada sin velo.
 - Tintes, duotonos o degradados de colores que no son de la marca; filtros de Instagram, viñetas, desenfoques artificiales. El único velo es verde oscuro y el único filtro, el B/N.
@@ -209,19 +209,19 @@ Láminas: `ejemplos/imagenes-en-composicion.png` (fila "Lo que no se hace") y `e
 
 - Propias (sesiones, eventos, retratos del equipo): primera opción.
 - Entrenadores: nombre, cargo y retrato salen de la skill `thc-entrenadores` (decisión 33).
-- El banco de la marca (`thc-fotos`): fotos de Pexels elegidas por THC, para cuando no hay foto propia.
+- El banco de la marca (`thc-fotos`): fotos de Unsplash, Pexels y Pixabay elegidas para THC, para cuando no hay foto propia.
 - Nunca: Google Imágenes ni capturas de terceros.
 
 ## Banco de la marca
 
-La skill `thc-fotos` (`marca/skills/thc-fotos/`) tiene 72 fotos de Pexels (1440 px, sin metadatos) con `indice.json`: tema, escena, etiquetas, orientación, tono, si salen personas, usos y avisos. Funciona sin red ni clave, también en claude.ai.
+La skill `thc-fotos` (`marca/skills/thc-fotos/`) tiene 93 fotos de Unsplash, Pexels y Pixabay (1440 px, sin metadatos) con `indice.json`: tema, escena, etiquetas, orientación, tono, si salen personas, usos, si es destacada, avisos, autor y licencia. Funciona sin red ni clave, también en claude.ai.
 
 - Elegir: `buscar-foto.py buscar --uso foto-mensaje --orientacion horizontal`, `--tema ia`, `--texto "brújula"`, `--sin-personas`. Copiar a la pieza: `buscar-foto.py usar NOMBRE --a img/`.
-- **Usos**: `hero-web` (cabecera de una web), `lado-foto` (foto a un lado y texto al otro), `foto-mensaje` (foto de fondo con velo y texto encima), `separador`, `pausa`, `cierre` y `fondo-textura`. Qué uso pide cada pieza, en el `SKILL.md` de `thc-fotos`.
+- **Usos**: `hero-web` (cabecera de una web), `portada`, `tarjeta-web`, `lado-foto` (foto a un lado y texto al otro), `foto-mensaje` (foto de fondo con velo y texto encima), `separador`, `pausa`, `cierre` y `fondo-textura`. Qué uso pide cada pieza, en el `SKILL.md` de `thc-fotos`.
 - **Tratamiento**: el de esta guía. Con texto encima, B/N y velo verde oscuro al 78 %. Las fotos con color fuera de la paleta (lo dice su aviso) van en B/N o con velo.
 - **Personas**: las fotos de banco pueden mostrar equipos, reuniones o talleres (decisión 34). Lo que no se hace es ponerles nombre ni presentarlas como un entrenador, un alumno o un cliente concretos. Para un entrenador, `thc-entrenadores`.
-- **Sin crédito**: la licencia de Pexels no lo pide y THC no lo pone (decisión 34).
+- **Sin crédito**: las licencias de Unsplash, Pexels y Pixabay no lo exigen y THC no lo pone (decisión 34). Lo que no se permite es redistribuir las fotos sueltas o como banco: el repositorio y sus releases son privados mientras el banco lleve fotos de Unsplash.
 - Los `avisos` de cada foto se respetan (texto legible, marcas, color). Las marcadas `revisar` no se usan sin decir por qué dudamos.
 - Si ninguna encaja, la pieza va sin foto y se dice al entregar. No se busca fuera ni se genera una.
 - En una serie, un solo tratamiento y fotos de temperatura parecida.
-- Ampliarlo: añade la foto a `fotos/` (1440 px en el lado largo, JPEG, sin metadatos, nombre `tema-idpexels.jpg`) y su entrada en `indice.json`. Cada foto pesa unos 120 KB; el zip no puede pasar de 200 archivos.
+- Ampliarlo: añade la foto a `fotos/` (1440 px en el lado largo, JPEG, sin metadatos, nombre que describa la escena) y su entrada en `indice.json`. Cada foto pesa unos 120 KB; el zip no puede pasar de 200 archivos.

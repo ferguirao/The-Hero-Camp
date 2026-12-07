@@ -10,14 +10,14 @@ Sin red ni claves: las fotos están en fotos/ y el índice en indice.json, junto
   python3 buscar-foto.py buscar --uso lado-foto --sin-personas --con-avisos
   python3 buscar-foto.py usar bosque-8836271 --a img/
 
-Usos: hero-web, lado-foto, foto-mensaje (foto de fondo con velo y texto encima),
-separador, pausa, cierre, fondo-textura.
+Usos: hero-web, portada, tarjeta-web, lado-foto, foto-mensaje (foto de fondo con velo
+y texto encima), separador, pausa, cierre, fondo-textura. --destacadas: las mejores.
 """
 import argparse, json, shutil, sys, unicodedata
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-USOS = ["hero-web", "lado-foto", "foto-mensaje", "separador", "pausa", "cierre", "fondo-textura"]
+USOS = ["hero-web", "portada", "tarjeta-web", "lado-foto", "foto-mensaje", "separador", "pausa", "cierre", "fondo-textura"]
 
 
 def normal(s):
@@ -33,7 +33,7 @@ def texto_de(f):
 
 
 def imprimir(f, avisos):
-    marca = "  [REVISAR]" if f.get("revisar") else ""
+    marca = ("  [DESTACADA]" if f.get("destacada") else "") + ("  [REVISAR]" if f.get("revisar") else "")
     print(f"{f['nombre']:36} {f['orientacion']:10} {f['tono']:7} usos: {', '.join(f['usos'])}{marca}")
     print(f"{'':36} {f['escena']} · personas: {f['personas']}")
     if avisos:
@@ -58,6 +58,8 @@ def buscar(a):
         fotos = [f for f in fotos if f["orientacion"] == a.orientacion]
     if a.tono:
         fotos = [f for f in fotos if f["tono"] == a.tono]
+    if a.destacadas:
+        fotos = [f for f in fotos if f.get("destacada")]
     if a.sin_personas:
         fotos = [f for f in fotos if f["personas"] == "no"]
     if a.texto:
@@ -99,6 +101,7 @@ b.add_argument("--orientacion", choices=["horizontal", "vertical", "cuadrada"])
 b.add_argument("--tono", choices=["claro", "medio", "oscuro", "cálido"])
 b.add_argument("--texto", help="palabras de la escena, el tema o las etiquetas")
 b.add_argument("--sin-personas", action="store_true")
+b.add_argument("--destacadas", action="store_true")
 b.add_argument("--con-avisos", action="store_true")
 b.set_defaults(func=buscar)
 u = s.add_parser("usar")
