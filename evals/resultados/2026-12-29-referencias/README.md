@@ -17,4 +17,20 @@ De un máximo de 21 tamaños de letra se pasa a cinco en la cuenta atrás y siet
 
 **Límites.** Las sesiones solo podían leer las webs de fuera, no verlas: el navegador de la prueba no tiene salida a esas páginas. Entre dos landings se eligió la mejor, así que esa pareja mide lo que la skill puede dar, no la media.
 
-**Decisión: pendiente del voto a ciegas.** La relación entre lados y versiones se añade después.
+## Voto a ciegas de una persona de THC
+
+| Pareja | Elegida | ¿Publicaría la nueva? | ¿Y la otra? |
+| --- | --- | --- | --- |
+| Programa (24 frente a 02, primera propuesta) | la otra | no | con cambios |
+| Cuenta atrás (20 frente a 12, versión actual) | ninguna es buena | con cambios | con cambios |
+| Presentación (21 frente a 22, versión actual) | la otra | sí | sí |
+
+**Decisión: no entra.** En webs sigue faltando nivel; en presentaciones la skill actual ya da piezas publicables y gana a la propuesta, así que `thc-presentaciones` se queda como está.
+
+Lo que falla en las webs:
+
+- Los retratos circulares sobre un color brillante quedan feos, y el conjunto sigue insípido.
+- La portada es pobre: esperaba el nivel de escuelas como Product School o de los bancos de landings.
+- En la cuenta atrás, el contador es demasiado grande, el formulario tiene que ir arriba, la foto no dice nada y el logo de una de las dos no es el habitual.
+
+**Lectura.** `thc-presentaciones` lleva dentro una referencia que se ve: una charla entera, slide a slide. En webs las referencias de fuera solo se han leído como texto, y así no se aprende una composición. La siguiente propuesta tiene que llevar referencias vistas y estudiadas por tipo de página.
