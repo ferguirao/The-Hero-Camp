@@ -1,6 +1,6 @@
 # Resultados
 
-Comparaciones de versiones a ciegas: [29 dic 2026, «primero la idea»](2026-12-29-idea-primero/README.md), [«idea y nivel»](2026-12-29-nivel/README.md), [«referencias primero»](2026-12-29-referencias/README.md) y [«modelos vistos»](2026-12-29-modelos/README.md).
+Comparaciones de versiones a ciegas: [29 dic 2026, «primero la idea»](2026-12-29-idea-primero/README.md), [«idea y nivel»](2026-12-29-nivel/README.md), [«referencias primero»](2026-12-29-referencias/README.md), [«modelos vistos»](2026-12-29-modelos/README.md) y [«la web real»](2026-12-29-web-real/README.md).
 
 Una fila por pasada. Las capturas no se guardan en el repositorio (pesan y cambian en cada pasada): súbelas donde el equipo las pueda ver y enlázalas en la última columna.
 

@@ -1,0 +1,21 @@
+@font-face { font-family: "DM Sans"; src: url("fuentes/dm-sans-400.woff2") format("woff2"); font-weight: 400; font-display: swap }
+@font-face { font-family: "DM Sans"; src: url("fuentes/dm-sans-500.woff2") format("woff2"); font-weight: 500; font-display: swap }
+@font-face { font-family: "DM Sans"; src: url("fuentes/dm-sans-600.woff2") format("woff2"); font-weight: 600; font-display: swap }
+@font-face { font-family: "DM Sans"; src: url("fuentes/dm-sans-700.woff2") format("woff2"); font-weight: 700; font-display: swap }
+@font-face { font-family: "DM Sans"; src: url("fuentes/dm-sans-900.woff2") format("woff2"); font-weight: 900; font-display: swap }
+@font-face { font-family: "Permanent Marker"; src: url("fuentes/permanent-marker-400.woff2") format("woff2"); font-weight: 400; font-display: swap }
+
+:root {
+  --thc-lima: #98DA01;
+  --thc-verde-oscuro: #003133;
+  --thc-verde-claro: #EAFFBF;
+  --thc-rosa: #E83B83;
+  --thc-amarillo: #FFDA23;
+  --thc-negro: #1C2125;
+  --thc-gris-oscuro: #5C7069;
+  --thc-gris-medio: #9DAFA9;
+  --thc-gris-claro: #C7D1CE;
+  --thc-gris-sutil: #F4F6F5;
+  --thc-blanco: #FFFFFF;
+}
+html, body { overflow-x: clip }

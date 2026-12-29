@@ -28,4 +28,4 @@ Enfrente van la pieza 02 (programa, la que se eligió en la tercera ronda), la 1
 
 **Para aplicarla** hace falta, además del parche: copiar las capturas a `thc-web/referencias/modelos/` y hacer que `scripts/capturar-referencias-web.py` parta las capturas largas (`inicio`, `curso`, `empresas`, `blog`) en trozos de 960 × 1250.
 
-Voto pendiente.
+No se votó: la sustituye la quinta ronda (`../2026-12-29-web-real/`), que parte del código de la web.
