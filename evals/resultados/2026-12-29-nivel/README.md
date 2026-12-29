@@ -18,4 +18,19 @@ Seis páginas nuevas (13 a 18), los mismos tres encargos y los mismos dos modelo
 
 Defectos que señalan los dos jueces: garabatos cortados que chocan con el titular (15 y 17), texto demasiado pequeño en los ejemplos de la 14, una nota interna sobre precios junto al botón de la 13.
 
-**Decisión: pendiente del voto a ciegas de una persona de THC.** Compara cada página nueva con la que esa persona eligió en la ronda anterior (o la mejor puntuada donde hubo empate). La votación se queda en tres parejas, una por encargo, porque con tres ya se repiten los fallos. La relación entre lados y versiones se añadirá después del voto.
+## Voto a ciegas de una persona de THC (tres parejas)
+
+| Pareja | Elegida | ¿Publicaría la nueva? | ¿Y la otra? |
+| --- | --- | --- | --- |
+| Campaña (16 frente a 07) | la otra, versión actual | no | sí |
+| Programa (13 frente a 02) | la otra, primera propuesta | no | sí |
+| Cuenta atrás (18 frente a 11) | ninguna es buena | no | no |
+
+**Decisión: no entra.** No publicaría ninguna de las tres páginas nuevas. Lo que falla, según sus comentarios:
+
+- Tipografía inconsistente: demasiados tamaños e interlineados distintos.
+- Textos rebuscados y ejemplos inventados que no se entienden y no convertirían.
+- Mal uso de márgenes y de elementos metafóricos.
+- Las páginas correctas, en cambio, salen insípidas. Pide partir de referencias reales, y que ese modo de trabajar esté en la skill, también para presentaciones.
+
+`revisar-maqueta.js` (propuesta siguiente) confirma lo de la letra: 17 tamaños en la 16 y 21 en la 13. El jurado de IA les daba 8,5 y 7,8: no sirve para medir el nivel.

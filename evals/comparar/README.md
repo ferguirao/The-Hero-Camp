@@ -26,7 +26,7 @@ Si falla el punto 3, el cambio se corrige y se repite. No se acepta a medias.
 
 ## Cuánto dura
 
-La ronda es corta: **tres parejas, una por encargo**. Con tres ya se repiten los fallos, que es lo que hace falta para corregir. Se corrige y se vuelve a votar, en vez de alargar la ronda. Si hace falta más muestra (otro modelo, más repeticiones), la miran los jueces de IA, no la persona.
+La ronda es corta: **tres parejas, una por encargo, y una de ellas es una presentación**. Con tres ya se repiten los fallos, que es lo que hace falta para corregir. Se corrige y se vuelve a votar, en vez de alargar la ronda. Si hace falta más muestra (otro modelo, más repeticiones), la miran los jueces de IA, no la persona.
 
 ## Cómo se pasa
 
@@ -39,6 +39,8 @@ La ronda es corta: **tres parejas, una por encargo**. Con tres ya se repiten los
 7. Nivel: `votar.html` es la página de votación. Cambia `P` (encargo de cada pareja), `K` (lado de la versión nueva) y `CL` (nombre de la ronda), y pon las capturas en `img/` como `1X-escritorio.jpg` y `1X-movil.jpg`. Guarda votos y comentarios si se abre como artifact con `db` y `user`; si no, se copian con un botón. La clave no se sube al repositorio hasta que se ha votado.
 8. Apuntarlo en `../resultados/`.
 
+Las piezas se generan solo con el encargo y la skill: no se les pasan referencias ni se retocan, porque entonces no se mide la skill. Antes de pedir el voto, quien monta la ronda las mira a tamaño completo; si alguna es floja, corrige la skill y repite, y lo apunta.
+
 Casos recomendados: `web-programa-con-entrenadores` (obliga a usar casi todo el material), `web-campana-con-banco` (fotos) y `web-cuenta-atras` (una sola idea).
 
 ## Límites
@@ -46,4 +48,4 @@ Casos recomendados: `web-programa-con-entrenadores` (obliga a usar casi todo el 
 - El parecido mide la estructura, no el gusto: dos páginas pueden ser distintas y malas.
 - El contraste no se mide sobre fotos ni sobre capas superpuestas: ahí decide quien juzga.
 - Una imagen fuera de la librería puede ser legítima (el logo de un cliente): se mira a mano.
-- Solo mide webs. Las presentaciones siguen con `rubrica.md`.
+- `medir.js` solo mide webs. Las presentaciones se votan igual, con las slides apiladas en una imagen, y se revisan con `rubrica.md`.

@@ -1,0 +1,225 @@
+--- a/marca/skills/thc-estilos/SKILL.md
++++ b/marca/skills/thc-estilos/SKILL.md
+@@ -20,9 +20,21 @@
+ 
+ **Lee siempre `DESIGN.md` entero antes de empezar, y mira las láminas de `ejemplos/`** (`combinaciones-por-fondo.png`, `jerarquia-tipografica.png`, `si-y-no.png`, `secuencia.png`; y `logo.png` e `ilustraciones-de-linea.png` cuando la pieza lleve logo o ilustración). `ejemplos/README.md` dice qué lámina mirar para cada tipo de pieza (portada, separador, persona, cita…): ábrela antes de componer esa pieza. Abre el archivo de `guia/` que toque cuando lo necesites; no los cargues todos de golpe.
+ 
+-## Método
++## El método de cualquier pieza
+ 
+-Sigue los pasos en orden. Cada uno estrecha las opciones del siguiente.
++Vale para una web, una presentación, un post, un email o un documento. Siempre en este orden: **primero las referencias y después la marca**. Aplicar los estilos de THC a una pieza sin referencia da algo correcto e insípido; forzar una idea ingeniosa da algo que hay que descifrar.
++
++1. **Qué tiene que conseguir.** En tres líneas: quién la ve, qué tiene que haber entendido enseguida y qué queremos que haga. Al lado, lo que te han dado y lo que falta.
++2. **Referencias reales de ese tipo de pieza.** Busca en internet y abre al menos tres: una de alguien serio del sector, otra que resuelva muy bien ese formato aunque sea de otro sector y la pieza de THC más cercana. Si puedes, captúralas y míralas; si solo puedes leerlas o no hay red, dilo y usa las fichas de la skill de formato. Apunta en `REFERENCIAS.md`, junto a la pieza: enlace, qué se ve primero, en qué orden cuenta las cosas, qué recurso visual manda y qué tomas tú. Se toma la estructura y el recurso, nunca los textos, las imágenes ni la marca.
++3. **Estructura y textos, sin diseño.** Escríbelos y léelos como quien no conoce THC. El titular dice lo que es o lo que se consigue; cada título se entiende suelto; leyendo solo los títulos se entiende la pieza entera. Sin metáforas que haya que explicar y **sin casos inventados para «hacerlo tangible»** (chats, tableros, mensajes tachados, formularios corregidos, cuentas de ejemplo): lo concreto son los hechos del encargo. Si falta material, se pide al entregar.
++4. **La marca, con todo lo que tiene** (siguiente apartado). Un recurso manda y se ve grande: personas, una foto con motivo, una cifra o un titular a tamaño de cartel. Los demás acompañan. Pocos tamaños de letra, un solo interlineado por nivel, los mismos márgenes en toda la pieza. El manuscrito acompaña; no comenta ni corrige el contenido.
++5. **Compárala con las referencias y corrige, dos veces.** Renderízala y ponla al lado. Escribe en `REFERENCIAS.md`, sin defenderla, las tres cosas en las que gana la referencia (claridad, impacto, letra y márgenes, imágenes), corrígelas y repite. No la entregues si podría ser de cualquier empresa cambiando el logo, si algo hay que explicarlo, si se ve menos cuidada que la referencia o si un director de arte diría que la ha hecho una IA sin supervisión.
++
++La skill de cada formato dice qué referencias buscar y qué exigir en el suyo.
++
++## Aplicar la marca
++
++Es el paso 4 del método. Sigue estos en orden: cada uno estrecha las opciones del siguiente.
+ 
+ 1. **Formato.** Lienzo y factor de escala (`guia/05-formatos-y-layouts.md`): web ×1 (en móvil, la escala móvil de `guia/03-tipografia.md`, que solo baja los titulares), slide 1920×1080 ×2, redes 1080 ×2,25, A4 en pt. Multiplica la escala tipográfica y el espaciado por ese factor; no inventes tamaños.
+ 2. **Registro.** Expresivo (web, landings, campañas, redes, email: bordes 2 px y sombras sólidas) o editorial (presentaciones, documentos, materiales de sesión: sin bordes ni sombras). Uno por pieza (`guia/06-elementos-graficos.md`).
+--- a/plugins/comunicacion/skills/thc-presentaciones/SKILL.md
++++ b/plugins/comunicacion/skills/thc-presentaciones/SKILL.md
+@@ -17,6 +17,17 @@
+ | `guia/` | Cómo decidir y construir: `elegir-slide.md` (plan slide a slide y reglas de diversidad), `maquetacion.md` (cada layout y sus trampas), `diseno-elegante.md` (recetas y patrones a evitar), `garabatos.md`, `patrones-contenido.md` y `revisar.md` (bucle visual y lista de comprobación) |
+ | `plantillas/presentacion.html` | Tipos de slide maquetados en HTML a 1920 × 1080, solo para piezas sueltas fuera de Slidev |
+ 
++## El método
++
++Es el de `thc-estilos` («El método de cualquier pieza»), en su orden: encargo, referencias, textos, marca y comparación. En una presentación se concreta así:
++
++- **Referencias.** La charla de `referencia/` es el listón de la marca, no la única referencia. Busca además al menos dos de fuera para ese tipo de presentación (`referencia/externas.md` trae el punto de partida) y apunta qué tomas de cada una en `REFERENCIAS.md`.
++- **Textos.** Escribe primero la lista de títulos. Leída de corrido, cuenta la presentación entera; cada título es una afirmación clara que se entiende suelta. Lo que se dice de viva voz va a las notas. Ningún ejemplo, diálogo ni pantalla inventados para rellenar.
++- **Un foco por slide.** Una sola cosa manda y se ve desde la última fila: una cifra, una frase, una foto con motivo o un visual que se entiende en tres segundos. Si el visual necesita que alguien lo explique, se cambia.
++- **Dos versiones de la portada y de la slide más importante.** Renderízalas y quédate con la que mejor aguante al lado de las referencias.
++- **Una retícula y una escala.** El mismo margen en todas las slides, los títulos del mismo nivel siempre en el mismo sitio, con el mismo tamaño e interlineado, y cinco tamaños de letra como mucho en toda la presentación, sin contar una cifra gigante.
++- **Comparación.** Monta la hoja de contacto y ponla junto a las hojas de la referencia. Dos rondas: las tres slides más flojas se rehacen, no se retocan.
++
+ ## Presentaciones de formación y charlas (16:9)
+ 
+ ### 1. Mira la referencia, lo justo para el encargo
+--- /dev/null
++++ b/plugins/comunicacion/skills/thc-presentaciones/referencia/externas.md
+@@ -0,0 +1,15 @@
++# Referencias de fuera para presentaciones
++
++Punto de partida para buscar las de tu encargo. Se toma la estructura y el recurso, nunca los textos, las imágenes ni la marca. Leídas el 29 de diciembre de 2026.
++
++**TED, diez consejos para mejores slides** (https://www.ted.com/blog/10-tips-for-better-slide-decks/) y **Garr Reynolds, Presentation Zen** (https://garrreynolds.com/design-tips). Lo que comparten:
++
++- El mensaje, el orden y el tiempo se cierran antes de abrir la primera slide.
++- Un foco por slide: un elemento domina por tamaño, color o posición. Se ve desde la última fila.
++- Una imagen grande, muchas veces a sangre, con el texto en su zona despejada. La foto tiene que ver con lo que se dice y no es un relleno.
++- Muy poco texto. Lo que se explica va en la voz.
++- Un solo estilo para el contenido y otro para las transiciones.
++- Los gráficos se redibujan con los colores del deck, y el título dice la conclusión.
++- Se mira entera en miniatura: lo sobrecargado se parte y lo que no ayuda se quita.
++
++Qué buscar según el encargo: para presentarse, cómo abren sus charlas los buenos ponentes (la persona o el momento que cuenta, a toda la slide); para una formación, sesiones publicadas de escuelas de producto o de diseño; para dirección, presentaciones de resultados con una conclusión por slide.
+--- a/plugins/comunicacion/skills/thc-web/SKILL.md
++++ b/plugins/comunicacion/skills/thc-web/SKILL.md
+@@ -19,6 +19,49 @@
+ 
+ Una página puede ser nueva en todo lo del tercer nivel y seguir siendo de The Hero Camp, porque lo que la hace reconocible está en el primero.
+ 
++## El método
++
++Es el de `thc-estilos` («El método de cualquier pieza»), en su orden: encargo, referencias, textos, marca y comparación. Esto es lo que se concreta en una web.
++
++### Referencias
++
++Empieza por `referencias/externas.md`, que trae varias leídas, y busca las de tu encargo. Para la ficha de un programa, la de una escuela seria (Product School es el listón); para una campaña o una cuenta atrás, las mejores de cualquier sector. La de THC es la página más cercana de `referencias/README.md`. Captúralas a 1280 px si puedes.
++
++### Textos
++
++- **El titular dice lo que es** o lo que consigues, con las palabras que usaría quien lo busca. Debajo, para quién es y cómo funciona.
++- **Lee solo títulos y botones**, de arriba abajo: tienen que contar la oferta entera. «Qué vas a aprender» es mejor que una frase ingeniosa.
++- Lo concreto es qué se aprende, quién lo imparte y dónde trabaja, cuántas horas, qué días, qué te llevas y cuánto cuesta.
++- **Cada texto añade algo a su título.** «Listen: escuchas» o «en directo: las clases son en directo» no dice nada. Si no hay más que decir, une el dato con otro o quita el bloque.
++- **Con poco material, página corta.** Cuatro bloques llenos valen más que ocho a medias. En la ficha de un programa: portada con la promesa y quién lo imparte; qué vas a aprender; cómo funciona, con todos los datos de formato y método en un solo bloque ordenado; y cómo pedir plaza o información.
++- El botón dice qué pasa al pulsarlo y es el mismo en toda la página. El principal, en lima, se ve en la primera pantalla.
++
++### Dos portadas y eliges una
++
++Monta y renderiza **dos primeras pantallas distintas**, cada una con el recurso que manda en una de tus referencias, y quédate con la mejor. Descarta la que:
++
++- tenga un hueco, un garabato o una foto cualquiera (portátil y café, manos escribiendo) donde la referencia tiene algo que mirar;
++- reparta el peso: **manda una sola cosa** y ocupa cerca de la mitad de la pantalla; lo demás es claramente más pequeño;
++- junte más de cuatro elementos en una página de una sola pantalla.
++
++Los retratos de entrenadores son lo más propio que tenemos: en la ficha de un programa van en la primera pantalla y grandes. **La cabeza se ve entera**, con aire por arriba y con barbilla, y todas al mismo tamaño y a la misma altura de ojos. Casi todos los archivos son un círculo ya muy cerrado: déjalo entero y grande sobre un color de marca. Recórtalo en rectángulo solo si no corta frente, barbilla ni orejas en ninguna de las personas.
++
++### Una retícula y una escala, sin excepciones
++
++- **Retícula** de 12 columnas, 1200 px de ancho y 24 px entre columnas; en móvil, 20 px de margen. Los titulares y los bloques empiezan en el mismo eje.
++- **Aire entre secciones:** 96 px arriba y abajo en escritorio, 64 en móvil. De titular a texto, 16; de cabecera a contenido, 48; dentro de una caja, 24 o 32. En una página de una pantalla, 64 px de margen como mínimo.
++- **Letra:** siete tamaños como mucho en toda la página, de la escala de la marca. Un H1 con un solo tamaño y un solo interlineado, también dentro de una foto; todos los H2 iguales y todos los H3 iguales. El texto corrido, a 16 o 18 px y nunca menos de 14.
++- **El manuscrito**, dos o tres veces en la página y siempre al mismo tamaño.
++- **Bloques llenos.** Ninguna columna queda vacía más de media pantalla. Si el titular va a la izquierda y la lista a la derecha, el titular es grande o la columna lleva algo que mirar.
++- **Una foto de banco** enseña lo que dice el texto de al lado, se entiende en miniatura y está enfocada en lo que importa. Una mano borrosa no es «trabajo en grupo»: sin una que cumpla, el bloque va sin foto y a todo el ancho.
++- **Una foto con texto encima** lleva velo o una zona lisa de verdad, y el texto sigue la retícula, no la foto.
++
++Compruébalo con `scripts/revisar-maqueta.js` si tienes Playwright, o a mano con esta lista.
++
++### Comparación
++
++En escritorio y en móvil, contra cada referencia: primera pantalla, claridad, letra y márgenes, imágenes y ganas de seguir bajando.
++
+ ## El código sale de la plantilla
+ 
+ `plantillas/pagina.html` es una landing completa hecha solo con los tokens y las clases `thc-*` de la marca. **Parte siempre de su código**: lleva dentro una copia de `tokens.css` y `componentes-web.css` (no la edites; se regenera con `scripts/sincronizar-plantillas.py`). La plantilla da los estilos y los componentes; **no decide qué secciones lleva tu página**. Quita todas las que el encargo no necesite y, si necesitas maquetación nueva, usa las variables de la marca (`--thc-*`, `--fondo`, `--titular`, `--texto`, `--espacio-*`…), nunca hex sueltos.
+@@ -37,7 +80,7 @@
+ La plantilla da el código; el listón de calidad lo dan las capturas de la web real en `referencias/` (fichas en `referencias/README.md`).
+ 
+ 1. **Elige la página de referencia** más parecida a lo que te piden: `inicio` (marca u oferta con varios productos), `curso` (ficha de un programa, producto o servicio), `empresas` (oferta B2B o a medida), `blog` (portada de contenidos). Para equipo o una persona, evento, recurso o artículo, mira "Otras páginas" en las fichas.
+-2. **Ábrela entera** (`referencias/paginas/<pagina>-escritorio.jpg`) y los recortes de las secciones que vayas a usar (`referencias/secciones/`). Copia su secuencia de secciones y el recurso visual de cada una; adapta el contenido, no inventes otra composición.
++2. **Ábrela entera** (`referencias/paginas/<pagina>-escritorio.jpg`) y los recortes de las secciones que vayas a usar (`referencias/secciones/`). Da la secuencia y el acabado de la marca; las referencias de fuera dicen qué falta, qué sobra y qué puede mandar en la primera pantalla.
+ 3. **Deja fuera las secciones para las que no hay contenido.** Una sección sin material no se rellena: se quita, o se pide el material.
+ 4. **Pide el material** que esa referencia necesita (fotos, retratos, logos, cifras, casos). Lo que falte se resuelve con otro recurso de las fichas (ver "Sin foto"), nunca con un dato inventado.
+ 5. **Al terminar, compara** tu página renderizada con la referencia, en escritorio y en móvil.
+@@ -49,8 +92,8 @@
+ 1. **Cuenta las ideas.** Una sección por cosa que la página tiene que decir o pedir, y ninguna más. Una cuenta atrás con un formulario es una pantalla, no una landing.
+ 2. **Decide qué domina.** Lo primero que se ve es lo que la página tiene que conseguir (la fecha, la cifra, la frase, el formulario), al tamaño de la escala que le corresponda: Display o H1 para lo que manda.
+ 3. **Elige un recurso por idea** entre los de las fichas y los componentes de la marca (ver "Cada sección, su recurso visual"), por la forma del contenido: una cantidad es una cifra grande, un proceso son pasos, una promesa es un titular con su expresión destacada, una persona es su retrato o, sin foto, su nombre como titular.
+-4. **Fondo por su trabajo** (`guia/02-color.md`): blanco para leer, verde oscuro para el peso, lima para cambiar de ritmo, verde claro para la respuesta. Aunque sea una sola pantalla, alterna fondos por bandas como la web (por ejemplo, hero blanco, la cifra en la banda lima y el formulario sobre verde claro) en lugar de ponerla entera sobre un solo color.
+-5. **El trazo humano no se pierde.** Como en la web: manuscrito encima del titular, una expresión del titular subrayada en lima y, si encaja, un garabato o una ilustración de línea grande donde dice `guia/08-ilustraciones.md`. La composición ocupa el ancho (centrada o en dos columnas llenas), sin dejar media pantalla vacía en escritorio.
++4. **Fondo por su trabajo** (`guia/02-color.md`): blanco para leer, verde oscuro para el peso, lima para cambiar de ritmo, verde claro para la respuesta. En una sola pantalla, uno o dos fondos: una foto a sangre o un color entero con una sola cosa enorme pesa más que tres bandas apiladas.
++5. **El trazo humano acompaña.** Un manuscrito o una expresión subrayada en lima bastan en una pantalla. La composición ocupa el ancho (centrada o en dos columnas llenas), sin dejar media pantalla vacía en escritorio.
+ 6. **Cabecera y pie a la medida.** Una página de una pantalla lleva el logo y, como mucho, un enlace; no la navegación completa ni el pie de cuatro columnas.
+ 7. **Abre los recortes** de `referencias/secciones/` de los recursos que uses, para igualar su acabado.
+ 8. **Al terminar, compárala** con las láminas de la marca (`ejemplos/combinaciones-por-fondo.png`, `jerarquia-tipografica.png`, `si-y-no.png`) en escritorio y en móvil, y di al entregar qué composición has elegido y por qué.
+@@ -59,7 +102,7 @@
+ 
+ ## Cada sección, su recurso visual
+ 
+-Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los recursos son los de las fichas: lista de hitos con líneas, muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. En el camino A, cada sección abre con manuscrito y un titular con una expresión destacada, como en la web. En el camino B también: cada bloque que se vea lleva manuscrito y titular con una expresión destacada.
++Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los recursos son los de las fichas: lista de hitos con líneas, muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. Dos o tres secciones abren con manuscrito, no todas; los titulares destacan una expresión.
+ 
+ ## Sin foto
+ 
+@@ -137,6 +180,12 @@
+ Pasa la lista de `DESIGN.md` y además:
+ 
+ - [ ] Camino A: sigue una página de `referencias/` y se parece a ella al compararlas renderizadas. Camino B: cada sección responde a una idea del encargo, y lo que domina es lo que la página tiene que conseguir.
++- [ ] `REFERENCIAS.md` tiene tres páginas reales abiertas, qué se toma de cada una y las dos rondas de comparación.
++- [ ] Leyendo solo títulos y botones se entiende la oferta. Ningún caso, chat o ejemplo inventado.
++- [ ] En la primera pantalla manda una sola cosa.
++- [ ] Siete tamaños de letra como mucho, H1 con un solo interlineado, tres aires de sección como mucho.
++- [ ] En ningún retrato se corta la frente o la barbilla, y todos tienen la misma escala.
++- [ ] Ningún texto repite su título. Ninguna columna vacía. Ninguna foto que haya que justificar.
+ - [ ] Ninguna sección rellena con contenido que no te han dado.
+ - [ ] Cada sección tiene su recurso visual y no repite el de la anterior.
+ - [ ] Ninguna ilustración de línea metida en una caja como imagen del hero.
+--- /dev/null
++++ b/plugins/comunicacion/skills/thc-web/referencias/externas.md
+@@ -0,0 +1,33 @@
++# Referencias de fuera
++
++Punto de partida para el paso 2 del método de `SKILL.md`. No sustituye a buscar: las páginas cambian y tu encargo pide las suyas. De cada una se toma la estructura, el orden y el tipo de recurso; nunca los textos, las imágenes ni la marca.
++
++Leídas el 29 de diciembre de 2026. Las fichas dicen qué cuentan y en qué orden, no cómo se ven: si tienes navegador, ábrelas y haz una captura.
++
++## Ficha de un programa
++
++**Product School, Product Leadership Certification** (https://productschool.com/certifications/product-leadership-certification)
++
++- Primera pantalla: el nombre del programa como titular, una frase con lo que serás capaz de hacer (dirigir equipos, pasar de ejecutar a marcar la dirección), un botón, valoración, número de graduados, logos de las empresas de los instructores y la cara de quien lo imparte.
++- Orden: para qué te prepara · qué aprenderás en seis puntos con título literal · para quién es y para quién no · qué incluye · temario por módulos · fechas e instructores · precio · alumnos con nombre y cargo · preguntas.
++- Qué se aprende: ningún caso inventado. Lo concreto es el temario, las horas, lo que te llevas y quién enseña. Los títulos se entienden sueltos («What you'll learn», «Who this course is for», «What's included»).
++
++Otras que buscar: la ficha de un programa de otra escuela de producto o de negocio, y una de fuera del sector con buena dirección de arte.
++
++## Campaña de descuento
++
++Recopilación con ejemplos (https://www.hostinger.com/tutorials/black-friday-landing-page-examples). Lo que se repite en las que funcionan:
++
++- La oferta exacta en el titular y el producto al lado: cuánto, en qué y hasta cuándo. Nada que descifrar.
++- Una sola imagen o una sola cifra enorme en la primera pantalla (DJI: un producto grande; The North Face: un único mensaje).
++- Enseguida, lo que se puede comprar, con lo que cambia de uno a otro. El precio de antes y el de ahora, si los hay.
++- Fecha de fin visible y repetida junto al último botón.
++
++## Cuenta atrás, lista de espera, «próximamente»
++
++Recopilaciones (https://webflow.com/blog/coming-soon-landing-page, https://elementor.com/blog/best-coming-soon-page-examples/). Lo que se repite:
++
++- Entre tres y cuatro elementos en toda la pantalla: titular, imagen o cifra, formulario y, si acaso, el contador. Nada más.
++- **Uno manda** y ocupa casi todo: una foto a sangre con el texto encima (Maria Mentiras, Les Mains dans le Cambouis), una pieza grande centrada (Bitcoin Quantum), una composición tipográfica de cartel (Studio Mast), una imagen velada de lo que viene (Depology).
++- El contador apoya al titular o es el cartel entero. No compite con un calendario, un titular y un formulario del mismo peso.
++- Mucho aire en los bordes y entre bloques. El formulario es un campo y un botón.
+--- /dev/null
++++ b/plugins/comunicacion/skills/thc-web/scripts/revisar-maqueta.js
+@@ -0,0 +1,28 @@
++#!/usr/bin/env node
++/* Mide la disciplina de una página: tamaños de letra, interlineados, aire de las secciones y ejes.
++   Uso: NODE_PATH=$(npm root -g) node revisar-maqueta.js RUTA/index.html  (necesita Playwright)
++   No dice si es bonita: dice si es consistente. */
++const { chromium } = require('playwright'), path = require('path');
++(async () => {
++  const b = await chromium.launch(); let mal = 0;
++  for (const [n, width, height] of [['escritorio', 1280, 800], ['móvil', 390, 844]]) {
++    const p = await b.newPage({ viewport: { width, height } }); await p.goto('file://' + path.resolve(process.argv[2])); await p.waitForTimeout(400);
++    const r = await p.evaluate(() => {
++      const t = {}, titulares = {}, aire = {}, ejes = {}, W = innerWidth;
++      for (const e of document.querySelectorAll('body *')) {
++        const q = e.getBoundingClientRect(), c = getComputedStyle(e); if (q.width < 2 || q.bottom + scrollY <= 0 || c.visibility === 'hidden' || e.closest('svg')) continue;
++        const s = [...e.childNodes].filter(x => x.nodeType === 3 && x.textContent.trim()).map(x => x.textContent.trim()).join(' '); if (!s) continue;
++        const px = Math.round(parseFloat(c.fontSize)); (t[px] ||= []).push(s.slice(0, 24));
++        const h = e.closest('h1,h2,h3'); if (h && !/permanent/i.test(c.fontFamily)) { const k = h.tagName; (titulares[k] ||= new Set()).add(`${px}px/${(parseFloat(c.lineHeight) / px).toFixed(2)}`); }
++      }
++      for (const e of document.querySelectorAll('section,main>*')) { const q = e.getBoundingClientRect(), c = getComputedStyle(e); if (q.width < W * .9 || q.height < 200) continue; aire[`${c.paddingTop} / ${c.paddingBottom}`] = (aire[`${c.paddingTop} / ${c.paddingBottom}`] || 0) + 1; }
++      for (const e of document.querySelectorAll('h1,h2')) { const c = getComputedStyle(e); if (c.textAlign === 'center') continue; const x = Math.round(e.getBoundingClientRect().left); ejes[x] = (ejes[x] || 0) + 1; }
++      return { t: Object.entries(t).map(([k, v]) => [+k, v.length, v[0]]).sort((a, z) => z[0] - a[0]), titulares: Object.fromEntries(Object.entries(titulares).map(([k, v]) => [k, [...v]])), aire, ejes, ancho: document.documentElement.scrollWidth };
++    });
++    console.log(`\n${n}`); console.log(`  tamaños de letra: ${r.t.length} · ` + r.t.map(([k, v, s]) => `${k}px×${v} «${s}»`).join(' · ')); console.log('  titulares:', JSON.stringify(r.titulares)); console.log('  aire de secciones:', JSON.stringify(r.aire)); console.log('  ejes de titulares:', JSON.stringify(r.ejes));
++    const av = []; if (r.t.length > 7) av.push(`${r.t.length} tamaños de letra: deja 7 como mucho`); for (const [k, v] of Object.entries(r.titulares)) if (v.length > (k === 'H1' ? 1 : 2)) av.push(`${k} usa ${v.join(', ')}: ${k === 'H1' ? 'un solo tamaño e interlineado' : 'dos como mucho'}`);
++    if (Object.keys(r.aire).length > 3) av.push(`${Object.keys(r.aire).length} aires distintos entre secciones: deja 3 como mucho`); if (Object.keys(r.ejes).length > 3) av.push(`titulares en ${Object.keys(r.ejes).length} ejes: alinéalos`); if (r.ancho > width) av.push(`desborda: ${r.ancho}px`);
++    av.forEach(a => console.log('  AVISO ' + a)); mal += av.length; await p.close();
++  }
++  await b.close(); console.log(mal ? `\n${mal} avisos` : '\nSin avisos'); process.exit(mal ? 1 : 0);
++})();
