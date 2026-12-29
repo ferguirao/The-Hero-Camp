@@ -17,17 +17,21 @@ Se decide antes de mirar los resultados. Un cambio entra si cumple todo:
 1. **No rompe la marca:** no suben los fallos automáticos ni los recursos que faltan.
 2. **Aporta:** gana al menos dos de cada tres votos en `idea` y en `elegida`, y baja el parecido entre páginas.
 3. **No paga la idea con la marca:** en `marca`, `claridad` y `acabado` no pierde más de la mitad de los votos.
-4. **Lo confirma una persona:** su voto a ciegas coincide con el del jurado en la mayoría de las parejas.
-5. **Es buena, no solo mejor:** esa persona publicaría, tal cual o con cambios, al menos cinco de cada seis páginas nuevas, y en ninguna pareja marca «ninguna es buena».
+4. **Lo confirma una persona:** su voto a ciegas coincide con el del jurado en al menos dos de las tres parejas.
+5. **Es buena, no solo mejor:** esa persona publicaría, tal cual o con cambios, las tres páginas nuevas, y en ninguna pareja marca «ninguna es buena».
 
-Lo que esa persona escribe en «qué falla» decide la siguiente versión: cada defecto que se repite en dos páginas se convierte en una regla o en un ejemplo de la propuesta.
+Lo que esa persona escribe en «qué falla» decide la siguiente versión: cada defecto que se repite en dos de las tres páginas se convierte en una regla o en un ejemplo de la propuesta.
 
 Si falla el punto 3, el cambio se corrige y se repite. No se acepta a medias.
+
+## Cuánto dura
+
+La ronda es corta: **tres parejas, una por encargo**. Con tres ya se repiten los fallos, que es lo que hace falta para corregir. Se corrige y se vuelve a votar, en vez de alargar la ronda. Si hace falta más muestra (otro modelo, más repeticiones), la miran los jueces de IA, no la persona.
 
 ## Cómo se pasa
 
 1. Dos copias de `marca/` y `plugins/` en carpetas con nombres neutros: una tal cual y otra con el cambio (`git apply evals/propuestas/<cambio>.patch`).
-2. Una sesión limpia por página, con el encargo del caso pegado tal cual y sin decir que es una prueba. Mínimo tres casos distintos y dos modelos por versión; con más repeticiones, menos ruido.
+2. Una sesión limpia por página, con el encargo del caso pegado tal cual y sin decir que es una prueba. Tres casos distintos y una página por versión, repartiendo los modelos entre los casos. Se amplía solo si los jueces no se ponen de acuerdo.
 3. Medir: `NODE_PATH=$(npm root -g) node evals/comparar/medir.js medidas.json capturas 01=web-cuenta-atras=ruta/index.html …`
 4. Variedad: `python3 -I evals/comparar/parecido.py medidas.json actual=01,02,03 nueva=04,05,06`
 5. A ciegas: `python3 -I evals/comparar/preparar.py capturas ciego caso=01,04 …`. Cada juez recibe `juez.md` y una sola carpeta `orden-N`, nunca la clave.

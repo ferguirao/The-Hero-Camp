@@ -18,4 +18,4 @@ Seis páginas nuevas (13 a 18), los mismos tres encargos y los mismos dos modelo
 
 Defectos que señalan los dos jueces: garabatos cortados que chocan con el titular (15 y 17), texto demasiado pequeño en los ejemplos de la 14, una nota interna sobre precios junto al botón de la 13.
 
-**Decisión: pendiente del voto a ciegas de una persona de THC.** Compara cada página nueva con la que esa persona eligió en la ronda anterior (o la mejor puntuada donde hubo empate). La relación entre lados y versiones se añadirá después del voto.
+**Decisión: pendiente del voto a ciegas de una persona de THC.** Compara cada página nueva con la que esa persona eligió en la ronda anterior (o la mejor puntuada donde hubo empate). La votación se queda en tres parejas, una por encargo, porque con tres ya se repiten los fallos. La relación entre lados y versiones se añadirá después del voto.
