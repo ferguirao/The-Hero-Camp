@@ -8,6 +8,7 @@ Responde a una pregunta: **¿este cambio en las skills da mejores piezas, o solo
 | **Uso de lo que tenemos** | Qué logos, fotos del banco, entrenadores, iconos e ilustraciones salen en la página y cuáles de los que tocaban en ese caso faltan (`recursos.json`) | `medir.js`, automático |
 | **Variedad** | Cuánto se parece la composición de las páginas de una misma versión entre sí, de 0 a 100 | `parecido.py`, automático |
 | **Calidad y creatividad** | Parejas a ciegas del mismo encargo: marca, idea, recuerdo, claridad, recursos, acabado y cuál publicarías | Jueces con `juez.md`, con los lados cambiados, y una persona de THC |
+| **Nivel** | Cada página por separado: si se publicaría, qué falla y si ninguna de la pareja es buena | Una persona de THC con `votar.html`; jueces con `juez-nivel.md` como orientación |
 
 ## Cuándo se acepta un cambio
 
@@ -17,6 +18,9 @@ Se decide antes de mirar los resultados. Un cambio entra si cumple todo:
 2. **Aporta:** gana al menos dos de cada tres votos en `idea` y en `elegida`, y baja el parecido entre páginas.
 3. **No paga la idea con la marca:** en `marca`, `claridad` y `acabado` no pierde más de la mitad de los votos.
 4. **Lo confirma una persona:** su voto a ciegas coincide con el del jurado en la mayoría de las parejas.
+5. **Es buena, no solo mejor:** esa persona publicaría, tal cual o con cambios, al menos cinco de cada seis páginas nuevas, y en ninguna pareja marca «ninguna es buena».
+
+Lo que esa persona escribe en «qué falla» decide la siguiente versión: cada defecto que se repite en dos páginas se convierte en una regla o en un ejemplo de la propuesta.
 
 Si falla el punto 3, el cambio se corrige y se repite. No se acepta a medias.
 
@@ -28,7 +32,8 @@ Si falla el punto 3, el cambio se corrige y se repite. No se acepta a medias.
 4. Variedad: `python3 -I evals/comparar/parecido.py medidas.json actual=01,02,03 nueva=04,05,06`
 5. A ciegas: `python3 -I evals/comparar/preparar.py capturas ciego caso=01,04 …`. Cada juez recibe `juez.md` y una sola carpeta `orden-N`, nunca la clave.
 6. Sumar: `python3 -I evals/comparar/resumen.py ciego-clave.json orden-1=votos-a.json orden-2=votos-b.json`
-7. Apuntarlo en `../resultados/`.
+7. Nivel: `votar.html` es la página de votación. Cambia `P` (encargo de cada pareja), `K` (lado de la versión nueva) y `CL` (nombre de la ronda), y pon las capturas en `img/` como `1X-escritorio.jpg` y `1X-movil.jpg`. Guarda votos y comentarios si se abre como artifact con `db` y `user`; si no, se copian con un botón. La clave no se sube al repositorio hasta que se ha votado.
+8. Apuntarlo en `../resultados/`.
 
 Casos recomendados: `web-programa-con-entrenadores` (obliga a usar casi todo el material), `web-campana-con-banco` (fotos) y `web-cuenta-atras` (una sola idea).
 

@@ -39,7 +39,7 @@ const EN_PAGINA = () => {
   const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
   const mezcla = (a, b) => a.slice(0, 3).map((v, i) => v * a[3] + b[i] * (1 - a[3])).concat(1);
   const fuera = {}, fuentes = {}, contraste = [], girados = []; let radios = 0, difusas = 0, manus = 0, textos = 0;
-  const visible = (e, c, r) => r.width > 1 && r.height > 1 && c.visibility !== 'hidden' && +c.opacity > .05 && !e.closest('[aria-hidden=true] noscript');
+  const visible = (e, c, r) => r.bottom + scrollY > 0 && r.right > 0 && r.width > 1 && r.height > 1 && c.visibility !== 'hidden' && +c.opacity > .05 && !e.closest('[aria-hidden=true] noscript');
   const mal = (c, que, e) => { if (c && c[3] > .02 && !nombre(c)) { const k = `${que} rgb(${c.slice(0, 3).join(' ')})`; fuera[k] = (fuera[k] || 0) + 1; } };
   for (const e of document.querySelectorAll('body, body *')) {
     const c = getComputedStyle(e), r = e.getBoundingClientRect(); if (!visible(e, c, r) || e.closest('svg') && e.tagName !== 'svg') continue;

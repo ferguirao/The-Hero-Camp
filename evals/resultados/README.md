@@ -1,6 +1,6 @@
 # Resultados
 
-Comparaciones de versiones a ciegas: [29 dic 2026, «primero la idea»](2026-12-29-idea-primero/README.md).
+Comparaciones de versiones a ciegas: [29 dic 2026, «primero la idea»](2026-12-29-idea-primero/README.md) y [«idea y nivel»](2026-12-29-nivel/README.md).
 
 Una fila por pasada. Las capturas no se guardan en el repositorio (pesan y cambian en cada pasada): súbelas donde el equipo las pueda ver y enlázalas en la última columna.
 

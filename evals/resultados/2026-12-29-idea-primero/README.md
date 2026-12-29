@@ -4,7 +4,7 @@ Cambio probado: [`../../propuestas/idea-primero.patch`](../../propuestas/idea-pr
 
 | Medida | Actual | Nueva |
 | --- | --- | --- |
-| Páginas con las 8 comprobaciones de marca superadas | 6 de 6 | 5 de 6 (un enlace en azul del navegador) |
+| Páginas con las 8 comprobaciones de marca superadas | 6 de 6 | 6 de 6 (corregido: se contó como fallo un enlace de accesibilidad que no se ve) |
 | Páginas con todos los recursos que tocaban | 6 de 6 | 6 de 6 |
 | Parecido entre páginas, Sonnet | 40 | 30 |
 | Parecido entre páginas, Opus | 43 | 20 |
@@ -19,7 +19,20 @@ Cambio probado: [`../../propuestas/idea-primero.patch`](../../propuestas/idea-pr
 | Se reconoce como THC | 5 | 17 | 2 |
 | Acabado | 5 | 15 | 4 |
 
-**Decisión según la regla: todavía no entra.** Cumple el punto 2 con holgura, pero falla el 1 por un enlace y el 3 en marca y acabado: hay menos trazo humano y las ideas llegan peor rematadas (aspas que tapan números, etiquetas pequeñas en móvil, un recorte que no se entiende). Falta el voto de una persona.
+**Decisión según la regla: todavía no entra.** Cumple el punto 2 con holgura, pero falla el 3 en marca y acabado: hay menos trazo humano y las ideas llegan peor rematadas (aspas que tapan números, etiquetas pequeñas en móvil, un recorte que no se entiende).
+
+## Voto a ciegas de una persona de THC
+
+| Pareja | Marca | Idea | Cuál publicaría |
+| --- | --- | --- | --- |
+| Programa, Opus | igual | igual | nueva |
+| Campaña, Sonnet | igual | igual | actual |
+| Campaña, Opus | igual | igual | actual |
+| Programa, Sonnet | igual | igual | nueva |
+| Cuenta atrás, Opus | igual | igual | igual |
+| Cuenta atrás, Sonnet | igual | igual | nueva |
+
+Nueva 3, actual 2, empate 1. Coincide con el jurado en 3 de 6, así que tampoco cumple el punto 4. Su comentario pesa más que el recuento: **en muchas parejas ve flojas las dos**. El jurado comparaba bien, pero no avisaba de eso. De ahí salen la nota de nivel, el campo «qué falla» y la opción «ninguna es buena».
 
 Calibración previa con piezas reales: las tres landings de diciembre hechas con `thc-web` se parecen 63 entre sí; la landing del 22 de diciembre, 36 de media con ellas.
 

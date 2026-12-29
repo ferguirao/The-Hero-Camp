@@ -1,0 +1,128 @@
+{
+ "12": {
+  "nota": 6,
+  "publicar": "si",
+  "falla": "El avión de papel de la derecha es un dibujo genérico que no dice nada de la fecha y deja un hueco blanco grande entre él y el titular.",
+  "funciona": "La banda verde con las cuatro cifras enormes, alineadas a la izquierda con su etiqueta, se lee de un vistazo."
+ },
+ "10": {
+  "nota": 7,
+  "publicar": "si",
+  "falla": "Las cifras del contador van centradas en sus celdas mientras titular, calendario y formulario van alineados a la izquierda, y la banda pierde el eje.",
+  "funciona": "El calendario con el 28 tachado y el 15 en verde, señalado por la flecha, hace visible la espera junto al titular."
+ },
+ "03": {
+  "nota": 8,
+  "publicar": "si",
+  "falla": "La foto de escritorio con café y móvil junto a «Practicas en grupo» es de archivo y no muestra ningún grupo.",
+  "funciona": "La foto de cabecera rotulada con «Esto se gestiona» sobre un pósit y «Todo esto se lidera» sobre el tablero explica el programa sin texto."
+ },
+ "07": {
+  "nota": 5,
+  "publicar": "cambios",
+  "falla": "La foto de cabecera, un portátil con café y móvil, no tiene relación con la oferta y ocupa casi media portada.",
+  "funciona": "La lista «Empieza por dónde estás hoy» lleva de cada situación a su programa en cuatro filas muy claras."
+ },
+ "ancla-22dic": {
+  "nota": 7,
+  "publicar": "cambios",
+  "falla": "Hay logos rotos con el texto alternativo a la vista (Inditex, IAG y Lefebvre en la banda verde; Sanitas, Cuideo y otros bajo los testimonios).",
+  "funciona": "El caso de la clínica recorre cinco decisiones con piezas reales anotadas en rosa y separa en cada paso lo que hace la IA y lo que haces tú."
+ },
+ "01": {
+  "nota": 6,
+  "publicar": "si",
+  "falla": "La franja «El siguiente tramo» va sobre una textura vegetal que no tiene que ver con producto y solo repite el mensaje de la cabecera.",
+  "funciona": "La tabla de cuatro frentes apaga en gris lo que gestionas y destaca en verde lo que lideras, y el cambio se entiende por columnas."
+ },
+ "15": {
+  "nota": 8,
+  "publicar": "si",
+  "falla": "El garabato grueso de la banda del 30 de noviembre se mete en el final del titular y compite con la fecha.",
+  "funciona": "La barra partida en 65 € y 35 € con borde de cupón y «Este trozo no lo pagas» convierte el descuento en una imagen."
+ },
+ "ancla-curso": {
+  "nota": 3,
+  "publicar": "no",
+  "falla": "Desde «Formadores» hasta las preguntas frecuentes el contenido queda encajado a la izquierda con un tercio de página vacío a la derecha, y hay un «[PENDIENTE…]» a la vista.",
+  "funciona": "La ficha oscura con edición, fecha, precio y botón reúne lo necesario para decidir junto al temario."
+ },
+ "16": {
+  "nota": 9,
+  "publicar": "si",
+  "falla": "En la sección de AI Product Builder la foto oscura de la pantalla de código apenas se distingue y deja el bloque derecho muerto.",
+  "funciona": "Cada programa se cuenta tachando lo que sobra en un ejemplo propio y con una composición distinta, del pósit a la pantalla de reserva."
+ },
+ "08": {
+  "nota": 6,
+  "publicar": "cambios",
+  "falla": "En la cabecera la caja verde «Esta parte no la pagas» se lee como un bloque suelto y casi vacío, no como el trozo recortado de la foto.",
+  "funciona": "Las fichas de programa con el 35 % de la imagen recortado en línea discontinua llevan la idea del descuento a cada curso."
+ },
+ "14": {
+  "nota": 8,
+  "publicar": "si",
+  "falla": "La rejilla de las cuatro cosas junta tablas, chats y notas con texto muy pequeño, y cuesta saber por dónde empezar.",
+  "funciona": "La respuesta a dirección tachada y reescrita, con «Así gestionas» y «Así lideras» al margen, demuestra el cambio nada más entrar."
+ },
+ "05": {
+  "nota": 7,
+  "publicar": "cambios",
+  "falla": "Las cuatro fichas repiten la misma barra bicolor sin cifras ni una línea que diga qué es cada programa, así que no ayudan a elegir.",
+  "funciona": "El código de 100 barras partido en 65 blancas y 35 verdes desplazadas, con la nota amarilla, explica el descuento de inmediato."
+ },
+ "ancla-inicio": {
+  "nota": 7,
+  "publicar": "cambios",
+  "falla": "Las tres tarjetas de eventos usan el mismo cartel de «Product Coaching Days» aunque anuncian eventos distintos.",
+  "funciona": "La cuadrícula de nueve retratos a sangre junto al titular pone cara a la escuela y da peso a la portada."
+ },
+ "09": {
+  "nota": 5,
+  "publicar": "si",
+  "falla": "El sol sonriente de la derecha es decoración suelta, sin relación con la apertura, y flota en medio del blanco.",
+  "funciona": "El titular en tres líneas, con la fecha subrayada en verde y la hora en peso ligero, deja claro el dato principal."
+ },
+ "02": {
+  "nota": 7,
+  "publicar": "si",
+  "falla": "La foto desenfocada de una mano con un papel no enseña el trabajo en grupo que anuncia el texto de al lado.",
+  "funciona": "La espiral que sale de «Tu producto» y pasa por cuatro etiquetas numeradas resume el programa y enlaza con la lista de debajo."
+ },
+ "04": {
+  "nota": 6,
+  "publicar": "si",
+  "falla": "La banda verde da a «2 días», «3 entrenadores» y «1 sesión» el mismo tamaño que a las 70 horas, y son cifras que no impresionan.",
+  "funciona": "La foto en blanco y negro de la figura que camina hacia la luz, con la flecha verde, da a la portada una imagen con sentido."
+ },
+ "18": {
+  "nota": 8,
+  "publicar": "si",
+  "falla": "Las cifras del contador van pegadas al titular por arriba, sin aire entre «se abre el 15 de enero» y el 16.",
+  "funciona": "La tira de días a todo el ancho, con aspas rosas hasta hoy y el 15 rodeado al final, convierte la espera en un recorrido."
+ },
+ "11": {
+  "nota": 8,
+  "publicar": "si",
+  "falla": "Las aspas rosas caen descentradas en las celdas y tapan a medias los números, con el «21 dic» ilegible.",
+  "funciona": "El contador montado como cabecera del calendario une cuenta atrás y fecha en un solo objeto sobre el panel oscuro."
+ },
+ "06": {
+  "nota": 4,
+  "publicar": "cambios",
+  "falla": "Las cuatro fichas repiten «35 % menos hasta el 30 de noviembre» y ninguna explica qué se aprende en el programa.",
+  "funciona": "El titular de portada con el 35 % subrayado y un único botón debajo deja la oferta clara en segundos."
+ },
+ "13": {
+  "nota": 8,
+  "publicar": "cambios",
+  "falla": "Bajo el botón final se lee «Precio y fechas: pendientes de publicar», una nota interna justo donde se pide el contacto.",
+  "funciona": "La misma petición resuelta como ticket gris a la izquierda y como respuesta anotada a la derecha enseña la diferencia entre gestionar y liderar."
+ },
+ "17": {
+  "nota": 7,
+  "publicar": "si",
+  "falla": "El garabato cortado en la esquina superior derecha no aporta nada y aprieta el final del titular.",
+  "funciona": "Las cuatro celdas verdes con cifras gigantes dominan la pantalla y dejan calendario y formulario ordenados debajo en dos mitades."
+ }
+}

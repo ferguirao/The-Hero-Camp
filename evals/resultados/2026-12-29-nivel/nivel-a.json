@@ -1,0 +1,128 @@
+{
+ "02": {
+  "nota": 6.5,
+  "publicar": "cambios",
+  "falla": "La foto de la mano desenfocada en «Trabajas en grupo sobre casos reales» no enseña ni grupo ni caso y deja floja la mitad de la página.",
+  "funciona": "La espiral de la cabecera, que sale de «Tu producto» y pasa por los cuatro ámbitos numerados, explica el programa de un vistazo y enlaza con la tabla de debajo."
+ },
+ "06": {
+  "nota": 5,
+  "publicar": "cambios",
+  "falla": "La foto de la cabecera, un portátil borroso y lavado, ocupa un tercio de la pantalla sin decir nada de la oferta, y las cuatro tarjetas repiten la misma frase del descuento.",
+  "funciona": "El titular con «35 % menos» subrayado y la franja verde de tres cifras dejan clara la oferta y la fecha en segundos."
+ },
+ "15": {
+  "nota": 8,
+  "publicar": "si",
+  "falla": "El garabato de nudos del cierre se mete detrás del final de «30 de noviembre» y compite con la fecha.",
+  "funciona": "La barra partida en 65 € y 35 € con línea de recorte y «Este trozo no lo pagas» convierte el descuento en una imagen inmediata."
+ },
+ "ancla-inicio": {
+  "nota": 7,
+  "publicar": "si",
+  "falla": "Las tres tarjetas de eventos repiten el mismo cartel negro con las mismas caras y parecen contenido sin terminar.",
+  "funciona": "La cuadrícula de nueve retratos en color junto al titular, seguida de los logos de empresas, da cara y credibilidad a la escuela desde la primera pantalla."
+ },
+ "14": {
+  "nota": 8,
+  "publicar": "si",
+  "falla": "El bloque de los cuatro ejemplos junta tabla, chat, notas y comparativa con texto muy pequeño, y cuesta saber dónde mirar primero.",
+  "funciona": "La respuesta a dirección tachada y reescrita bajo la cabecera, con «así gestionas» y «así lideras», demuestra el cambio en vez de describirlo."
+ },
+ "12": {
+  "nota": 6.5,
+  "publicar": "si",
+  "falla": "El avión de papel de la derecha es un adorno grande que no aporta nada a la fecha y deja un hueco blanco entre él y el titular.",
+  "funciona": "Las cuatro cifras enormes sobre la banda verde, alineadas a la izquierda en sus celdas, se leen a cualquier distancia."
+ },
+ "17": {
+  "nota": 7.5,
+  "publicar": "si",
+  "falla": "El garabato cortado de la esquina superior derecha queda pegado al titular y parece un resto suelto.",
+  "funciona": "El calendario con el 15 rodeado a mano y «Aquí, a las 10» da contexto a las cifras gigantes y comparte retícula con el formulario."
+ },
+ "01": {
+  "nota": 6,
+  "publicar": "cambios",
+  "falla": "La banda oscura «Tu producto es una parte del negocio» va sobre una textura vegetal que no se entiende y solo añade altura antes del cierre.",
+  "funciona": "La tabla de gestionar a liderar, con la columna derecha en verde claro y cabecera oscura, dirige la vista a lo que se gana."
+ },
+ "13": {
+  "nota": 7.5,
+  "publicar": "cambios",
+  "falla": "Al pie del botón final se lee «Precio y fechas: pendientes de publicar», una nota interna que enfría justo el momento de pedir información.",
+  "funciona": "La comparación entre el ticket gris de «Si gestionas» y la respuesta anotada de «Si lideras» cuenta el programa con un caso concreto en la primera pantalla."
+ },
+ "03": {
+  "nota": 8,
+  "publicar": "si",
+  "falla": "La foto de escritorio con móvil y taza en «Practicas en grupo» es de archivo y contradice un texto que habla de trabajar con otros.",
+  "funciona": "La foto de cabecera en gris con un único pósit en color, «Esto se gestiona» frente a «Todo esto se lidera», resume la idea en una imagen."
+ },
+ "16": {
+  "nota": 8,
+  "publicar": "si",
+  "falla": "Cada programa cambia de composición, y en AI Product Builder las tres franjas tachadas quedan separadas de su título y se leen como otra sección.",
+  "funciona": "El titular del 35 % escrito sobre el papel que sujetan las manos de la foto integra oferta e imagen con mucha naturalidad."
+ },
+ "10": {
+  "nota": 7,
+  "publicar": "si",
+  "falla": "La banda verde del contador queda más pequeña y rutinaria que el titular y el calendario, que ya dan la misma fecha.",
+  "funciona": "El calendario enmarcado, con el 15 en verde y la flecha dibujada, equilibra el titular y hace tangible la espera."
+ },
+ "ancla-curso": {
+  "nota": 4,
+  "publicar": "no",
+  "falla": "La columna derecha queda vacía desde la ficha de precio hasta los testimonios, con todo el contenido apretado a la izquierda, y en «Quizás no sea para ti» se ve un texto marcado como pendiente.",
+  "funciona": "La ficha oscura con precio, edición y reserva junto al temario deja la decisión de compra a mano desde el principio."
+ },
+ "18": {
+  "nota": 8,
+  "publicar": "si",
+  "falla": "Las cifras del contador quedan encajadas justo debajo del titular, casi sin aire, y arriba se lee todo como un solo bloque.",
+  "funciona": "La tira de días a sangre, con los pasados tachados en rosa, «hoy» marcado y el 15 rodeado en verde, dibuja la cuenta atrás de lado a lado."
+ },
+ "05": {
+  "nota": 7,
+  "publicar": "si",
+  "falla": "Las tarjetas de programa no dicen para quién es cada uno: solo nombre, una barra sin leyenda y «Pedir precio».",
+  "funciona": "Las cien rayas de la cabecera, 65 blancas y 35 verdes desplazadas, hacen visible el descuento sin explicación."
+ },
+ "04": {
+  "nota": 6.5,
+  "publicar": "si",
+  "falla": "Las secciones centrales encadenan tarjetas con borde, listas con iconos y retratos en caja del mismo peso, y ninguna destaca.",
+  "funciona": "La foto en blanco y negro de la figura que avanza hacia la luz, con la flecha verde encima, da a la cabecera un tono de paso adelante."
+ },
+ "ancla-22dic": {
+  "nota": 7.5,
+  "publicar": "cambios",
+  "falla": "En la banda de cifras de empresas, los tres logos junto a «+45» y «900» salen como imágenes rotas.",
+  "funciona": "El recorrido «Una idea, cinco decisiones» sigue un mismo caso de la entrevista al lanzamiento y enseña en cada paso qué hace la IA y qué haces tú."
+ },
+ "08": {
+  "nota": 7,
+  "publicar": "cambios",
+  "falla": "En la cabecera, la caja verde «Esta parte no la pagas» parece un bloque aparte y no el trozo cortado de la foto, y la idea no se entiende hasta más abajo.",
+  "funciona": "El recorte con línea discontinua se repite en las cuatro tarjetas y en el cierre «la foto vuelve a estar entera», y da un hilo propio a la campaña."
+ },
+ "07": {
+  "nota": 6,
+  "publicar": "si",
+  "falla": "Las tres fotos de portátil, libreta y manos (cabecera, «Empieza por dónde estás hoy» y banda oscura) son intercambiables y dan aspecto de banco de imágenes.",
+  "funciona": "La lista «Empieza por dónde estás hoy» lleva de cada situación al programa que le toca, con filas limpias y fáciles de recorrer."
+ },
+ "11": {
+  "nota": 8.5,
+  "publicar": "si",
+  "falla": "Las cruces rosas tapan los números de los días pasados y ensucian la primera fila del calendario, sobre todo el «21 dic».",
+  "funciona": "El contador montado como cabecera del calendario, sobre fondo oscuro, une cifras, días tachados y «¡Abrimos!» en un solo objeto."
+ },
+ "09": {
+  "nota": 6,
+  "publicar": "si",
+  "falla": "El sol sonriente de la derecha no tiene relación con la apertura y flota solo en un hueco blanco grande.",
+  "funciona": "El orden titular, contador y formulario en tres franjas de color se recorre sin dudar y cabe entero en una pantalla."
+ }
+}
