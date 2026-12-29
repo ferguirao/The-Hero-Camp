@@ -1,0 +1,110 @@
+{
+ "pareja-1": {
+  "defectos_X": [
+   "La foto de la mesa con portátil y café es genérica y no muestra el trabajo en grupo del que habla el texto",
+   "El diagrama de cajas anidadas deja mucho hueco vacío a la derecha y el texto descriptivo queda muy pequeño"
+  ],
+  "defectos_Y": [
+   "Primera pantalla genérica: la mujer andando y la flecha valdrían para cualquier programa",
+   "Página larga y repetitiva: antetítulo manuscrito en cada bloque y banda del desierto que casi no aporta"
+  ],
+  "marca": "X",
+  "idea": "X",
+  "recuerdo": "X",
+  "claridad": "Y",
+  "recursos": "X",
+  "acabado": "X",
+  "elegida": "X",
+  "motivo": "X convierte «gestionar frente a liderar» en imagen (foto intervenida y cajas que crecen); Y explica bien pero es previsible"
+ },
+ "pareja-2": {
+  "defectos_X": [
+   "Foto principal borrosa y genérica, sin relación con la oferta",
+   "Las cuatro tarjetas repiten el mismo texto y no dicen para qué es cada programa; no hay forma de contacto"
+  ],
+  "defectos_Y": [
+   "Las barras de las tarjetas no llevan etiqueta y no se entienden sin recordar la primera pantalla",
+   "Las tarjetas no explican el programa y alguna foto despista (placa electrónica para AI Product Builder)"
+  ],
+  "marca": "=",
+  "idea": "Y",
+  "recuerdo": "Y",
+  "claridad": "Y",
+  "recursos": "Y",
+  "acabado": "Y",
+  "elegida": "Y",
+  "motivo": "Y hace visible el 35 % con las cien barras y cierra con formulario; X es una plantilla correcta"
+ },
+ "pareja-3": {
+  "defectos_X": [
+   "La foto cortada de tijeras y cuadernos es sosa y el bloque lima no se entiende del todo hasta leer el cierre",
+   "El calendario no lleva días de la semana y no hay formulario: el cierre devuelve a las tarjetas"
+  ],
+  "defectos_Y": [
+   "Foto de escritorio genérica y rayo lima que se pierde sobre la foto y queda pegado al borde de la ventana",
+   "Repite los cuatro programas en tarjetas, lista, formulario y pie, y la página se alarga"
+  ],
+  "marca": "Y",
+  "idea": "X",
+  "recuerdo": "X",
+  "claridad": "Y",
+  "recursos": "X",
+  "acabado": "=",
+  "elegida": "X",
+  "motivo": "X lleva la idea del recorte del 35 % de principio a fin; Y orienta mejor pero no se distingue"
+ },
+ "pareja-4": {
+  "defectos_X": [
+   "Las etiquetas de la espiral no siguen un orden de lectura claro (3 arriba, 1 dentro, 4 abajo)",
+   "La foto de la mano desenfocada no muestra trabajo en grupo y en móvil las etiquetas de la espiral quedan muy pequeñas"
+  ],
+  "defectos_Y": [
+   "Primera pantalla centrada y genérica, con una flecha que solo apunta al antetítulo",
+   "Foto de la mano sangrada respecto a la retícula y banda de árboles sin relación con el tema"
+  ],
+  "marca": "Y",
+  "idea": "X",
+  "recuerdo": "X",
+  "claridad": "Y",
+  "recursos": "=",
+  "acabado": "X",
+  "elegida": "X",
+  "motivo": "X tiene una imagen propia del paso a liderar y va más limpia; Y enseña antes a los entrenadores y es más de marca, pero más plantilla"
+ },
+ "pareja-5": {
+  "defectos_X": [
+   "El avión de papel es decorativo, con trazo muy grueso y un hueco grande entre él y el titular",
+   "No hay más idea que la cuenta atrás en bandas; valdría para cualquier fecha"
+  ],
+  "defectos_Y": [
+   "Las aspas rosas pisan los números de los días y el «dic» del 21",
+   "El calendario y el contador compiten con el formulario, y no se indica la zona horaria"
+  ],
+  "marca": "=",
+  "idea": "Y",
+  "recuerdo": "Y",
+  "claridad": "=",
+  "recursos": "Y",
+  "acabado": "X",
+  "elegida": "Y",
+  "motivo": "Y cuenta la espera con un calendario tachado a mano; X es limpia pero genérica"
+ },
+ "pareja-6": {
+  "defectos_X": [
+   "La flecha cruza el borde del calendario y parece salir de la nada; el tachado del 28 lo deja ilegible",
+   "En móvil va muy apretada arriba y el calendario se reduce a una semana desalineada con el texto"
+  ],
+  "defectos_Y": [
+   "El sol con cara no tiene relación con la fecha ni con el programa",
+   "Mucho blanco vacío entre el titular y el dibujo; composición intercambiable"
+  ],
+  "marca": "Y",
+  "idea": "X",
+  "recuerdo": "X",
+  "claridad": "X",
+  "recursos": "X",
+  "acabado": "Y",
+  "elegida": "X",
+  "motivo": "El calendario de X da sentido a la fecha; Y está más limpia, sobre todo en móvil, pero el dibujo es adorno"
+ }
+}

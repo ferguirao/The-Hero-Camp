@@ -1,5 +1,7 @@
 # Resultados
 
+Comparaciones de versiones a ciegas: [29 dic 2026, «primero la idea»](2026-12-29-idea-primero/README.md).
+
 Una fila por pasada. Las capturas no se guardan en el repositorio (pesan y cambian en cada pasada): súbelas donde el equipo las pueda ver y enlázalas en la última columna.
 
 Las notas de B van en el orden de la rúbrica (B1 a B7); `n/a` donde el criterio no aplica.

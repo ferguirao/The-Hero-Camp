@@ -10,14 +10,16 @@ Esta carpeta no viaja en los `.zip` ni en los plugins: es para quien mantiene el
 | --- | --- |
 | [`rubrica.md`](rubrica.md) | Cómo se juzga una pieza: comprobaciones objetivas (pasa o no pasa) y criterios de calidad (1 a 4, con descripción de cada nota) |
 | [`referencias.md`](referencias.md) | El listón: las piezas que THC da por perfectas (la nueva web y la charla Voltron) y cómo se usan al juzgar |
-| [`casos/`](casos/) | Ocho encargos: cinco de web y tres de presentaciones. Cada uno dice qué pone a prueba y qué fallo se espera ver si la skill no lo resuelve |
+| [`casos/`](casos/) | Nueve encargos: seis de web y tres de presentaciones. Cada uno dice qué pone a prueba y qué fallo se espera ver si la skill no lo resuelve |
+| [`comparar/`](comparar/README.md) | Cómo comparar dos versiones de las skills: medidas automáticas, variedad y votos a ciegas |
+| [`propuestas/`](propuestas/) | Cambios en prueba, como parche. No están aplicados en las skills |
 | [`resultados/`](resultados/README.md) | El registro de cada pasada: fecha, versión de las skills, modelo y notas |
 
 ## Cuándo se pasan
 
 - **Antes y después de cambiar una skill**: los casos de esa skill, con la versión anterior y con la nueva. Si la nota no sube en ningún criterio, el cambio no se queda.
 - **Al cambiar algo de `marca/` que afecte a todas** (un token, una regla de `guia/`): un caso de cada skill (`web-landing-curso`, `pres-personal`).
-- **Antes de subir de versión**: los ocho.
+- **Antes de subir de versión**: todos.
 
 ## Cómo se pasa un caso
 
@@ -31,7 +33,7 @@ Cada caso se pasa con **dos modelos generadores** (hoy, Sonnet y Opus). Si la pi
 
 ## Quién juzga
 
-- Las **comprobaciones objetivas** se pueden automatizar (colores, fuentes cargadas, contraste, desbordes): está pendiente el script; mientras tanto se hacen a mano con la lista de la rúbrica.
+- Las **comprobaciones objetivas** se pueden automatizar (colores, fuentes cargadas, contraste, desbordes): en webs las mide `comparar/medir.js`; en presentaciones se hacen a mano con la lista de la rúbrica.
 - Los **criterios de calidad** los puntúa un modelo juez distinto del generador, con las imágenes y las láminas de `marca/ejemplos/` delante, y una persona de THC revisa al menos las piezas que el juez aprueba por la mínima y las que suspende.
 - Un juez que solo ve la pieza tiende a aprobar. Dale siempre al lado la pieza del listón que indica el caso (`referencias.md`) y pídele primero los defectos y después la nota.
 
