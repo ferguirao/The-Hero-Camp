@@ -1,0 +1,22 @@
+<!--
+nombre: Foto a un lado y lista con líneas
+familia: contenido
+sirve: Explicar el día, el formato o el ambiente
+pide: Una foto que lo enseñe y de dos a cuatro puntos
+varia: Con cifras grandes en lugar de iconos
+origen: propio
+-->
+<style>
+.cx-foto-lista { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: center; }
+.cx-foto-lista > img { height: 100%; min-height: 440px; border: var(--border); box-shadow: 5px 5px var(--ink); }
+.cx-foto-lista ol { list-style: none; margin: 32px 0 0; padding: 0; border-bottom: var(--border); }
+.cx-foto-lista li { display: grid; grid-template-columns: 72px 1fr; gap: 24px; align-items: center; padding-block: 22px; border-top: var(--border); }
+.cx-foto-lista li > b { font-size: 64px; line-height: 1; letter-spacing: -.05em; }
+.cx-foto-lista h3 { font-size: 22px; }
+.cx-foto-lista li p { font-size: 16px; margin-top: 6px; }
+@media (max-width: 900px) { .cx-foto-lista { grid-template-columns: minmax(0, 1fr); gap: 40px; } .cx-foto-lista > img { min-height: 0; height: 300px; } }
+</style>
+<section class="section"><div class="wrap cx-foto-lista"><img src="img/NwW7ekimPgRKhRjuda9rvP6Hw.webp" alt="Qué se ve en la foto">
+<div><p class="cx-manuscrito">El programa</p><h2>Tres charlas cortas y <span class="cx-marca">una mesa redonda</span></h2><ol>
+<li><b>3</b><div><h3>Charlas de 20 minutos</h3><p>Qué se cuenta y quién lo cuenta.</p></div></li>
+<li><b>1</b><div><h3>Mesa redonda</h3><p>Sobre qué se conversa y cómo se participa.</p></div></li></ol></div></div></section>

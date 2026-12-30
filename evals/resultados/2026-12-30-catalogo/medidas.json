@@ -1,0 +1,688 @@
+{
+ "41": {
+  "caso": "web-programa-con-entrenadores",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 12,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 0,
+   "sombras difuminadas": 0
+  },
+  "marca": "7/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "entrenador",
+    "foto-banco",
+    "icono",
+    "ilustracion"
+   ],
+   "faltan": [
+    "ilustracion"
+   ],
+   "usados": {
+    "logo": [
+     "simbolo-blanco"
+    ],
+    "icono": [
+     "empresa",
+     "grupo",
+     "sesion-online",
+     "aviso",
+     "conversaciones",
+     "reproducir",
+     "calendario",
+     "info",
+     "objetivo"
+    ],
+    "entrenador": [
+     "david-sanjuan",
+     "estefania-santin",
+     "oscar-sola"
+    ],
+    "foto-banco": [
+     "analisis-panel-en-mesa",
+     "videollamada-mesa-cuaderno"
+    ]
+   },
+   "dibujosPropios": 1
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [
+    "Qué vas a aprender (3.6:1)",
+    "Cómo se trabaja (3.9:1)",
+    "Las sesiones (3.6:1)",
+    "One-to-one (1.3:1)",
+    "Una sesión de coaching (1.1:1)",
+    "solo para ti (1.6:1)",
+    "Traes tu situación y la trabajas a solas (1.1:1)",
+    "Además de las clases (3.6:1)",
+    "¿Esto es para ti? (3.9:1)",
+    "Certificado (3.6:1)",
+    "Preguntas frecuentes (3.9:1)",
+    "The Hero Camp (1.3:1)"
+   ],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [],
+   "manuscritos": 10,
+   "radios": 3,
+   "maxTexto": 186.88
+  },
+  "bandas": [
+   {
+    "y": 0,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 74,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 2,
+    "titular": 3,
+    "rotulo": true,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 710,
+    "alto": "bajo",
+    "fondo": "sutil",
+    "cols": 4,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 808,
+    "alto": "alto",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1723,
+    "alto": "alto",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 2450,
+    "alto": "bajo",
+    "fondo": "lima",
+    "cols": 4,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 2642,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 3323,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 1,
+    "titular": 3,
+    "rotulo": true,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 4022,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 3,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 4586,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 5212,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 1,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 5837,
+    "alto": "alto",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 5837,
+    "alto": "alto",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 6544,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 1,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 7197,
+    "alto": "alto",
+    "fondo": "oscuro",
+    "cols": 4,
+    "titular": 4,
+    "rotulo": false,
+    "centrado": true,
+    "foto": false
+   }
+  ]
+ },
+ "42": {
+  "caso": "web-programa-con-entrenadores",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 5,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 0,
+   "sombras difuminadas": 0
+  },
+  "marca": "7/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "entrenador",
+    "foto-banco",
+    "icono",
+    "ilustracion"
+   ],
+   "faltan": [
+    "icono"
+   ],
+   "usados": {
+    "logo": [
+     "simbolo-blanco"
+    ],
+    "ilustracion": [
+     "bocadillo-con-corazon"
+    ],
+    "entrenador": [
+     "david-sanjuan",
+     "estefania-santin",
+     "oscar-sola"
+    ],
+    "foto-banco": [
+     "publico-de-espaldas-en-sala",
+     "muro-post-its-en-perspectiva"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [
+    "Las dudas grandes se resuelven mejor (1.1:1)",
+    "mirándose a la cara (1.6:1)",
+    "Por eso es presencial y con 80 plazas. (1.1:1)",
+    "Preguntas frecuentes (3.9:1)",
+    "The Hero Camp (1.3:1)"
+   ],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [],
+   "manuscritos": 7,
+   "radios": 6,
+   "maxTexto": 186.88
+  },
+  "bandas": [
+   {
+    "y": 0,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 74,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 4,
+    "rotulo": true,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 638,
+    "alto": "bajo",
+    "fondo": "sutil",
+    "cols": 4,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 838,
+    "alto": "bajo",
+    "fondo": "sutil",
+    "cols": 1,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1673,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 1,
+    "titular": 3,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 2279,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 2834,
+    "alto": "alto",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 3654,
+    "alto": "bajo",
+    "fondo": "sutil",
+    "cols": 4,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 3654,
+    "alto": "bajo",
+    "fondo": "lima",
+    "cols": 4,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 3846,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 3846,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 4528,
+    "alto": "alto",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 5255,
+    "alto": "alto",
+    "fondo": "oscuro",
+    "cols": 4,
+    "titular": 4,
+    "rotulo": false,
+    "centrado": true,
+    "foto": false
+   }
+  ]
+ },
+ "43": {
+  "caso": "web-campana-con-banco",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 9,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 1,
+   "sombras difuminadas": 0
+  },
+  "marca": "6/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "foto-banco",
+    "ilustracion"
+   ],
+   "faltan": [],
+   "usados": {
+    "logo": [
+     "simbolo-blanco",
+     "logo-apilado-bicolor-claro"
+    ],
+    "icono": [
+     "check",
+     "certificado",
+     "conversacion",
+     "grupo"
+    ],
+    "ilustracion": [
+     "flecha-con-rizo"
+    ],
+    "foto-banco": [
+     "analisis-panel-en-mesa",
+     "dos-personas-pizarra-planificacion",
+     "wireframes-manos-cenital",
+     "mano-anotando-junto-al-portatil",
+     "postits-38397848",
+     "videollamada-mesa-cuaderno",
+     "escritorio-junto-al-ventanal",
+     "equipo-en-mesa-de-trabajo"
+    ],
+    "entrenador": [
+     "claudia-infantes-villafranca",
+     "ramon-andrio-viloria",
+     "alexandra-valdivieso",
+     "silvia-lopez-serra",
+     "sergio-alonso-garcia",
+     "nieves-abalos-serrano",
+     "pablo-de-lucas-martin"
+    ],
+    "foto-ejemplo": [
+     "retrato-recortado-1"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [
+    "01 (1.0:1)",
+    "02 (1.0:1)",
+    "03 (1.0:1)",
+    "Para empresas (1.3:1)",
+    "¿Quieres formar a ? (1.1:1)",
+    "todo tu equipo (1.6:1)",
+    "Hacemos programas a medida o en abierto, (1.1:1)",
+    "Cuéntanos qué necesita tu equipo (1.1:1)",
+    "The Hero Camp (1.3:1)"
+   ],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [
+    "w/43/img/editor-codigo-primer-plano.jpg"
+   ],
+   "manuscritos": 10,
+   "radios": 8,
+   "maxTexto": 320
+  },
+  "bandas": [
+   {
+    "y": 43,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 117,
+    "alto": "medio",
+    "fondo": "lima",
+    "cols": 1,
+    "titular": 4,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 648,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 4,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 648,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 4,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 1220,
+    "alto": "bajo",
+    "fondo": "sutil",
+    "cols": 1,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1484,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 2008,
+    "alto": "alto",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 3,
+    "rotulo": true,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 2008,
+    "alto": "alto",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 3,
+    "rotulo": true,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 2838,
+    "alto": "bajo",
+    "fondo": "sutil",
+    "cols": 4,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 2838,
+    "alto": "bajo",
+    "fondo": "oscuro",
+    "cols": 4,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 3066,
+    "alto": "alto",
+    "fondo": "sutil",
+    "cols": 1,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 4064,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 3,
+    "rotulo": false,
+    "centrado": true,
+    "foto": false
+   },
+   {
+    "y": 4709,
+    "alto": "alto",
+    "fondo": "sutil",
+    "cols": 4,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 5890,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 1,
+    "titular": 3,
+    "rotulo": true,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 6465,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 6465,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 7146,
+    "alto": "alto",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 7912,
+    "alto": "alto",
+    "fondo": "oscuro",
+    "cols": 4,
+    "titular": 4,
+    "rotulo": false,
+    "centrado": true,
+    "foto": false
+   }
+  ]
+ }
+}

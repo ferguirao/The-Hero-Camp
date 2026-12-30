@@ -1,0 +1,18 @@
+<!--
+nombre: Barra de datos sobre el borde de la portada
+familia: datos
+sirve: Dar fecha, hora, lugar, duración o plazas de un vistazo
+pide: Tres o cuatro datos cortos
+varia: Con icono en cada dato
+origen: propio
+-->
+<style>
+.cx-datos { position: relative; z-index: 1; margin-top: -56px; }
+.cx-datos dl { margin: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; background: white; border: var(--border); box-shadow: 5px 5px var(--ink); }
+.cx-datos dl > div { padding: 22px 24px; }
+.cx-datos dl > div + div { border-left: var(--border); }
+.cx-datos dt { font-size: 14px; color: var(--thc-gris-oscuro); }
+.cx-datos dd { margin: 4px 0 0; font-size: 20px; font-weight: 700; line-height: 1.25; }
+@media (max-width: 760px) { .cx-datos dl { grid-auto-flow: row; grid-template-columns: 1fr 1fr; } .cx-datos dl > div:nth-child(odd) { border-left: 0; } .cx-datos dl > div:nth-child(n+3) { border-top: var(--border); } .cx-datos dl > div { padding: 16px; } .cx-datos dd { font-size: 17px; } }
+</style>
+<div class="cx-datos wrap"><dl><div><dt>Fecha</dt><dd>Jueves 18 de febrero</dd></div><div><dt>Hora</dt><dd>18:30</dd></div><div><dt>Lugar</dt><dd>Madrid, presencial</dd></div><div><dt>Plazas</dt><dd>80, entrada gratis</dd></div></dl></div>

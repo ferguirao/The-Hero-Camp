@@ -1,0 +1,36 @@
+<!--
+nombre: Portada oscura con quien lo imparte
+familia: portada
+sirve: Programa o evento con de dos a cuatro personas confirmadas
+pide: Nombre, promesa, botón o email, y nombre, cargo, empresa y retrato de cada una
+varia: Con formulario de email debajo del titular
+origen: propio
+-->
+<style>
+.cx-ponentes { padding-block: 72px 128px; }
+.cx-ponentes .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+.cx-ponentes h1 { font-size: clamp(44px, 6.2vw, 80px); line-height: 1.04; }
+.cx-ponentes h1 b { color: var(--lime); }
+.cx-ponentes .cx-lead { font-size: 22px; line-height: 1.4; margin-top: 20px; max-width: 520px; }
+.cx-ponentes form { display: grid; gap: 14px; max-width: 500px; margin-top: 32px; }
+.cx-ponentes .actions { margin-top: 32px; }
+.cx-lista { background: white; color: var(--ink); border: var(--border); box-shadow: 6px 6px var(--lime); padding: 28px 32px 8px; }
+.cx-lista h2 { font-size: 22px; }
+.cx-lista ul { list-style: none; margin: 16px 0 0; padding: 0; }
+.cx-lista li { display: flex; gap: 24px; align-items: center; padding-block: 16px; border-top: 1px solid var(--thc-gris-claro); }
+.cx-lista img { width: 104px; height: 104px; border-radius: 50%; flex: none; }
+.cx-lista h3 { font-size: 22px; }
+.cx-lista p { font-size: 16px; margin-top: 4px; }
+@media (max-width: 900px) { .cx-ponentes { padding-block: 40px 96px; } .cx-ponentes .wrap { grid-template-columns: minmax(0, 1fr); gap: 40px; } .cx-lista { padding: 24px 20px 4px; } .cx-lista img { width: 80px; height: 80px; } .cx-lista li { gap: 16px; } }
+</style>
+<section class="cx-oscuro cx-ponentes"><div class="wrap">
+<div><p class="cx-manuscrito">18 de febrero · Madrid</p>
+<h1>Nombre del <b>programa</b></h1>
+<p class="cx-lead">Qué es y qué consigue quien lo hace, en una frase.</p>
+<form><label class="cx-campo">Tu email<span class="cx-fila"><input type="email" placeholder="tu@email.com" required><button class="button" type="button">Reservar plaza</button></span></label>
+<label class="cx-acepto"><input type="checkbox" required><span>He leído la <a href="#">política de privacidad</a></span></label></form></div>
+<div class="cx-lista"><h2>Quién lo imparte</h2><ul>
+<li><img src="img/F1BlDqSNDSQiQmpqbuzoojSNyKM.webp" alt="Retrato de Nombre Apellido"><div><h3>Nombre Apellido</h3><p>Cargo<br><b>Empresa</b></p></div></li>
+<li><img src="img/xkibVezqvLe068gcS94IF1VEnH8.webp" alt="Retrato de Nombre Apellido"><div><h3>Nombre Apellido</h3><p>Cargo<br><b>Empresa</b></p></div></li>
+<li><img src="img/ngWSM7umos6mZTD6LCjenSDPra8.webp" alt="Retrato de Nombre Apellido"><div><h3>Nombre Apellido</h3><p>Cargo<br><b>Empresa</b></p></div></li>
+</ul></div></div></section>

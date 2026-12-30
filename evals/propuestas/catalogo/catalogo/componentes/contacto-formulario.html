@@ -1,0 +1,19 @@
+<!--
+nombre: Contacto con formulario
+familia: cierre
+sirve: Pedir información o reservar plaza
+pide: Mensaje a la izquierda y de uno a cuatro campos
+varia: Solo email
+origen: propio
+-->
+<style>
+.cx-pedir { background: var(--pale); border: var(--border); box-shadow: 5px 5px var(--ink); padding: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+.cx-pedir form { display: grid; gap: 18px; }
+.cx-pedir h2 + p { margin-top: 16px; }
+.cx-pedir .button { justify-self: start; }
+@media (max-width: 900px) { .cx-pedir { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 32px 20px; } }
+</style>
+<section class="section" id="contacto"><div class="wrap"><div class="cx-pedir">
+<div><p class="cx-manuscrito" style="color: var(--ink)">El primer paso es tuyo</p><h2>Pide información del programa</h2><p>Déjanos tu email y te contamos fechas, precio y si encaja contigo.</p></div>
+<form><label class="cx-campo">Nombre<input type="text" required></label><label class="cx-campo">Email<input type="email" required></label>
+<label class="cx-acepto"><input type="checkbox" required><span>He leído la <a href="#">política de privacidad</a></span></label><button class="button" type="button">Pedir información</button></form></div></div></section>
