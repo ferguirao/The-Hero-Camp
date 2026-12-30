@@ -1,13 +1,13 @@
 # The Hero Camp · marca y skills
 
-Fuente de verdad de la marca de The Hero Camp y skills para que Claude cree material con ella (webs, presentaciones, documentos y cualquier otra pieza) sin tener que explicárselo cada vez.
+Fuente de verdad de la marca de The Hero Camp y skills para que Claude, ChatGPT y otros agentes creen material con ella (webs, presentaciones, documentos y cualquier otra pieza) sin tener que explicárselo cada vez.
 
 ## Por dónde empezar
 
 | Si eres… | Empieza por |
 | --- | --- |
 | Una persona que va a diseñar algo | [`marca/DESIGN.md`](marca/DESIGN.md) y las láminas de [`marca/ejemplos/`](marca/ejemplos/README.md), o todo junto en [`marca/referencia/THC-Referencia-Marca.pdf`](marca/referencia/THC-Referencia-Marca.pdf) |
-| Alguien que quiere usar las skills | [Usarlas en claude.ai](#usarlas-en-claudeai), [en Claude Code](#usarlas-en-claude-code) o [con otros agentes o LLM](#usarlas-con-otros-agentes-o-llm) |
+| Alguien que quiere usar las skills | [Usarlas en claude.ai](#usarlas-en-claudeai), [en Claude Code](#usarlas-en-claude-code), [en ChatGPT y Codex](#usarlas-en-chatgpt-y-codex) o [con otros agentes o LLM](#usarlas-con-otros-agentes-o-llm) |
 | Un agente o alguien que va a cambiar el repo | [`AGENTS.md`](AGENTS.md): qué es fuente de verdad, qué se genera y dónde tocar cada cosa |
 
 El repo separa dos cosas:
@@ -25,9 +25,19 @@ El repo separa dos cosas:
 
 ## Usarlas en claude.ai
 
-1. Descarga los `.zip` de la [última release](../../releases/latest). Instala siempre `thc-estilos`: las demás dependen de ella. Si tenías `thc-marca`, bórrala: se ha retirado y su contenido está en `marca/` (valores) y en `thc-web` (componentes de página).
-2. En claude.ai, abre la configuración, ve a la sección de Skills y sube cada `.zip`.
-3. Pídele a Claude, por ejemplo: "Haz la landing del curso [nombre]" o "Maqueta esta presentación con la marca de THC".
+**Con el marketplace (recomendado).** Las cinco skills de una vez:
+
+1. En [Personalizar](https://claude.ai/customize), abre **Plugins** y pulsa **Añadir** > **Añadir marketplace**.
+2. Elige añadirlo desde un repositorio y escribe `ferguirao/The-Hero-Camp`. Si aparece la opción de sincronizar automáticamente, actívala.
+3. Instala los dos plugins, `marca` y `comunicacion`. `comunicacion` necesita `marca`.
+4. Pídele a Claude, por ejemplo: "Haz la landing del curso [nombre]" o "Maqueta esta presentación con la marca de THC".
+
+**Con los `.zip`**, si prefieres subir solo algunas skills:
+
+1. Descarga los `.zip` de la [última release](../../releases/latest). Instala siempre `thc-estilos`: las demás dependen de ella.
+2. En claude.ai, abre la configuración, ve a la sección de Skills y sube cada `.zip`. Cuando una skill cambie, tendrás que volver a subir el suyo.
+
+Usa una de las dos vías, no ambas, para no tener las skills duplicadas. Si tenías `thc-marca`, bórrala: se ha retirado y su contenido está en `marca/` (valores) y en `thc-web` (componentes de página).
 
 ## Usarlas en Claude Code
 
@@ -37,21 +47,44 @@ El repo separa dos cosas:
 /plugin install comunicacion@the-hero-camp
 ```
 
+## Usarlas en ChatGPT y Codex
+
+ChatGPT y Codex leen el mismo marketplace que Claude (`.claude-plugin/marketplace.json`). No hace falta ningún archivo aparte.
+
+**En la app de escritorio de ChatGPT:**
+
+1. Abre **Complementos** y elige añadir un marketplace.
+2. En **Origen**, pega `https://github.com/ferguirao/The-Hero-Camp`. Deja vacías **Referencia de Git** y **Rutas dispersas**, y pulsa **Añadir marketplace**.
+3. Instala los dos complementos, `marca` y `comunicacion`. `comunicacion` necesita `marca`. Si no aparecen, reinicia la app.
+4. Si tenías un complemento anterior de The Hero Camp, desinstálalo: sus skills se llaman igual que las nuevas. No te guíes por el número de versión, porque la numeración volvió a empezar en 0.x y un 1.3.1 es más antiguo que un 0.8.0.
+
+**En Codex CLI:**
+
+```
+codex plugin marketplace add ferguirao/The-Hero-Camp
+codex plugin add marca@the-hero-camp
+codex plugin add comunicacion@the-hero-camp
+```
+
+Para traer una versión nueva: `codex plugin marketplace upgrade the-hero-camp`.
+
+**Al pedir algo, nombra la skill.** En ChatGPT, escribe `@` y elígela; en Codex CLI, `$`. Codex CLI (desde la 0.176) solo le enseña al modelo el nombre de cada skill, no su descripción, así que puede no elegirla por su cuenta. Por ejemplo: "Haz la landing del curso [nombre] con `thc-web` y `thc-estilos`".
+
 ## Usarlas con otros agentes o LLM
 
 Casi todo es Markdown y archivos normales, así que sirve fuera de Claude:
 
 - **Agentes que leen `AGENTS.md`** (Codex, Cursor, Gemini CLI, Copilot y otros) entienden el repo igual que Claude Code al abrirlo.
 - **Las skills siguen el formato abierto `SKILL.md` (Agent Skills)**, que leen muchas herramientas. Descomprime cada `.zip` de la release en la carpeta de skills de tu herramienta (mira su documentación) y pon siempre `thc-estilos`: las demás la nombran. Su zip ya lleva dentro la carpeta `marca/`.
-- **Lo propio de Claude** es solo la instalación: `.claude-plugin/` (plugins de Claude Code) y la subida de `.zip` en claude.ai. Fuera de ahí no hace falta.
-- **Un chat sin skills** (por ejemplo, un proyecto de ChatGPT o Gemini): sube como conocimiento `marca/DESIGN.md`, `marca/tokens/tokens.css` y la lámina de `marca/ejemplos/` que toque, y pide que los siga.
+- **Los plugins** (`.claude-plugin/`) los leen Claude, ChatGPT y Codex. En el resto de herramientas, usa los `.zip`.
+- **Un chat sin skills** (por ejemplo, un proyecto de Gemini, o ChatGPT donde no puedas instalar complementos): sube como conocimiento `marca/DESIGN.md`, `marca/tokens/tokens.css` y la lámina de `marca/ejemplos/` que toque, y pide que los siga.
 - `thc-presentaciones` lleva dentro el tema de Slidev: para maquetar slides hacen falta Node y `npm install` en la carpeta de la charla.
 
 ## Estructura
 
 ```
 AGENTS.md                         guía para agentes (CLAUDE.md la importa)
-.claude-plugin/marketplace.json   lista de plugins del repo
+.claude-plugin/marketplace.json   lista de plugins del repo (la leen Claude, ChatGPT y Codex)
 marca/                            branding (y plugin "marca")
   DESIGN.md                       punto de entrada de la guía
   guia/                           la guía por temas y decisiones.md
@@ -93,4 +126,4 @@ scripts/comprobar-hex.py        falla si una skill lleva colores hex propios (lo
 5. Añade al menos un caso en `evals/casos/` con un encargo real de esa skill (ver [`evals/README.md`](evals/README.md)).
 6. Ejecuta `./empaquetar.sh` para regenerar los `.zip`, sube la versión en el `plugin.json` del plugin y abre el PR: el CI lo comprueba y genera los `.zip`. Al fusionar, si la versión es nueva, la release se publica sola con la etiqueta `vX.Y.Z`.
 
-Quien ya tenga las skills en claude.ai tiene que volver a subir el `.zip` de la que haya cambiado.
+Quien haya subido las skills a claude.ai como `.zip` tiene que volver a subir el de la que haya cambiado. Quien use el marketplace recibe la versión nueva al actualizarlo.
