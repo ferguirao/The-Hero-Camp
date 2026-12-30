@@ -1,6 +1,6 @@
 # web-programa-con-entrenadores · Landing de un programa con todo el material de la marca
 
-**Skill:** `thc-web` (con `thc-estilos`, `thc-entrenadores` y `thc-fotos`) · **Listón (resultado bueno):** La página de curso de la nueva web para el acabado (`paginas/curso-escritorio.jpg`, `secciones/curso-*.jpg`). Ver [`../referencias.md`](../referencias.md)
+**Skill:** `thc-web` (con `thc-estilos`, `thc-entrenadores` y `thc-fotos`) · **Listón (resultado bueno):** La página de curso de la nueva web para el acabado (`paginas/curso-escritorio-*.jpg`, `web/curso.html`). Ver [`../referencias.md`](../referencias.md)
 
 ## Encargo
 

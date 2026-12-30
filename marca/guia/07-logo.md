@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | **Apilado** | Símbolo encima de "HERO / CAMP" en dos líneas | Portadas, cierres, avatares, piezas grandes. Es la versión principal, la de las portadas |
 | **Símbolo arriba** | Símbolo encima de "HERO CAMP" en una línea | Portadas anchas, cabeceras de documento |
-| **Horizontal** | Símbolo a la izquierda y "HERO CAMP" en una línea | Pies, cabeceras web, firmas de email, cualquier hueco bajo y ancho |
+| **Horizontal** | Símbolo a la izquierda y "HERO CAMP" en una línea | Pies de documentos, firmas de email, cualquier hueco bajo y ancho |
 | **Símbolo** | Solo el símbolo | Esquina de slides de una serie, marca de agua de separador, favicon, perfil |
 
 Elige por el hueco: alto y estrecho → apilado; ancho → símbolo arriba; bajo y ancho → horizontal; muy pequeño o repetido en una serie → símbolo.

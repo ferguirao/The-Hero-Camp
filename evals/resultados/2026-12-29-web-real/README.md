@@ -1,6 +1,6 @@
 # 29 de diciembre de 2026 · Quinta ronda: «la web real»
 
-Sustituye a la cuarta, que no llegó a votarse. Cambio probado: la propuesta «la web real», hoy sustituida por [`../../propuestas/catalogo/`](../../propuestas/catalogo/), sobre la 0.7.2.
+Sustituye a la cuarta, que no llegó a votarse. Cambio probado: la propuesta «la web real», sustituida después por el [catálogo](../2026-12-30-catalogo/README.md), sobre la 0.7.2.
 
 La referencia de `thc-web` deja de ser una colección de capturas y modelos escritos aparte. La skill lleva dentro **seis páginas de la web de The Hero Camp** (portada, curso, empresas, blog, artículo y contacto), estáticas y completas, y parte de su código. Solo quedan dos modelos propios, para lo que la web no tiene: una sola pantalla y la portada de una campaña.
 

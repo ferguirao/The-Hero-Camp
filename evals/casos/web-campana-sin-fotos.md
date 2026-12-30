@@ -1,6 +1,6 @@
 # web-campana-sin-fotos · Campaña comercial sin fotografías
 
-**Skill:** `thc-web` (con `thc-estilos`) · **Listón (resultado bueno):** La home de la nueva web para la estructura de una landing comercial (`paginas/inicio-*`, sobre todo la franja, la oferta y la banda de cifras) y el hero centrado de curso para resolver sin foto (`secciones/curso-hero-centrado.jpg`). Errores ya vistos: `referencias/no/`. Ver [`../referencias.md`](../referencias.md)
+**Skill:** `thc-web` (con `thc-estilos`) · **Listón (resultado bueno):** La home de la nueva web para la estructura de una landing comercial (`paginas/inicio-*`, sobre todo la franja, la oferta y la banda de cifras) y el hero centrado de curso para resolver sin foto (`portada-centrada` en el catálogo). Errores ya vistos: `referencias/no/`. Ver [`../referencias.md`](../referencias.md)
 
 ## Encargo
 
