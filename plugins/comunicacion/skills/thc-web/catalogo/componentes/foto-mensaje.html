@@ -1,0 +1,16 @@
+<!--
+nombre: Banda con foto y mensaje
+familia: contenido
+sirve: Un cambio de ritmo con una frase que importa
+pide: Una foto de ambiente y una frase
+varia: Con botón
+origen: propio
+-->
+<style>
+.cx-foto-mensaje { position: relative; isolation: isolate; color: white; padding-block: 128px; border-block: var(--border); }
+.cx-foto-mensaje > img { position: absolute; inset: 0; height: 100%; z-index: -2; filter: grayscale(1); }
+.cx-foto-mensaje::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--ink); opacity: .78; }
+.cx-foto-mensaje h2 { font-size: clamp(36px, 5vw, 64px); max-width: 16ch; }
+.cx-foto-mensaje h2 b { color: var(--lime); }
+</style>
+<section class="cx-foto-mensaje"><img src="img/U4dvRKOKeH0kh55qAeMyVIA.webp" alt=""><div class="wrap"><h2>Una frase que importa, con <b>su expresión</b></h2></div></section>

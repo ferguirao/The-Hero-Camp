@@ -6,13 +6,13 @@ Las láminas de `marca/ejemplos/` no son listón: enseñan reglas sueltas (qué 
 
 ## Web: la nueva web de The Hero Camp
 
-Capturas de `the-hero-camp-website` en `plugins/comunicacion/skills/thc-web/referencias/`, en escritorio (`paginas/<página>-escritorio.jpg`) y en móvil (`-movil.jpg`), con cada sección recortada en `secciones/<página>-*.jpg`.
+Capturas de `the-hero-camp-website` en `plugins/comunicacion/skills/thc-web/referencias/`, en escritorio (`paginas/<página>-escritorio.jpg`) y en móvil (`-movil.jpg`). El código de cada una está en `thc-web/web/<página>.html`.
 
 | Página | Listón de | Archivos |
 | --- | --- | --- |
-| **Inicio** | Una landing comercial con varios productos: estructura completa, ritmo de fondos, hero, oferta, cifras, casos, preguntas, contacto y pie | `paginas/inicio-*`, `secciones/inicio-*`, `secciones/pie.jpg` |
-| **Empresas** | Una oferta B2B: hero con vídeo, muro de logos, servicios, casos y contacto | `paginas/empresas-*`, `secciones/empresas-*` |
-| **Curso** | La ficha de un programa: hero centrado sin foto, temario con precio fijo, formadores, para quién es, certificado, reseñas | `paginas/curso-*`, `secciones/curso-*` |
+| **Inicio** | Una landing comercial con varios productos: estructura completa, ritmo de fondos, hero, oferta, cifras, casos, preguntas, contacto y pie | `paginas/inicio-*`, `web/inicio.html` |
+| **Empresas** | Una oferta B2B: hero con vídeo, muro de logos, servicios, casos y contacto | `paginas/empresas-*`, `web/empresas.html` |
+| **Curso** | La ficha de un programa: hero centrado sin foto, temario con precio fijo, formadores, para quién es, certificado, reseñas | `paginas/curso-*`, `web/curso.html` |
 
 ## Presentaciones: la charla Voltron
 

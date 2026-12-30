@@ -1,0 +1,24 @@
+<!--
+nombre: Retratos redondos en recuadro
+familia: personas
+sirve: Los retratos de thc-entrenadores, que son redondos
+pide: De tres a doce, con nombre, cargo y empresa
+varia: Tres columnas si son pocas, cuatro si son muchas
+origen: propio
+-->
+<style>
+.cx-personas { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(var(--columnas, 3), 1fr); gap: 32px 24px; }
+.cx-personas img { aspect-ratio: 1; border-radius: 50%; }
+.cx-personas li { background: white; border: var(--border); box-shadow: 5px 5px var(--ink); }
+.cx-personas li > img { width: calc(100% - 48px); margin: 24px auto 0; }
+.cx-personas li > div { padding: 20px 24px 24px; }
+.cx-personas h3 { font-size: 22px; }
+.cx-personas p { font-size: 16px; margin-top: 4px; }
+@media (max-width: 760px) { .cx-personas { grid-template-columns: 1fr 1fr; gap: 16px; } .cx-personas li > img { width: calc(100% - 24px); margin-top: 12px; } .cx-personas li > div { padding: 12px; } .cx-personas h3 { font-size: 18px; } .cx-personas p { font-size: 14px; } }
+</style>
+<section class="section"><div class="wrap"><p class="cx-manuscrito">Formadores</p><h2>Los <span class="cx-marca">mejores profesionales</span> del sector</h2>
+<ul class="cx-personas">
+<li><img src="img/F1BlDqSNDSQiQmpqbuzoojSNyKM.webp" alt="Retrato de Nombre Apellido"><div><h3>Nombre Apellido</h3><p>Cargo<br><b>Empresa</b></p></div></li>
+<li><img src="img/xkibVezqvLe068gcS94IF1VEnH8.webp" alt="Retrato de Nombre Apellido"><div><h3>Nombre Apellido</h3><p>Cargo<br><b>Empresa</b></p></div></li>
+<li><img src="img/ngWSM7umos6mZTD6LCjenSDPra8.webp" alt="Retrato de Nombre Apellido"><div><h3>Nombre Apellido</h3><p>Cargo<br><b>Empresa</b></p></div></li>
+</ul></div></section>

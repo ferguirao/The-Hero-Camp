@@ -20,9 +20,21 @@ Esta carpeta es la fuente de verdad: si otro material (capturas, PDFs o diseños
 
 **Lee siempre `DESIGN.md` entero antes de empezar, y mira las láminas de `ejemplos/`** (`combinaciones-por-fondo.png`, `jerarquia-tipografica.png`, `si-y-no.png`, `secuencia.png`; y `logo.png` e `ilustraciones-de-linea.png` cuando la pieza lleve logo o ilustración). `ejemplos/README.md` dice qué lámina mirar para cada tipo de pieza (portada, separador, persona, cita…): ábrela antes de componer esa pieza. Abre el archivo de `guia/` que toque cuando lo necesites; no los cargues todos de golpe.
 
-## Método
+## El método de cualquier pieza
 
-Sigue los pasos en orden. Cada uno estrecha las opciones del siguiente.
+Vale para una web, una presentación, un post, un email o un documento. Siempre en este orden: **primero las referencias y después la marca**. Aplicar los estilos de THC a una pieza sin referencia da algo correcto e insípido; forzar una idea ingeniosa da algo que hay que descifrar.
+
+1. **Qué tiene que conseguir.** En tres líneas: quién la ve, qué tiene que haber entendido enseguida y qué queremos que haga. Al lado, lo que te han dado y lo que falta.
+2. **Referencias reales de ese tipo de pieza.** Busca en internet y abre al menos tres: una de alguien serio del sector, otra que resuelva muy bien ese formato aunque sea de otro sector y la pieza de THC más cercana. Si puedes, captúralas y míralas; si solo puedes leerlas o no hay red, dilo y usa las referencias ya estudiadas de la skill de formato, que se miran siempre. Apunta en `REFERENCIAS.md`, junto a la pieza: enlace, qué se ve primero, en qué orden cuenta las cosas, qué recurso visual manda y qué tomas tú. Se toma la estructura y el recurso, nunca los textos, las imágenes ni la marca.
+3. **Estructura y textos, sin diseño.** Escríbelos y léelos como quien no conoce THC. El titular dice lo que es o lo que se consigue; cada título se entiende suelto; leyendo solo los títulos se entiende la pieza entera. Sin metáforas que haya que explicar y **sin casos inventados para «hacerlo tangible»** (chats, tableros, mensajes tachados, formularios corregidos, cuentas de ejemplo): lo concreto son los hechos del encargo. Si falta material, se pide al entregar.
+4. **La marca, con todo lo que tiene** (siguiente apartado). Un recurso manda y se ve grande: lo que se vende enseñado tal cual, una foto con motivo, una cifra, un dibujo o un titular a tamaño de cartel. Los demás acompañan. Pocos tamaños de letra, un solo interlineado por nivel, los mismos márgenes en toda la pieza. El manuscrito acompaña; no comenta ni corrige el contenido.
+5. **Compárala con las referencias y corrige, dos veces.** Renderízala y ponla al lado. Escribe en `REFERENCIAS.md`, sin defenderla, las tres cosas en las que gana la referencia (claridad, impacto, letra y márgenes, imágenes), corrígelas y repite. No la entregues si podría ser de cualquier empresa cambiando el logo, si algo hay que explicarlo, si se ve menos cuidada que la referencia o si un director de arte diría que la ha hecho una IA sin supervisión.
+
+La skill de cada formato dice qué referencias buscar y qué exigir en el suyo.
+
+## Aplicar la marca
+
+Es el paso 4 del método. Sigue estos en orden: cada uno estrecha las opciones del siguiente.
 
 1. **Formato.** Lienzo y factor de escala (`guia/05-formatos-y-layouts.md`): web ×1 (en móvil, la escala móvil de `guia/03-tipografia.md`, que solo baja los titulares), slide 1920×1080 ×2, redes 1080 ×2,25, A4 en pt. Multiplica la escala tipográfica y el espaciado por ese factor; no inventes tamaños.
 2. **Registro.** Expresivo (web, landings, campañas, redes, email: bordes 2 px y sombras sólidas) o editorial (presentaciones, documentos, materiales de sesión: sin bordes ni sombras). Uno por pieza (`guia/06-elementos-graficos.md`).

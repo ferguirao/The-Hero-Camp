@@ -1,0 +1,170 @@
+--- a/marca/DESIGN.md
++++ b/marca/DESIGN.md
+@@ -10,6 +10,56 @@
+ 
+ **Mismo ADN, nueva energía.** Dominio técnico del producto + cercanía de quien se mancha las manos. Toda pieza tiene los dos polos: **estructura profesional** (DM Sans, retícula, blanco, verde oscuro) y **trazo humano** encima (manuscrito, garabatos, fotos reales). Manda la estructura. → [guia/01-concepto.md](guia/01-concepto.md)
+ 
++## Qué se toca y qué no
++
++No todas las reglas pesan lo mismo. Vale para cualquier formato y para todas las skills.
++
++| Nivel | Qué entra | Qué puedes hacer |
++| --- | --- | --- |
++| **Siempre** | Las diez de abajo | Nada: se cumplen en todas las piezas |
++| **Por defecto** | Todo lo demás de `guia/`, las láminas, las plantillas y las referencias: escala de tamaños, formas de portada, orden de secciones, número de manuscritos o garabatos, bordes, sombras, proporción de color | Se sigue si no hay una razón mejor. Cada pieza puede romper **un** valor por defecto a propósito, si la idea lo necesita (ver abajo) |
++| **A tu criterio** | La idea, la composición, qué domina y a qué tamaño, el recorrido, el recurso visual | Aquí es donde la pieza se hace memorable. Decide tú |
++
++**Siempre:**
++
++1. Solo colores de la paleta.
++2. El contraste de la tabla de color por fondo: todo se lee.
++3. Solo DM Sans y Permanent Marker; el manuscrito, en mayúsculas y corto.
++4. El logo sale de `logos/`, sin redibujar y con aire.
++5. Ningún texto girado.
++6. Garabatos, iconos y fotos salen de las librerías de la marca o de quien encarga.
++7. Nada inventado: ni datos, ni nombres, ni citas. Lo que falta se marca.
++8. Los dos polos: estructura seria y trazo humano encima.
++9. Ni degradados, ni sombras difuminadas, ni efectos.
++10. Se usa sin problemas en móvil y con teclado.
++
++**La ruptura.** Una por pieza, sobre un valor por defecto, nunca sobre los diez de arriba. Tiene que hacer más fuerte la idea y se cuenta al entregar: qué se rompe y qué se gana. Un trazo lima propio que recorre la pieza y dibuja la idea (un hilo, un camino, una curva) cuenta como ruptura y está permitido. Ejemplos: un titular mucho mayor que Display, una portada oscura en la web, varias notas manuscritas que anotan un mismo dibujo.
++
++## Primero la idea
++
++Antes de elegir fondo, layout o componentes:
++
++1. Escribe en una frase **la idea visual** de la pieza: qué imagen, gesto o mecanismo cuenta el mensaje. "Un hilo enredado que se va desenredando hasta el producto" es una idea; "una web clara con toques lima" no lo es.
++2. Plantea **tres caminos distintos** de verdad: que cambie lo que domina la primera pantalla y cómo se recorre, no solo el color o el orden. Descarta el primero que se te ocurra si es el de la plantilla.
++3. Elige el que mejor cuente **este** encargo y no valdría para otro. Prueba: si cambias el texto por el de otro programa y la pieza sigue funcionando igual, no hay idea todavía.
++4. La idea se nota en toda la pieza, no solo en la portada, y manda sobre la decoración: lo que no la ayuda, fuera.
++
++Una pieza sobria con una idea clara vale. Una pieza llena de recursos sin idea, no.
++
++## Usa lo que la marca ya tiene
++
++La marca tiene recursos propios y una pieza clara los usa. Haz este repaso cuando ya tengas la idea, y antes de maquetar:
++
++| Si la pieza… | Usa | De dónde sale |
++| --- | --- | --- |
++| Nombra a quien da la formación | Su retrato, nombre y cargo | Skill `thc-entrenadores`. Nunca un hueco ni una inicial si hay retrato |
++| Habla de personas trabajando, de una sesión o de un ambiente, y no hay foto propia | Una foto con tratamiento de marca | Skill `thc-fotos` |
++| Tiene portada, separador, cierre o una idea que se puede dibujar | Un garabato o una ilustración de línea, grande si es la protagonista | `ilustraciones/`, por `significado` en `indice.json` |
++| Enseña una función, un paso o un dato práctico | Un icono | `iconos/` |
++| Sale de The Hero Camp | El logo y el lenguaje de la marca: subrayado, manuscrito, fondos con su trabajo | `logos/`, `guia/06-elementos-graficos.md` |
++
++Usarlo cuando toca no es usarlo todo: cada recurso ayuda a la idea. Si uno de los que tocaban no está, di por qué al entregar.
++
+ ## Color
+ 
+ | | Hex | Para |
+@@ -61,13 +111,16 @@
+ 
+ ## Comprobación antes de entregar
+ 
++- [ ] Los diez de "Siempre" se cumplen; si hay una ruptura, es una, sobre un valor por defecto, y se explica al entregar.
++- [ ] He hecho el repaso de "Usa lo que la marca ya tiene": están los recursos que tocan, sacados de la librería, y explico los que no.
++- [ ] La idea visual se dice en una frase, se ve en toda la pieza y no valdría para otro encargo.
+ - [ ] Solo colores de la paleta; ningún gris ni lima "a ojo".
+ - [ ] El texto respeta la tabla de color por fondo (nada oscuro sobre verde oscuro, nada de lima como texto sobre claro, rosa solo a partir de 24 px).
+ - [ ] DM Sans en todo salvo los acentos en Permanent Marker, cortos y uno por bloque.
+ - [ ] Interletrado e interlineado de la tabla de `guia/03-tipografia.md` para cada nivel y el registro de la pieza.
+ - [ ] Una idea por pieza o pantalla, mucho blanco, todo alineado a la retícula.
+ - [ ] Logo desde `logos/`, con su zona libre y en el color que toca.
+-- [ ] Como mucho un garabato o una ilustración de línea por pieza, elegido por significado y sin tapar texto.
++- [ ] Por defecto, un garabato o una ilustración de línea por pieza, elegido por significado y sin tapar texto.
+ - [ ] Fotos reales y con permiso; iconos solo Phosphor light, sueltos y en el color del texto.
+ - [ ] Un solo registro (expresivo o editorial).
+ - [ ] El texto pasa la comprobación de `guia/12-voz-y-escritura.md`: titulares que afirman, nada genérico, nada inventado.
+--- a/marca/guia/01-concepto.md
++++ b/marca/guia/01-concepto.md
+@@ -28,4 +28,4 @@
+ - Estructura primero: retícula, jerarquía clara, un mensaje por pieza o por pantalla.
+ - El trazo humano (manuscrito, garabato, foto real) señala lo importante; no decora por decorar.
+ - Gente real haciendo trabajo real antes que stock posado.
+-- Si dudas entre añadir un elemento o quitarlo, quítalo.
++- Si dudas de un elemento, pregúntate si ayuda a la idea de la pieza. Si no ayuda, quítalo; si la hace más fuerte, dale más tamaño.
+--- a/marca/skills/thc-estilos/SKILL.md
++++ b/marca/skills/thc-estilos/SKILL.md
+@@ -22,7 +22,9 @@
+ 
+ ## Método
+ 
+-Sigue los pasos en orden. Cada uno estrecha las opciones del siguiente.
++0. **Idea.** Lee "Qué se toca y qué no" y "Primero la idea" de `DESIGN.md`. Escribe la idea visual en una frase, plantea tres caminos distintos y elige uno. Haz también el repaso de "Usa lo que la marca ya tiene". Los pasos que siguen están al servicio de esa idea: son valores por defecto, salvo lo que está en "Siempre".
++
++Después, sigue los pasos:
+ 
+ 1. **Formato.** Lienzo y factor de escala (`guia/05-formatos-y-layouts.md`): web ×1 (en móvil, la escala móvil de `guia/03-tipografia.md`, que solo baja los titulares), slide 1920×1080 ×2, redes 1080 ×2,25, A4 en pt. Multiplica la escala tipográfica y el espaciado por ese factor; no inventes tamaños.
+ 2. **Registro.** Expresivo (web, landings, campañas, redes, email: bordes 2 px y sombras sólidas) o editorial (presentaciones, documentos, materiales de sesión: sin bordes ni sombras). Uno por pieza (`guia/06-elementos-graficos.md`).
+@@ -55,4 +57,4 @@
+ 
+ - Ningún color fuera de la paleta, ningún gris "parecido", ninguna fuente nueva.
+ - Ningún dato, cifra, nombre ni testimonio que no te hayan dado: deja un hueco marcado.
+-- Si la guía no resuelve algo, mira `guia/decisiones.md`: todo lo que está ahí está decidido y se aplica sin preguntar. Si no está, decide lo más sobrio y dilo al entregar.
++- Si la guía no resuelve algo, mira `guia/decisiones.md`: todo lo que está ahí está decidido y se aplica sin preguntar. Si no está, decide lo que mejor cuente la idea de la pieza sin tocar los diez de "Siempre", y dilo al entregar.
+--- a/plugins/comunicacion/skills/thc-web/SKILL.md
++++ b/plugins/comunicacion/skills/thc-web/SKILL.md
+@@ -7,21 +7,13 @@
+ 
+ **Primero carga `thc-estilos` y lee `DESIGN.md` de la marca.** Colores, fuentes, escala, botones, formularios, tarjetas, logo y garabatos salen de ahí (`tokens/tokens.css`, `tokens/componentes-web.css`, `guia/11-elementos-web.md`). Esta skill no tiene valores propios: solo dice cómo se compone una página. Si algo de aquí contradice a la marca, manda la marca.
+ 
+-## Tres niveles de reglas
++## Qué se toca y qué no, y primero la idea
+ 
+-No todo lo que dice esta skill pesa lo mismo. Antes de decidir nada, ten claro a qué nivel pertenece:
+-
+-| Nivel | Qué es | Qué entra |
+-| --- | --- | --- |
+-| **Siempre** | La marca. No se negocia en ninguna página | Paleta y color por fondo, tipografía y escala, logo de archivo, registro expresivo, componentes de `componentes-web.css` tal cual, garabatos e iconos de la librería, ningún texto girado, nada inventado, un primario lima por vista. Todo lo que comprueba la lista de `DESIGN.md` |
+-| **Por defecto** | Lo que ya funciona en la web real. Se sigue salvo que el encargo pida otra cosa, y si te apartas lo dices al entregar | La secuencia de secciones de la página de referencia, el orden típico de una landing, qué recurso visual lleva cada sección, la forma del hero, las reglas de campaña |
+-| **A tu criterio** | Lo que decide cada encargo | Cuántas secciones hay y cuáles, qué es lo primero que se ve, qué elemento domina y a qué tamaño de la escala, qué recurso de las fichas cuenta mejor cada contenido, si hay garabato o ilustración de línea y dónde |
+-
+-Una página puede ser nueva en todo lo del tercer nivel y seguir siendo de The Hero Camp, porque lo que la hace reconocible está en el primero.
++Los tres niveles (Siempre, Por defecto, A tu criterio), la ruptura permitida y cómo se busca la idea están en `DESIGN.md` y mandan aquí. En esta skill, todo es **por defecto** salvo los diez de "Siempre": la secuencia de secciones, la forma del hero, el recurso de cada sección, el manuscrito encima de cada titular, las bandas de fondo y las reglas de campaña. Escribe la idea y los tres caminos antes de abrir la plantilla.
+ 
+ ## El código sale de la plantilla
+ 
+-`plantillas/pagina.html` es una landing completa hecha solo con los tokens y las clases `thc-*` de la marca. **Parte siempre de su código**: lleva dentro una copia de `tokens.css` y `componentes-web.css` (no la edites; se regenera con `scripts/sincronizar-plantillas.py`). La plantilla da los estilos y los componentes; **no decide qué secciones lleva tu página**. Quita todas las que el encargo no necesite y, si necesitas maquetación nueva, usa las variables de la marca (`--thc-*`, `--fondo`, `--titular`, `--texto`, `--espacio-*`…), nunca hex sueltos.
++`plantillas/pagina.html` es una landing completa hecha solo con los tokens y las clases `thc-*` de la marca. **Saca de su código los componentes que necesites**: lleva dentro una copia de `tokens.css` y `componentes-web.css` (no la edites; se regenera con `scripts/sincronizar-plantillas.py`). La plantilla da los estilos y los componentes; **no decide qué secciones lleva tu página**. Quita todas las que el encargo no necesite y, si necesitas maquetación nueva, usa las variables de la marca (`--thc-*`, `--fondo`, `--titular`, `--texto`, `--espacio-*`…), nunca hex sueltos.
+ 
+ ## Antes de maquetar: qué tipo de encargo es
+ 
+@@ -30,17 +22,17 @@
+ - **Se parece a una página de la web** (la portada de una marca u oferta, la ficha de un programa o servicio, una oferta B2B, un blog, una página de equipo, evento o recurso): camino A.
+ - **No se parece a ninguna** (una cuenta atrás, una lista de espera, una página de una sola idea, un anuncio, una página personal con poco material, una página de gracias): camino B.
+ 
+-Si dudas, es el A: se parte de la referencia más cercana y se quita lo que sobre.
++En los dos caminos, la idea va primero. La referencia dice qué necesita saber quien lee y con qué acabado, no cómo tiene que ser la página.
+ 
+ ### A. Con página de referencia
+ 
+ La plantilla da el código; el listón de calidad lo dan las capturas de la web real en `referencias/` (fichas en `referencias/README.md`).
+ 
+ 1. **Elige la página de referencia** más parecida a lo que te piden: `inicio` (marca u oferta con varios productos), `curso` (ficha de un programa, producto o servicio), `empresas` (oferta B2B o a medida), `blog` (portada de contenidos). Para equipo o una persona, evento, recurso o artículo, mira "Otras páginas" en las fichas.
+-2. **Ábrela entera** (`referencias/paginas/<pagina>-escritorio.jpg`) y los recortes de las secciones que vayas a usar (`referencias/secciones/`). Copia su secuencia de secciones y el recurso visual de cada una; adapta el contenido, no inventes otra composición.
++2. **Ábrela entera** (`referencias/paginas/<pagina>-escritorio.jpg`) y los recortes de las secciones que vayas a usar (`referencias/secciones/`). Mira qué información da y en qué orden, y el acabado de cada recurso. La composición sale de tu idea: al menos la primera pantalla y una sección más tienen que ser propias de este encargo, no las de la referencia.
+ 3. **Deja fuera las secciones para las que no hay contenido.** Una sección sin material no se rellena: se quita, o se pide el material.
+ 4. **Pide el material** que esa referencia necesita (fotos, retratos, logos, cifras, casos). Lo que falte se resuelve con otro recurso de las fichas (ver "Sin foto"), nunca con un dato inventado.
+-5. **Al terminar, compara** tu página renderizada con la referencia, en escritorio y en móvil.
++5. **Al terminar, compara** tu página renderizada con la referencia, en escritorio y en móvil: mismo nivel de acabado, pero que no se confundan.
+ 
+ ### B. Sin página de referencia
+ 
+@@ -59,7 +51,7 @@
+ 
+ ## Cada sección, su recurso visual
+ 
+-Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los recursos son los de las fichas: lista de hitos con líneas, muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. En el camino A, cada sección abre con manuscrito y un titular con una expresión destacada, como en la web. En el camino B también: cada bloque que se vea lleva manuscrito y titular con una expresión destacada.
++Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los recursos son los de las fichas: lista de hitos con líneas, muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. No todas las secciones abren igual: el manuscrito encima del titular es un acento, y si sale en todas deja de serlo. Resérvalo para donde comenta algo de verdad, y varía cómo empieza cada sección (una cifra, una pregunta, un dibujo, una frase a todo el ancho).
+ 
+ ## Sin foto
+ 
+@@ -136,7 +128,7 @@
+ 
+ Pasa la lista de `DESIGN.md` y además:
+ 
+-- [ ] Camino A: sigue una página de `referencias/` y se parece a ella al compararlas renderizadas. Camino B: cada sección responde a una idea del encargo, y lo que domina es lo que la página tiene que conseguir.
++- [ ] La idea se ve en la primera pantalla y sigue en el resto. Camino A: tiene el acabado de `referencias/` sin ser su copia. Camino B: cada sección responde a una idea del encargo, y lo que domina es lo que la página tiene que conseguir.
+ - [ ] Ninguna sección rellena con contenido que no te han dado.
+ - [ ] Cada sección tiene su recurso visual y no repite el de la anterior.
+ - [ ] Ninguna ilustración de línea metida en una caja como imagen del hero.

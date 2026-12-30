@@ -1,6 +1,6 @@
 # web-cuenta-atras · Página de cuenta atrás de un lanzamiento
 
-**Skill:** `thc-web` (con `thc-estilos`) · **Listón (resultado bueno):** No hay una página equivalente: el listón es el acabado de la nueva web, sobre todo el hero y la banda de cifras de inicio (`secciones/inicio-hero-muro-retratos.jpg`, `secciones/inicio-banda-cifras.jpg`) y el hero centrado de curso (`secciones/curso-hero-centrado.jpg`). Ver [`../referencias.md`](../referencias.md)
+**Skill:** `thc-web` (con `thc-estilos`) · **Listón (resultado bueno):** No hay una página equivalente: el listón es el acabado de la nueva web, sobre todo el hero y la banda de cifras de inicio (`web/inicio.html`) y el hero centrado de curso (`portada-centrada` en el catálogo). Ver [`../referencias.md`](../referencias.md)
 
 ## Encargo
 

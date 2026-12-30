@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Votación de diseños, ronda N</title>
+<meta name="claude:search" content="Votación a ciegas de tres parejas de páginas de The Hero Camp. Cada página se valora por separado, se escribe qué falla y se puede marcar que ninguna es buena.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Permanent+Marker&display=swap">
+<style>
+:root{--l:#98DA01;--o:#003133;--c:#EAFFBF;--r:#E83B83;--n:#1C2125;--g:#5C7069;--s:#F4F6F5;--k:#C7D1CE}
+*{box-sizing:border-box;min-width:0}body{color-scheme:light;margin:0;background:#fff;color:var(--n);font:16px/1.5 "DM Sans",Arial,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:20px}
+header{border-bottom:2px solid var(--o)}header .w{padding-block:28px 32px}header img{height:34px;display:block;margin-bottom:28px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.04em;font-weight:600;color:var(--o);margin:0 0 14px;max-width:16em}
+h1 b{font-weight:600;background:linear-gradient(transparent 62%,var(--l) 62%)}header p{max-width:62ch;margin:0;font-size:18px}
+nav{position:sticky;top:0;background:var(--l);border-bottom:2px solid var(--o);z-index:5}nav .w{display:flex;gap:8px;padding-block:8px;overflow-x:auto}
+button{font:700 16px "DM Sans",Arial,sans-serif;min-height:44px;padding:8px 16px;border:2px solid var(--o);background:#fff;color:var(--o);cursor:pointer;flex:none}
+button:focus-visible{outline:0;box-shadow:0 0 0 4px var(--r)}button[aria-pressed=true],button[aria-current=true]{background:var(--o);color:#fff}nav button.ok:not([aria-current=true]){background:var(--c)}
+main{padding-block:32px 40px}h2{font-size:32px;line-height:1.15;letter-spacing:-.03em;font-weight:600;color:var(--o);margin:0 0 8px}.enc{max-width:70ch;margin:0 0 20px}
+.t{display:flex;gap:8px;margin-bottom:16px}.par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+figure{margin:0}figcaption{font:400 28px/1.1 "Permanent Marker";color:var(--r);margin-bottom:8px}
+.v{height:72vh;overflow-y:auto;border:2px solid var(--o);box-shadow:6px 6px 0 var(--o);background:var(--s)}.v img{display:block;width:100%}.mv .v img{width:min(390px,100%);margin:auto}
+.q{background:var(--c);border-block:2px solid var(--o);padding-block:28px}.q .f{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding-block:12px;border-bottom:1px solid var(--g)}.q .f span{font-weight:600;font-size:18px;flex:1 1 320px}.b{display:flex;gap:8px}
+.sig{margin-top:20px;background:var(--l);box-shadow:4px 4px 0 var(--o)}
+#fin{background:var(--o);color:#fff;padding-block:44px}#fin h2{color:#fff}#fin .fila{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:12px;padding-block:12px;border-top:1px solid var(--g)}#fin .fila b{color:var(--l)}#fin button{margin-top:20px;background:var(--l)}
+@media(max-width:700px){.par{gap:10px}.v{height:60vh;box-shadow:none}h2{font-size:26px}figcaption{font-size:24px}}
+
+[hidden]{display:none!important}label{display:block;font-weight:600;color:var(--o)}textarea{display:block;width:100%;min-height:96px;margin-top:6px;padding:10px 12px;font:16px/1.5 "DM Sans",Arial,sans-serif;color:var(--n);background:#fff;border:2px solid var(--o);border-radius:0;resize:vertical}textarea:focus-visible{outline:0;box-shadow:0 0 0 4px var(--r)}
+.t{flex-wrap:wrap;justify-content:space-between;gap:12px 24px}.b{flex-wrap:wrap}.nota{background:var(--s);border:2px solid var(--o);padding:16px;margin-top:22px}.nota p{margin:0 0 8px;font-weight:600;color:var(--o)}.nota label{margin-top:16px}
+.solo{grid-template-columns:minmax(0,1fr)}.solo .v{height:80vh}.q h3{margin:0 0 12px;font-size:24px;line-height:1.2;letter-spacing:-.02em;color:var(--o)}.q label{margin-top:20px;max-width:820px}
+#fin label{color:#fff;max-width:820px}#fin .fila{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}#gua{margin:12px 0 0;color:var(--o)}#msg{display:block;margin-top:12px;white-space:pre-wrap}
+@media(max-width:700px){.nota{padding:10px}.nota .b button{flex:1 1 100%}}
+</style></head><body>
+<header><div class="w"><img src="logo.svg" alt="The Hero Camp"><h1>Di qué <b>falla</b> en cada una</h1><p>Tres parejas de páginas. En cada una eliges, o dices que ninguna es buena, y escribes lo que no funciona. Al terminar las tres verás qué versión era cada una.</p></div></header>
+<nav aria-label="Parejas"><div class="w" id="nav"></div></nav>
+<main class="w" id="main"><h2 id="tit"></h2><p class="enc" id="enc"></p>
+<div class="t"><div class="b"><button data-m="0">Escritorio</button><button data-m="1">Móvil</button></div><div class="b"><button data-s="">Las dos</button><button data-s="X">X en grande</button><button data-s="Y">Y en grande</button></div></div>
+<div class="par" id="par"><figure id="fX"><figcaption>X</figcaption><div class="v" tabindex="0" role="region" aria-label="Página X, desplázate para verla entera"><img id="iX" alt="Página X"></div>
+<div class="nota"><p id="pX">¿Publicarías X?</p><div class="b" role="group" aria-labelledby="pX"><button data-c="pubX" data-o="si">Sí</button><button data-c="pubX" data-o="cambios">Con cambios</button><button data-c="pubX" data-o="no">No</button></div><label>Qué falla en X<textarea data-c="fallaX"></textarea></label></div></figure><figure id="fY"><figcaption>Y</figcaption><div class="v" tabindex="0" role="region" aria-label="Página Y, desplázate para verla entera"><img id="iY" alt="Página Y"></div>
+<div class="nota"><p id="pY">¿Publicarías Y?</p><div class="b" role="group" aria-labelledby="pY"><button data-c="pubY" data-o="si">Sí</button><button data-c="pubY" data-o="cambios">Con cambios</button><button data-c="pubY" data-o="no">No</button></div><label>Qué falla en Y<textarea data-c="fallaY"></textarea></label></div></figure></div></main>
+<section class="q"><div class="w"><h3 id="pe">¿Con cuál te quedas?</h3><div class="b" role="group" aria-labelledby="pe"><button data-c="elegida" data-o="X">X</button><button data-c="elegida" data-o="Y">Y</button><button data-c="elegida" data-o="igual">Me valen las dos</button><button data-c="elegida" data-o="ninguna">Ninguna es buena</button></div>
+<label>Qué le falta a esta pareja para ser buena<textarea data-c="falta"></textarea></label>
+<button class="sig" id="sig">Siguiente pareja</button><p id="gua" role="status"></p></div></section>
+<section id="fin"><div class="w"><h2 id="tf"></h2><p id="res"></p><div id="tab"></div><label>Algo que falle en general<textarea id="gen"></textarea></label><button id="cop">Copiar votos y comentarios</button><span id="msg" role="status"></span></div></section>
+<script>{
+const E={p:['Landing de Product Leader','Que se entienda que el programa es para pasar de gestionar un producto a liderar. Lo imparten David Sanjuan, Estefanía Santín y Óscar Sola.'],b:['Campaña de Black Friday','Un 35 % menos en todos los programas hasta el 30 de noviembre, con fotos de banco donde tengan sentido.'],c:['Cuenta atrás de un lanzamiento','La inscripción abre el 15 de enero a las 10:00. Una sola pantalla para dejar el email.']};
+const P=[...'bpc'],K='XXX',CL='thc-voto-RONDA',$=i=>document.getElementById(i),T=s=>[...document.querySelectorAll(s)];
+const N={si:'sí',cambios:'con cambios',no:'no',igual:'me valen las dos',ninguna:'ninguna es buena',X:'X',Y:'Y'};
+let S={v:{},g:'',t:0},i=0,movil=innerWidth<700,solo='',ref=null,listo=false,pend=false,ocupado=false,reloj;
+const local=()=>{try{return JSON.parse(localStorage.getItem(CL))}catch{return null}};S=local()||S;
+const d=k=>S.v[k]||{},hecha=k=>d(k).pubX&&d(k).pubY&&d(k).elegida;
+const texto=()=>'Votos de la ronda N\n'+P.map((_,k)=>{const o=d(k);return `Pareja ${k+1}: me quedo con ${N[o.elegida]||'sin votar'}. Publicar X: ${N[o.pubX]||'sin votar'}. Publicar Y: ${N[o.pubY]||'sin votar'}.`+[['Falla en X','fallaX'],['Falla en Y','fallaY'],['Le falta','falta']].map(([a,b])=>o[b]?.trim()?`\n  ${a}: ${o[b].trim()}`:'').join('')}).join('\n')+(S.g.trim()?`\nEn general: ${S.g.trim()}`:'');
+async function sube(){if(!listo||!ref||ocupado){pend=true;return}ocupado=true;pend=false;try{await ref.set(JSON.parse(JSON.stringify(S)));$('gua').textContent='Guardado. Claude puede leer tus votos y comentarios.'}catch{$('gua').textContent='No se ha podido guardar en línea. Al acabar, copia tus votos y pégalos en el hilo.'}ocupado=false;if(pend)sube()}
+function cambia(){S.t=Date.now();try{localStorage.setItem(CL,JSON.stringify(S))}catch{}clearTimeout(reloj);reloj=setTimeout(sube,900);estado()}
+function estado(){
+$('nav').innerHTML='';P.forEach((_,k)=>{const b=document.createElement('button');b.textContent=`Pareja ${k+1}`;b.dataset.k=k;if(hecha(k))b.className='ok';b.setAttribute('aria-current',k===i);$('nav').append(b)});
+T('button[data-c]').forEach(b=>b.setAttribute('aria-pressed',d(i)[b.dataset.c]===b.dataset.o));
+const h=P.filter((_,k)=>hecha(k)).length,fin=h===P.length;$('tf').textContent=fin?'Esto es lo que has votado':`Llevas ${h} de ${P.length} parejas`;$('tab').hidden=!fin;
+$('res').textContent=fin?`La versión de esta ronda era ${P.map((_,k)=>`${k+1}${K[k]}`).join(', ')}. La otra es la que salió mejor en la ronda anterior.`:'Los comentarios son opcionales. Puedes copiar lo que lleves en cualquier momento.';
+if(fin){const c=(l,p)=>P.filter((_,k)=>d(k)['pub'+(l==='n'?K[k]:K[k]==='X'?'Y':'X')]===p).length,el=l=>P.filter((_,k)=>'XY'.includes(d(k).elegida)&&(d(k).elegida===K[k])===(l==='n')).length;
+$('tab').innerHTML=[['','Esta ronda','Ronda anterior'],['Elegida',el('n'),el('a')],['La publicarías',c('n','si'),c('a','si')],['Con cambios',c('n','cambios'),c('a','cambios')],['No la publicarías',c('n','no'),c('a','no')]].map(f=>`<div class="fila"><span>${f[0]}</span><b>${f[1]}</b><b>${f[2]}</b></div>`).join('')+`<div class="fila"><span>Ninguna es buena</span><b>${P.filter((_,k)=>d(k).elegida==='ninguna').length} de ${P.length}</b><span></span></div>`}}
+function vista(){const m=movil?'movil':'escritorio';for(const l of 'XY'){$('i'+l).src=`img/${i+1}${l}-${m}.jpg`;$('f'+l).hidden=!!solo&&solo!==l}T('.v').forEach(v=>v.scrollTop=0);$('par').classList.toggle('mv',movil);$('par').classList.toggle('solo',!!solo);T('[data-m]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.m==='1')===movil));T('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===solo))}
+function carga(){const [t,e]=E[P[i]];$('tit').textContent=`Pareja ${i+1}: ${t}`;$('enc').textContent=e;T('textarea[data-c]').forEach(x=>x.value=d(i)[x.dataset.c]||'');$('gen').value=S.g;$('sig').hidden=i===P.length-1;estado()}
+const ir=k=>{i=k;solo='';vista();carga();$('main').scrollIntoView()};
+$('nav').onclick=e=>{const k=e.target.dataset.k;if(k)ir(+k)};$('sig').onclick=()=>ir(i+1);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;if(x.c){S.v[i]={...d(i),[x.c]:x.o};cambia()}else if(x.m){movil=x.m==='1';vista()}else if('s'in x){solo=x.s;vista()}});
+T('textarea[data-c]').forEach(x=>x.oninput=()=>{S.v[i]={...d(i),[x.dataset.c]:x.value};cambia()});$('gen').oninput=()=>{S.g=$('gen').value;cambia()};
+$('cop').onclick=async()=>{const t=texto();try{await navigator.clipboard.writeText(t);$('msg').textContent='Copiados. Pégalos en el hilo.'}catch{$('msg').textContent=t}};
+vista();carga();
+(async()=>{try{const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);if(!db||!user)throw 0;const r=db.doc('votos/'+await user.id()),s=await r.get();if(s.metadata?.fromCache&&!s.exists)throw 0;
+if(s.exists){const o=JSON.parse(JSON.stringify(s.data()));if((o.t||0)>S.t){S={v:o.v||{},g:o.g||'',t:o.t};carga()}else if(S.t>(o.t||0))pend=true}else if(S.t)pend=true;ref=r;listo=true;if(pend)sube()}catch{$('gua').textContent='Tus votos se guardan en este navegador. Al acabar, cópialos y pégalos en el hilo.'}})();
+}</script></body></html>

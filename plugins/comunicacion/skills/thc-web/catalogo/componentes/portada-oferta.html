@@ -1,0 +1,21 @@
+<!--
+nombre: Portada con la cifra de la oferta
+familia: portada
+sirve: Black Friday, descuentos y lanzamientos con precio
+pide: La cifra, a qué se aplica y hasta cuándo
+varia: Con la fecha en lugar de la cifra
+origen: propio
+-->
+<style>
+.cx-oferta { background: var(--lime); color: var(--ink); border-bottom: var(--border); padding-block: 56px 136px; }
+.cx-oferta .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 72px; align-items: center; }
+.cx-oferta .cx-manuscrito { color: var(--ink); }
+.cx-cifra { font-size: clamp(180px, 27vw, 380px); font-weight: 700; line-height: .78; letter-spacing: -.07em; margin: 0; }
+.cx-cifra small { font-size: .42em; letter-spacing: -.04em; vertical-align: .62em; margin-left: .06em; }
+.cx-oferta h1 { font-size: clamp(36px, 4.6vw, 60px); line-height: 1.06; }
+.cx-oferta h1 + p { font-size: 22px; margin: 16px 0 28px; }
+@media (max-width: 900px) { .cx-oferta { padding-block: 40px 104px; } .cx-oferta .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
+</style>
+<section class="cx-oferta"><div class="wrap">
+<div><p class="cx-manuscrito">Nombre de la campaña</p><p class="cx-cifra">35<small>%</small></p></div>
+<div><h1>menos en todos los programas</h1><p>Hasta el 30 de noviembre</p><a class="button dark" href="#programas">Ver los programas ↓</a></div></div></section>

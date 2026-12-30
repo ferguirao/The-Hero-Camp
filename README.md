@@ -20,7 +20,7 @@ El repo separa dos cosas:
 | `marca` | `thc-estilos` | Cómo aplicar la guía de estilos a cualquier pieza, sea cual sea el formato. Lleva dentro la carpeta `marca/` completa. |
 | `marca` | `thc-fotos` | Banco de 93 fotos (Unsplash, Pexels y Pixabay) con índice por tema y por uso (cabecera, portada, tarjeta, foto a un lado, fondo con velo, separador, pausa, cierre) y un buscador sin red. |
 | `marca` | `thc-entrenadores` | Nombre, cargo, empresa y retrato de cada entrenador, con un buscador. Para piezas que presentan a un entrenador concreto. |
-| `comunicacion` | `thc-web` | Webs, landings, campañas y emails con la estructura y los componentes de la web real. Incluye una página de ejemplo con todos los componentes y capturas de la web real (inicio, curso, empresas, blog y más) como referencia. |
+| `comunicacion` | `thc-web` | Webs, landings, campañas y emails con la estructura y los componentes de la web real. Incluye un catálogo ampliable de 48 componentes, seis páginas completas de la web y capturas como referencia. |
 | `comunicacion` | `thc-presentaciones` | Presentaciones de formación y charlas 16:9 en Slidev, fichas de ejercicio, documentos y otras piezas con la marca. Lleva dentro el tema de Slidev, una plantilla de charla, guías de maquetación y la charla de referencia («producto de productos») con sus 88 slides. |
 
 ## Usarlas en claude.ai
@@ -64,12 +64,13 @@ plugins/
   comunicacion/                   un plugin por área
     .claude-plugin/plugin.json
     skills/
-      thc-web/
+      thc-web/                    web/ (páginas completas), catalogo/ (componentes), referencias/
       thc-presentaciones/         tema/ (Slidev), plantilla-charla/, guia/, referencia/
 evals/                            casos de prueba y rúbrica para medir lo que generan las skills (no va en los .zip)
 dist/                             un .zip por skill, para claude.ai (generado, no se versiona: va a Releases)
 empaquetar.sh                     sincroniza las plantillas con marca/ y regenera dist/
 scripts/sincronizar-plantillas.py copia tokens, logo y garabatos de marca/ dentro de las plantillas y del tema de Slidev (--check para comprobar)
+scripts/traer-web/                actualiza las páginas y los componentes de thc-web desde la web
 scripts/comprobar-hex.py        falla si una skill lleva colores hex propios (lo usa el CI)
 .github/workflows/               ci.yml (comprobaciones en cada PR) y release.yml (publica los .zip al llegar a main una versión nueva)
 ```

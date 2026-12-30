@@ -1,0 +1,429 @@
+{
+ "19": {
+  "caso": "web-programa-con-entrenadores",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 0,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 3,
+   "sombras difuminadas": 0
+  },
+  "marca": "7/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "entrenador",
+    "foto-banco",
+    "icono",
+    "ilustracion"
+   ],
+   "faltan": [
+    "entrenador",
+    "icono"
+   ],
+   "usados": {
+    "logo": [
+     "logo-apilado-bicolor-claro"
+    ],
+    "ilustracion": [
+     "persona-saliendo-de-la-caja"
+    ],
+    "foto-banco": [
+     "mano-en-pizarra-con-postit"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [
+    "w/19/img/david-sanjuan-ficha.jpg",
+    "w/19/img/estefania-santin-ficha.jpg",
+    "w/19/img/oscar-sola-ficha.jpg"
+   ],
+   "manuscritos": 1,
+   "radios": 0,
+   "maxTexto": 80
+  },
+  "bandas": [
+   {
+    "y": 0,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 74,
+    "alto": "alto",
+    "fondo": "blanco",
+    "cols": 3,
+    "titular": 3,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 880,
+    "alto": "bajo",
+    "fondo": "lima",
+    "cols": 4,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1020,
+    "alto": "alto",
+    "fondo": "oscuro",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1746,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 3,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 2203,
+    "alto": "alto",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 3002,
+    "alto": "medio",
+    "fondo": "claro",
+    "cols": 1,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 3516,
+    "alto": "bajo",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   }
+  ]
+ },
+ "20": {
+  "caso": "web-cuenta-atras",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 0,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 0,
+   "sombras difuminadas": 0
+  },
+  "marca": "8/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "ilustracion"
+   ],
+   "faltan": [
+    "ilustracion"
+   ],
+   "usados": {
+    "logo": [
+     "logo-apilado-bicolor-claro"
+    ],
+    "foto-banco": [
+     "silueta-en-umbral-de-luz"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [],
+   "manuscritos": 1,
+   "radios": 0,
+   "maxTexto": 168
+  },
+  "bandas": [
+   {
+    "y": 582,
+    "alto": "bajo",
+    "fondo": "lima",
+    "cols": 4,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   }
+  ]
+ },
+ "23": {
+  "caso": "web-programa-con-entrenadores",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 0,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 0,
+   "sombras difuminadas": 0
+  },
+  "marca": "8/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "entrenador",
+    "foto-banco",
+    "icono",
+    "ilustracion"
+   ],
+   "faltan": [
+    "icono"
+   ],
+   "usados": {
+    "logo": [
+     "logo-apilado-bicolor-claro"
+    ],
+    "ilustracion": [
+     "persona-saliendo-de-la-caja"
+    ],
+    "entrenador": [
+     "david-sanjuan",
+     "estefania-santin",
+     "oscar-sola"
+    ],
+    "foto-banco": [
+     "muro-post-its-en-perspectiva"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [],
+   "manuscritos": 1,
+   "radios": 3,
+   "maxTexto": 80
+  },
+  "bandas": [
+   {
+    "y": 0,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 74,
+    "alto": "alto",
+    "fondo": "oscuro",
+    "cols": 3,
+    "titular": 3,
+    "rotulo": false,
+    "centrado": true,
+    "foto": true
+   },
+   {
+    "y": 837,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 4,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1340,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 1990,
+    "alto": "medio",
+    "fondo": "claro",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 2670,
+    "alto": "bajo",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   }
+  ]
+ },
+ "24": {
+  "caso": "web-programa-con-entrenadores",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 0,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 0,
+   "sombras difuminadas": 0
+  },
+  "marca": "8/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "entrenador",
+    "foto-banco",
+    "icono",
+    "ilustracion"
+   ],
+   "faltan": [
+    "foto-banco"
+   ],
+   "usados": {
+    "logo": [
+     "logo-apilado-bicolor-claro"
+    ],
+    "icono": [
+     "sesion-online",
+     "calendario",
+     "ponente",
+     "conversacion",
+     "aviso"
+    ],
+    "ilustracion": [
+     "persona-saliendo-de-la-caja"
+    ],
+    "entrenador": [
+     "david-sanjuan",
+     "estefania-santin",
+     "oscar-sola"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [],
+   "manuscritos": 2,
+   "radios": 3,
+   "maxTexto": 66
+  },
+  "bandas": [
+   {
+    "y": 0,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 74,
+    "alto": "alto",
+    "fondo": "oscuro",
+    "cols": 3,
+    "titular": 3,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 816,
+    "alto": "alto",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1772,
+    "alto": "alto",
+    "fondo": "sutil",
+    "cols": 3,
+    "titular": 3,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 2614,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 3250,
+    "alto": "bajo",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   }
+  ]
+ }
+}

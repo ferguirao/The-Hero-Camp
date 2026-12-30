@@ -1,0 +1,8 @@
+{
+  "web-programa-con-entrenadores": ["logo", "entrenador", "foto-banco", "icono", "ilustracion"],
+  "web-campana-con-banco": ["logo", "foto-banco", "ilustracion"],
+  "web-cuenta-atras": ["logo", "ilustracion"],
+  "web-campana-sin-fotos": ["logo", "ilustracion"],
+  "web-landing-curso": ["logo", "icono", "ilustracion"],
+  "web-landing-personal": ["logo", "ilustracion"]
+}

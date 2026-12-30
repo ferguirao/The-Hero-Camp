@@ -15,7 +15,9 @@ Este repositorio es la **fuente de verdad de la marca de The Hero Camp** y el hu
 | Bloques `>>> marca: … <<< marca` de `plugins/*/skills/*/plantillas/*.html` | `marca/` | `python3 scripts/sincronizar-plantillas.py` |
 | `marca/ejemplos/*.png`, `marca/ilustraciones/_hoja-linea.png`, `marca/iconos/_hoja.png` | `marca/ejemplos/fuente/*.html` | scripts de `marca/ejemplos/fuente/` (ver `marca/ejemplos/README.md`) |
 | `marca/referencia/THC-Referencia-Marca.pdf` | tokens, logos, ilustraciones y láminas | `python3 -I marca/referencia/fuente/generar.py` |
-| `plugins/comunicacion/skills/thc-web/referencias/{paginas,secciones}/*.jpg` | La web (`the-hero-camp-website`) compilada y servida | `python3 -I scripts/capturar-referencias-web.py URL RUTA-A-LA-WEB` |
+| `plugins/comunicacion/skills/thc-web/referencias/paginas/*.jpg` | La web (`the-hero-camp-website`) compilada y servida | `python3 -I scripts/capturar-referencias-web.py URL RUTA-A-LA-WEB` |
+| `plugins/comunicacion/skills/thc-web/web/` | La web compilada, limpia de contactos, nombres y clientes (este repositorio es público) | `scripts/traer-web/` (ver su README) |
+| `plugins/comunicacion/skills/thc-web/catalogo/{README.md,index.html}` | `catalogo/componentes/*.html` | `python3 catalogo.py indice` en esa carpeta |
 | `plugins/comunicacion/skills/thc-presentaciones/tema/{fuentes/*,ilustraciones.svg}` y el bloque de tokens de `tema/styles/base.css` | `marca/fuentes/web`, `marca/ilustraciones/`, `marca/tokens/tokens.css` | `python3 scripts/sincronizar-plantillas.py` |
 | `plugins/comunicacion/skills/thc-presentaciones/referencia/` | La charla «Cómo y cuándo construir un producto de productos» publicada (artifact de Fer) | A mano: hojas y slides capturadas del build, frontmatter y HTML de cada slide, estilos compilados |
 | `dist/*.zip` (no se versiona: se publica en Releases) | `marca/` y `plugins/*/skills/*` | `./empaquetar.sh` (sincroniza las plantillas, mete iconos y garabatos en sprites con `scripts/hacer-sprite.py` y falla si un zip pasa de 200 archivos o tiene rutas con caracteres fuera de `A-Z a-z 0-9 . _ - /`) |
@@ -33,6 +35,7 @@ Herramientas: Python 3, `zip`; para láminas y PDF, Node con Playwright y `pypdf
 | Una skill de formato (web, presentaciones) | `plugins/comunicacion/skills/<skill>/` | Los casos de `evals/` de esa skill, antes y después (`evals/README.md`), y `./empaquetar.sh` |
 | Cómo se escribe (voz, titulares, lo que no se escribe) | `marca/guia/12-voz-y-escritura.md` y su resumen en `DESIGN.md` | `./empaquetar.sh` |
 | Un caso de prueba o la rúbrica | `evals/` | Nada: no va en los `.zip` |
+| Un componente web | `plugins/comunicacion/skills/thc-web/catalogo/componentes/` (`catalogo.py nuevo`, `comprobar` e `indice`) | `./empaquetar.sh` |
 | Una skill nueva | ver "Añadir una skill" en el [README](README.md) | `./empaquetar.sh` y `marketplace.json` si es un plugin nuevo |
 
 ## Reglas

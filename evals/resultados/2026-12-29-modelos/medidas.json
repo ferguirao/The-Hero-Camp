@@ -1,0 +1,710 @@
+{
+ "25": {
+  "caso": "web-programa-con-entrenadores",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 0,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 1,
+   "sombras difuminadas": 0
+  },
+  "marca": "7/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "entrenador",
+    "foto-banco",
+    "icono",
+    "ilustracion"
+   ],
+   "faltan": [
+    "foto-banco",
+    "icono",
+    "ilustracion"
+   ],
+   "usados": {
+    "logo": [
+     "simbolo-blanco"
+    ],
+    "entrenador": [
+     "david-sanjuan",
+     "estefania-santin",
+     "oscar-sola"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [
+    "w/25/img/grupo-pizarra.jpg"
+   ],
+   "manuscritos": 2,
+   "radios": 6,
+   "maxTexto": 320
+  },
+  "bandas": [
+   {
+    "y": 0,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 74,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 4,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 666,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 4,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 771,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1349,
+    "alto": "medio",
+    "fondo": "lima",
+    "cols": 3,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1746,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 2364,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 3,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 2820,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 3,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 3363,
+    "alto": "bajo",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   }
+  ]
+ },
+ "26": {
+  "caso": "web-cuenta-atras",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 0,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 0,
+   "sombras difuminadas": 0
+  },
+  "marca": "8/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "ilustracion"
+   ],
+   "faltan": [],
+   "usados": {
+    "logo": [
+     "simbolo-blanco"
+    ],
+    "ilustracion": [
+     "rizo-con-flecha"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [],
+   "manuscritos": 1,
+   "radios": 0,
+   "maxTexto": 528
+  },
+  "bandas": [
+   {
+    "y": 69,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 4,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   }
+  ]
+ },
+ "27": {
+  "caso": "web-campana-con-banco",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 0,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 2,
+   "sombras difuminadas": 0
+  },
+  "marca": "7/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "foto-banco",
+    "ilustracion"
+   ],
+   "faltan": [],
+   "usados": {
+    "logo": [
+     "simbolo-blanco"
+    ],
+    "ilustracion": [
+     "flecha-con-rizo-y-corazon"
+    ],
+    "foto-banco": [
+     "tablero-6804091",
+     "wireframes-manos-cenital"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [
+    "w/27/img/postits-38397848.jpg",
+    "w/27/img/editor-codigo-primer-plano.jpg"
+   ],
+   "manuscritos": 1,
+   "radios": 0,
+   "maxTexto": 416
+  },
+  "bandas": [
+   {
+    "y": 0,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 74,
+    "alto": "medio",
+    "fondo": "lima",
+    "cols": 1,
+    "titular": 4,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 682,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 4,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 943,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1586,
+    "alto": "bajo",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   }
+  ]
+ },
+ "28": {
+  "caso": "web-programa-con-entrenadores",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 0,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 0,
+   "sombras difuminadas": 0
+  },
+  "marca": "8/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "entrenador",
+    "foto-banco",
+    "icono",
+    "ilustracion"
+   ],
+   "faltan": [
+    "foto-banco"
+   ],
+   "usados": {
+    "logo": [
+     "simbolo-blanco"
+    ],
+    "icono": [
+     "grupo",
+     "conversacion",
+     "aviso"
+    ],
+    "ilustracion": [
+     "_racimo"
+    ],
+    "entrenador": [
+     "david-sanjuan",
+     "estefania-santin",
+     "oscar-sola"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [],
+   "manuscritos": 2,
+   "radios": 6,
+   "maxTexto": 80
+  },
+  "bandas": [
+   {
+    "y": 0,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 74,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 3,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 669,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 4,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 774,
+    "alto": "alto",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1479,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 3,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 2140,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 3,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 2596,
+    "alto": "medio",
+    "fondo": "claro",
+    "cols": 2,
+    "titular": 3,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 3106,
+    "alto": "bajo",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   }
+  ]
+ },
+ "29": {
+  "caso": "web-programa-con-entrenadores",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 0,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 0,
+   "sombras difuminadas": 0
+  },
+  "marca": "8/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "entrenador",
+    "foto-banco",
+    "icono",
+    "ilustracion"
+   ],
+   "faltan": [
+    "foto-banco"
+   ],
+   "usados": {
+    "logo": [
+     "simbolo-blanco"
+    ],
+    "ilustracion": [
+     "corona"
+    ],
+    "icono": [
+     "grupo",
+     "conversaciones",
+     "hoja-de-ruta"
+    ],
+    "entrenador": [
+     "david-sanjuan",
+     "estefania-santin",
+     "oscar-sola"
+    ]
+   },
+   "dibujosPropios": 0
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [],
+   "manuscritos": 1,
+   "radios": 6,
+   "maxTexto": 80
+  },
+  "bandas": [
+   {
+    "y": 0,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 74,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 2,
+    "titular": 3,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 669,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 4,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 772,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1282,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 3,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1959,
+    "alto": "medio",
+    "fondo": "sutil",
+    "cols": 3,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 2415,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 3,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 2954,
+    "alto": "bajo",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   }
+  ]
+ },
+ "30": {
+  "caso": "web-programa-con-entrenadores",
+  "fallos": {
+   "colores fuera de paleta": 0,
+   "fuentes ajenas": 0,
+   "contraste insuficiente": 0,
+   "texto girado": 0,
+   "desborde en móvil": 0,
+   "imágenes rotas": 0,
+   "imágenes fuera de la librería": 0,
+   "sombras difuminadas": 0
+  },
+  "marca": "8/8",
+  "recursos": {
+   "esperados": [
+    "logo",
+    "entrenador",
+    "foto-banco",
+    "icono",
+    "ilustracion"
+   ],
+   "faltan": [
+    "icono",
+    "ilustracion"
+   ],
+   "usados": {
+    "logo": [
+     "simbolo-blanco"
+    ],
+    "entrenador": [
+     "david-sanjuan",
+     "estefania-santin",
+     "oscar-sola"
+    ],
+    "foto-banco": [
+     "mano-en-pizarra-con-postit"
+    ]
+   },
+   "dibujosPropios": 1
+  },
+  "detalle": {
+   "fuera": {},
+   "fuentes": {},
+   "contraste": [],
+   "girados": [],
+   "rotas": [],
+   "ajenas": [],
+   "manuscritos": 2,
+   "radios": 6,
+   "maxTexto": 80
+  },
+  "bandas": [
+   {
+    "y": 0,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 74,
+    "alto": "alto",
+    "fondo": "oscuro",
+    "cols": 2,
+    "titular": 3,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 716,
+    "alto": "bajo",
+    "fondo": "blanco",
+    "cols": 4,
+    "titular": 0,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 821,
+    "alto": "alto",
+    "fondo": "blanco",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 1554,
+    "alto": "alto",
+    "fondo": "sutil",
+    "cols": 2,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 2363,
+    "alto": "medio",
+    "fondo": "blanco",
+    "cols": 3,
+    "titular": 2,
+    "rotulo": false,
+    "centrado": false,
+    "foto": true
+   },
+   {
+    "y": 2819,
+    "alto": "medio",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 3,
+    "rotulo": true,
+    "centrado": false,
+    "foto": false
+   },
+   {
+    "y": 3362,
+    "alto": "bajo",
+    "fondo": "oscuro",
+    "cols": 1,
+    "titular": 1,
+    "rotulo": false,
+    "centrado": false,
+    "foto": false
+   }
+  ]
+ }
+}

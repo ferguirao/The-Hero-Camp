@@ -43,9 +43,9 @@ python3 buscar-foto.py usar pizarra-7984479 --a img/
 
 ## Qué uso pide cada pieza
 
-**Web y landing** (`thc-web`). `plantillas/pagina.html` trae dos bloques con foto:
-- **Foto a un lado** (`.lado-foto`, y `.foto-izq` para invertirla): uso `lado-foto`. Para explicar para quién es un programa, qué se hace en una sesión o cómo se trabaja.
-- **Banda con foto de fondo** (`.banda-foto`): uso `foto-mensaje`, en B/N con velo. Una frase y, como mucho, un botón. Una por página.
+**Web y landing** (`thc-web`). su catálogo de componentes trae varios con foto:
+- **Foto a un lado** (`foto-y-lista`): uso `lado-foto`. Para explicar para quién es un programa, qué se hace en una sesión o cómo se trabaja.
+- **Banda con foto de fondo** (`foto-mensaje`): uso `foto-mensaje`, en B/N con velo. Una frase y, como mucho, un botón. Una por página.
 - Hero con foto: `hero-web`. Tarjetas de programa o de blog: `lado-foto` horizontal, recortada a 16:10.
 
 **Presentaciones** (`thc-presentaciones`, layouts del tema):

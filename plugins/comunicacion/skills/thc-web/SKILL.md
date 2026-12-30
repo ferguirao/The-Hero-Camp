@@ -7,140 +7,129 @@ description: Cómo maquetar webs, landings, campañas (Black Friday, lanzamiento
 
 **Primero carga `thc-estilos` y lee `DESIGN.md` de la marca.** Colores, fuentes, escala, botones, formularios, tarjetas, logo y garabatos salen de ahí (`tokens/tokens.css`, `tokens/componentes-web.css`, `guia/11-elementos-web.md`). Esta skill no tiene valores propios: solo dice cómo se compone una página. Si algo de aquí contradice a la marca, manda la marca.
 
-## Tres niveles de reglas
+## Lo que lleva esta skill
 
-No todo lo que dice esta skill pesa lo mismo. Antes de decidir nada, ten claro a qué nivel pertenece:
+| Carpeta | Qué es |
+| --- | --- |
+| `web/` | Seis páginas de la web real, completas: `inicio`, `curso`, `empresas`, `blog`, `articulo`, `contacto`. Con `web.css` (los estilos de toda la web), `fuentes.css`, `movimiento.js`, fuentes y fotos |
+| `web/contenidos.md` | Lo que la web ya cuenta de la escuela, del método, de los programas y de las empresas. Son textos publicados y se pueden usar |
+| `catalogo/` | Todos los componentes de la web, uno por archivo, con su código, para qué sirve, qué contenido pide y cómo varía. Índice en `catalogo/README.md`; vista en `catalogo/index.html`; herramienta en `catalogo/catalogo.py` |
+| `referencias/` | Capturas de las páginas, landings de fuera (`externas.md`) y errores ya vistos (`no/`) |
+
+**El listón es la web real.** Una ficha de la web tiene de 9 a 12 secciones y casi ninguna repite componente. Una página con cuatro bloques parecidos no está a su nivel aunque esté limpia.
+
+## Tres niveles de reglas
 
 | Nivel | Qué es | Qué entra |
 | --- | --- | --- |
-| **Siempre** | La marca. No se negocia en ninguna página | Paleta y color por fondo, tipografía y escala, logo de archivo, registro expresivo, componentes de `componentes-web.css` tal cual, garabatos e iconos de la librería, ningún texto girado, nada inventado, un primario lima por vista. Todo lo que comprueba la lista de `DESIGN.md` |
-| **Por defecto** | Lo que ya funciona en la web real. Se sigue salvo que el encargo pida otra cosa, y si te apartas lo dices al entregar | La secuencia de secciones de la página de referencia, el orden típico de una landing, qué recurso visual lleva cada sección, la forma del hero, las reglas de campaña |
-| **A tu criterio** | Lo que decide cada encargo | Cuántas secciones hay y cuáles, qué es lo primero que se ve, qué elemento domina y a qué tamaño de la escala, qué recurso de las fichas cuenta mejor cada contenido, si hay garabato o ilustración de línea y dónde |
+| **Siempre** | La marca. No se negocia | Paleta y color por fondo, tipografía, logo de archivo, bordes de 2 px y sombra sólida, garabatos e iconos de la librería, ningún texto girado, ningún dato inventado |
+| **Por defecto** | Lo que ya funciona en la web | La secuencia de la página de la que partes, los componentes del catálogo, la forma de la portada |
+| **A tu criterio** | Lo que decide cada encargo | Qué secciones hay y en qué orden, qué componente cuenta mejor cada contenido, qué variante, qué componente nuevo hace falta |
 
-Una página puede ser nueva en todo lo del tercer nivel y seguir siendo de The Hero Camp, porque lo que la hace reconocible está en el primero.
+## El método
 
-## El código sale de la plantilla
+Es el de `thc-estilos` («El método de cualquier pieza»). En una web se concreta así.
 
-`plantillas/pagina.html` es una landing completa hecha solo con los tokens y las clases `thc-*` de la marca. **Parte siempre de su código**: lleva dentro una copia de `tokens.css` y `componentes-web.css` (no la edites; se regenera con `scripts/sincronizar-plantillas.py`). La plantilla da los estilos y los componentes; **no decide qué secciones lleva tu página**. Quita todas las que el encargo no necesite y, si necesitas maquetación nueva, usa las variables de la marca (`--thc-*`, `--fondo`, `--titular`, `--texto`, `--espacio-*`…), nunca hex sueltos.
+### 1. Mira
 
-## Antes de maquetar: qué tipo de encargo es
+Abre renderizada la página de `web/` más cercana, entera, y `catalogo/index.html`. Lee `web/contenidos.md` y, en `referencias/externas.md`, las landings del mismo tipo.
 
-Escribe en una frase qué tiene que conseguir la página y qué contenido te han dado. Con eso, elige camino:
+| Lo que te piden | Parte de | Qué más mirar en el catálogo |
+| --- | --- | --- |
+| Landing general, oferta con varios programas | `inicio` | |
+| Ficha de un programa, curso o servicio | `curso` | `portada-ponentes`, `pasos-con-foto`, `banda-cifras`, `formadores-carril` |
+| Empresas, servicio a medida | `empresas` | `casos-pestanas-cita`, `banda-cifras` |
+| Campaña (Black Friday, lanzamiento) | `inicio`, con `portada-oferta` | `franja-aviso`, `cuenta-atras`, `preguntas-dos-columnas` |
+| Evento, convocatoria, beca | `curso`, con `portada-ponentes` o `portada-convocatoria` | `barra-datos`, `agenda-bloques`, `foto-y-lista`, `personas-circulo`, `eventos-tarjetas` |
+| Cuenta atrás, lista de espera, registro | `curso`, con el email en la portada | `cuenta-atras`, `temario-numerado`, `para-quien`, `pasos-con-foto`. Quien llega quiere saber qué se abre: se le cuenta. Si piden expresamente una sola pantalla, basta la portada |
+| Recurso, guía, descarga | catálogo: `portada-recurso` | `temario-numerado`, `autor`, `relacionados` |
+| Blog, artículo, contacto | `blog`, `articulo`, `contacto` | |
 
-- **Se parece a una página de la web** (la portada de una marca u oferta, la ficha de un programa o servicio, una oferta B2B, un blog, una página de equipo, evento o recurso): camino A.
-- **No se parece a ninguna** (una cuenta atrás, una lista de espera, una página de una sola idea, un anuncio, una página personal con poco material, una página de gracias): camino B.
+### 2. Haz el guion
 
-Si dudas, es el A: se parte de la referencia más cercana y se quita lo que sobre.
+Escribe una tabla con una fila por sección: **qué pregunta de quien visita responde, con qué contenido, qué componente y sobre qué fondo**. Guárdala; se compara al final.
 
-### A. Con página de referencia
+- **Sale de la página de la que partes, completa.** Una sección se quita solo si no tiene sentido para el encargo, no porque el encargo no hable de ella. Si falta contenido, búscalo por este orden: el encargo, `web/contenidos.md`, `thc-entrenadores`. Método, qué incluye, para quién es, certificado, preguntas, empresas y contacto se pueden contar siempre que la página sea de la escuela.
+- **Lo que no está en ningún sitio no se inventa:** precio, fecha, plazas, reseñas, casos, cifras. Se quita ese dato, o la sección si vive de él, y se pide al entregar. Nunca se deja un hueco ni un «por confirmar» a la vista.
+- **Cada contenido tiene un componente que le va.** Personas: retratos. Orden: pasos o agenda. Comparar: tarjetas o dos columnas. Mucho detalle: acordeón. Cantidad: banda de cifras. Prueba: cita o caso. Lo que se obtiene: la pieza dibujada.
+- **La variedad sirve a lo que se cuenta.** Dos secciones seguidas no usan el mismo componente ni la misma composición, y el ancho cambia: centrada, partida, a sangre. Pero un elemento que no responde a nada sobra: una foto cualquiera, una ilustración de adorno, un contador enorme.
+- **Ritmo de fondos:** gris sutil o blanco de base; verde oscuro en una a tres secciones, nunca seguidas; una banda lima; verde claro para la respuesta final.
 
-La plantilla da el código; el listón de calidad lo dan las capturas de la web real en `referencias/` (fichas en `referencias/README.md`).
+### 3. Escribe
 
-1. **Elige la página de referencia** más parecida a lo que te piden: `inicio` (marca u oferta con varios productos), `curso` (ficha de un programa, producto o servicio), `empresas` (oferta B2B o a medida), `blog` (portada de contenidos). Para equipo o una persona, evento, recurso o artículo, mira "Otras páginas" en las fichas.
-2. **Ábrela entera** (`referencias/paginas/<pagina>-escritorio.jpg`) y los recortes de las secciones que vayas a usar (`referencias/secciones/`). Copia su secuencia de secciones y el recurso visual de cada una; adapta el contenido, no inventes otra composición.
-3. **Deja fuera las secciones para las que no hay contenido.** Una sección sin material no se rellena: se quita, o se pide el material.
-4. **Pide el material** que esa referencia necesita (fotos, retratos, logos, cifras, casos). Lo que falte se resuelve con otro recurso de las fichas (ver "Sin foto"), nunca con un dato inventado.
-5. **Al terminar, compara** tu página renderizada con la referencia, en escritorio y en móvil.
+- **El titular dice lo que es** o lo que consigues, con las palabras de quien lo busca. En una ficha puede ser el nombre del programa, con la promesa debajo.
+- **Lee solo títulos y botones:** tienen que contar la oferta. «Qué vas a aprender» es mejor que una frase ingeniosa. Sin metáforas ni ejemplos inventados.
+- Un texto añade algo a su título. No se dice lo mismo en dos secciones.
+- Un solo botón principal, con el mismo texto en toda la página, repetido cada tres o cuatro pantallas.
 
-### B. Sin página de referencia
+### 4. Monta
 
-Aquí la composición sale del contenido. Las referencias siguen siendo el listón de acabado (cómo es una cabecera de sección, una banda de cifras, una tarjeta), pero no la estructura.
+```bash
+python3 catalogo/catalogo.py lista                      # qué hay; con una palabra detrás, filtra
+python3 catalogo/catalogo.py partir CARPETA curso       # copia una página entera de web/ con todo lo que necesita
+python3 catalogo/catalogo.py montar CARPETA cabecera-completa portada-ponentes barra-datos … pie-completo
+```
 
-1. **Cuenta las ideas.** Una sección por cosa que la página tiene que decir o pedir, y ninguna más. Una cuenta atrás con un formulario es una pantalla, no una landing.
-2. **Decide qué domina.** Lo primero que se ve es lo que la página tiene que conseguir (la fecha, la cifra, la frase, el formulario), al tamaño de la escala que le corresponda: Display o H1 para lo que manda.
-3. **Elige un recurso por idea** entre los de las fichas y los componentes de la marca (ver "Cada sección, su recurso visual"), por la forma del contenido: una cantidad es una cifra grande, un proceso son pasos, una promesa es un titular con su expresión destacada, una persona es su retrato o, sin foto, su nombre como titular.
-4. **Fondo por su trabajo** (`guia/02-color.md`): blanco para leer, verde oscuro para el peso, lima para cambiar de ritmo, verde claro para la respuesta. Aunque sea una sola pantalla, alterna fondos por bandas como la web (por ejemplo, hero blanco, la cifra en la banda lima y el formulario sobre verde claro) en lugar de ponerla entera sobre un solo color.
-5. **El trazo humano no se pierde.** Como en la web: manuscrito encima del titular, una expresión del titular subrayada en lima y, si encaja, un garabato o una ilustración de línea grande donde dice `guia/08-ilustraciones.md`. La composición ocupa el ancho (centrada o en dos columnas llenas), sin dejar media pantalla vacía en escritorio.
-6. **Cabecera y pie a la medida.** Una página de una pantalla lleva el logo y, como mucho, un enlace; no la navegación completa ni el pie de cuatro columnas.
-7. **Abre los recortes** de `referencias/secciones/` de los recursos que uses, para igualar su acabado.
-8. **Al terminar, compárala** con las láminas de la marca (`ejemplos/combinaciones-por-fondo.png`, `jerarquia-tipografica.png`, `si-y-no.png`) en escritorio y en móvil, y di al entregar qué composición has elegido y por qué.
+Las dos dejan una carpeta lista: `index.html`, `web.css`, `fuentes.css`, `movimiento.js`, `pagina.css` para lo tuyo, fuentes e imágenes. **Todos los componentes comparten `web.css` y conviven en cualquier orden:** para traer uno a una página basta con pegar su HTML y, si tiene, su `<style>` en `pagina.css`.
 
-Lo que no vale en este camino: montar la landing completa para un encargo de una sola idea, ni mantener una sección de la plantilla rellenándola con cifras, testimonios o personas que no te han dado.
+- Cambia los textos y las fotos y **conserva clases, tamaños y márgenes**: es lo que hace que se vea acabada. `web.css` no se toca.
+- **Cabecera y pie completos** (`cabecera-completa`, `pie-completo`) en cualquier página de la web. Solo en una landing de campaña o de registro la cabecera se queda en logo, enlaces de la página y botón; el pie se mantiene.
+- Si mezclas piezas de `inicio` con las de otras páginas, deja `class="mezcla"` en `body`: iguala los márgenes (`montar` ya la pone).
+- Al repetir un componente con pestañas, cambia sus `id`.
+- **El movimiento es parte de la web:** `movimiento.js` hace que los bloques aparezcan, las cifras cuenten, y funcionen pestañas, carril, filtros y menús. No lo quites.
 
-## Cada sección, su recurso visual
+### 5. Varía o crea
 
-Cada sección tiene una forma reconocible y dos seguidas no repiten recurso. Los recursos son los de las fichas: lista de hitos con líneas, muro o rejilla de retratos, tarjetas con foto, pasos numerados, banda de cifras, pestañas con cita, acordeón, chips, logos, vídeo, pieza dibujada (certificado), datos de contacto en cajas. En el camino A, cada sección abre con manuscrito y un titular con una expresión destacada, como en la web. En el camino B también: cada bloque que se vea lleva manuscrito y titular con una expresión destacada.
+El catálogo es un punto de partida, no una lista cerrada.
 
-## Sin foto
+1. **Combina:** mete un componente dentro de otro (cifras en un caso, retratos en la pausa oscura, formulario en la tarjeta fija).
+2. **Varía:** cambia fondo, columnas, lado, tamaño del protagonista o tipo de contenido. La columna «Cómo varía» da ideas; no son las únicas.
+3. **Crea** uno nuevo cuando ninguno cuente bien ese contenido. En una página larga, al menos una sección debería estar pensada para este encargo: es lo que la distingue. Se hace con las piezas de la marca (variables de color, borde de 2 px, sombra sólida, DM Sans, manuscrito) y se mira al lado de los demás: tiene que parecer de la misma web.
 
-Que haya foto depende de lo que pida la pieza, no de la plantilla. La sección de formadores de un programa y cualquier bloque que presente a un entrenador usan su nombre, cargo y retrato de `thc-entrenadores` (`buscar-entrenador.py`), nunca una foto de banco. Si la referencia lleva foto y no hay ninguna propia, elígela del banco de la marca con la skill `thc-fotos` (`buscar-foto.py buscar --uso hero-web`, `lado-foto` o `foto-mensaje`; `usar NOMBRE --a img/`), sin red, sin clave y sin crédito. `plantillas/pagina.html` trae los dos bloques con foto: **foto a un lado** (`.lado-foto`, uso `lado-foto`) y **banda con foto de fondo** en B/N con velo verde oscuro al 78 % (`.banda-foto`, uso `foto-mensaje`). Mejor fotos de banco sin caras (de espaldas, manos o sin personas: `--sin-caras`); si alguna lleva caras, no se le pone nombre ni hace de muro de formadores, alumnos o clientes. Si ninguna encaja, dilo en la entrega. Si no hay foto, cambia el recurso por otro de las fichas que no la necesite:
+**Para añadirlo al catálogo:** `catalogo.py nuevo NOMBRE` crea el archivo con su ficha; se escribe el HTML y su `<style>` con clases propias, `catalogo.py comprobar` revisa las reglas y `catalogo.py indice` lo publica en el índice y en la vista. No hay nada más que tocar. Si la skill está instalada y no se puede escribir en ella (claude.ai), crea el archivo en la carpeta del trabajo (`catalogo.py nuevo NOMBRE CARPETA`), entrégalo con la página y di que se puede añadir al repositorio.
 
-- **Hero:** el centrado de `curso` (chips, titular, botones y, si hay, una fila de caras) o el de `blog` (titular centrado con la expresión en caja lima). No dejes el hueco de la columna derecha.
-- **Resto de secciones:** pasos numerados, cifras, pestañas con cita, acordeón, chips o tarjetas sin foto.
-- **Ilustraciones de línea** (sol, ovillo, collar, persona en la caja) solo donde dice `guia/08-ilustraciones.md`: portadas, separadores y cierres, grandes, sueltas y sangrando o como marca de agua. Nunca dentro de una caja con borde y sombra como si fueran la foto del hero.
+### 6. Compara y corrige
 
-## Registro
+Renderiza a 1280 y a 390, entera (baja hasta el final para que aparezca todo) y la primera pantalla. **Pon al lado la página real de la que partes** y apunta:
 
-Web, landings, campañas y emails van en el **registro expresivo** de la marca: bordes de 2 px verde oscuro, sombras sólidas desplazadas, esquinas rectas. Nada de sombras difuminadas, degradados ni efectos.
+- cuántas secciones y cuántos componentes distintos tiene cada una, y qué tiene la real que a la tuya le falte;
+- dónde se ve más vacía, más plana o más repetida la tuya;
+- qué sobra porque no dice nada.
 
-## Ritmo de una página
+Corrige y repite. No la entregues si al lado de la real se ve más pobre.
 
-El fondo por defecto es **blanco**. Gris sutil para agrupar una sección, verde oscuro para las de peso (oferta, pie), lima solo para la banda de cifras, verde claro para la respuesta (contacto). Nunca dos secciones oscuras seguidas. Entre secciones de distinto fondo, un borde de 2 px.
+## Reglas que salen de lo que ya ha fallado
 
-Orden típico de una landing completa (el de la plantilla; es un punto de partida del nivel "por defecto", no una lista que haya que completar):
+- **Portada:** en 1280 × 800 se ven el titular, el botón o el email y el principio de lo siguiente. En el hueco grande va lo que se vende: quién lo da, la clase, el temario, el certificado. Ni una palabra gigante, ni un esquema abstracto, ni un dibujo.
+- **El campo de email va arriba,** debajo del titular, cuando la página es para apuntarse.
+- **El contador es pequeño** (`cuenta-atras`). Lo grande es qué se abre y cuándo.
+- **Ilustraciones de línea** (sol, persona en la caja, ovillo): no se usan como imagen de una página web. No dicen nada de la oferta. Un garabato pequeño que señala o subraya sí.
+- **Retratos.** Los de `thc-entrenadores` (`buscar-entrenador.py`) son redondos: van en `personas-circulo`, `portada-ponentes` o en la fila de caras de `portada-centrada`, sobre blanco, gris o verde oscuro, **nunca sobre lima ni verde claro**. `formadores-rejilla` y `formadores-carril` son para fotos rectangulares. Las personas de las fotos de `web/` no se reutilizan.
+- **Fotos** de `thc-fotos` (`buscar-foto.py buscar --uso lado-foto`), solo si enseñan lo que dice el texto: una clase, un taller, una pizarra de trabajo. Una taza de café no dice nada. A una cara de banco no se le pone nombre.
+- **Logo de la web:** símbolo y «The Hero / Camp» en dos líneas, como en `cabecera-completa`.
+- **Letra:** la de los componentes. En los nuevos, titulares en 700, texto de 16 o 18 px, notas de 14, y sus tamaños salen de los que ya hay.
+- **Expresión marcada:** una por titular, subrayada en lima o en lima sobre oscuro. Manuscrito encima del titular, en la mayoría de secciones.
+- **Nada de** sombras difuminadas, degradados, esquinas redondeadas en cajas, badges de ahorro, cajitas unidas con flechas, grises o verdes parecidos a los de la marca ni textos girados.
 
-1. Franja de aviso (amarilla, opcional)
-2. Cabecera (blanca)
-3. Hero (blanco) con muro de retratos
-4. Logos de empresas (blanco)
-5. La oferta: programas o cursos (verde oscuro)
-6. Método o cómo funciona, en pasos (gris sutil)
-7. Banda de cifras (lima)
-8. Profesores o personas (blanco o gris sutil)
-9. Empresas o casos (verde oscuro)
-10. Preguntas frecuentes (blanco)
-11. Contacto (blanco, con caja verde claro)
-12. Pie (verde oscuro)
+## Campañas
 
-## Componentes de página
-
-Lo que no está aquí (botones, campos, pestañas, acordeón, chips, pegatina, avisos) es el componente de `componentes-web.css` tal cual.
-
-- **Franja de aviso.** Amarilla, texto verde oscuro de 14 px en 600, centrado, una línea con un enlace. Anuncia campaña o convocatoria y su fecha de fin.
-- **Cabecera.** `.thc-cabecera`: símbolo del logo a la izquierda, enlaces y **Contacto como botón primario compacto lima** a la derecha (el único lima de la cabecera). Página actual con subrayado lima.
-- **Hero.** Dos columnas. Novedad (`.thc-novedad`) arriba; H1 hasta 80 px en 600 con una expresión subrayada en lima y, si hace falta, el sub en el mismo tamaño y color en 400; entradilla en Body L negro; botón primario L lima con flecha y uno secundario; tres pruebas (cifra en 700, texto en Body S gris oscuro) bajo una línea gris claro. A la derecha, el muro de retratos: fotos reales en rejilla de 3 columnas, borde y sombra, nombre y empresa en una franja verde oscuro.
-- **Logos de empresas.** Kicker H6 y logos monocromos en gris oscuro.
-- **Cabecera de sección.** Dos columnas alineadas abajo: manuscrito (Permanent Marker en mayúsculas, rosa sobre claro, amarillo o lima sobre oscuro, uno por sección) + H2 a la izquierda; entradilla a la derecha.
-- **Tarjeta de programa.** `.thc-tarjeta`: foto 16:10, etiqueta de fecha recta en la esquina, como mucho una `.thc-pegatina` recta. H3, una línea de descripción, datos en `.thc-chip`, plazas en Body S 600, y pie con precio (antiguo tachado en gris oscuro encima del nuevo en 700) y "Ver programa" como `.thc-enlace`. Sobre verde oscuro la sombra de la tarjeta va en lima. Rejilla de tres, cuatro como mucho.
-- **Pasos del método.** Tarjetas con número en 700 grande y un trazo lima debajo, H3, dos líneas y una foto 4:3 con borde.
-- **Banda de cifras.** Fondo lima, bordes de 2 px, cuatro columnas separadas por líneas de 2 px; cifra en 700 con números tabulares y etiqueta en 600, todo en verde oscuro.
-- **Profesores.** Retrato 3:4 con borde de 2 px y sombra; nombre en H4 y cargo en gris oscuro.
-- **Empresas y casos.** Sección verde oscuro con `.thc-pestanas` a la izquierda y la tarjeta del caso (blanca, borde, sombra lima) con la cita a la derecha.
-- **Preguntas frecuentes.** `.thc-acordeon`.
-- **Contacto.** Caja verde claro con borde y sombra: manuscrito, H2, entradilla y datos de contacto, con el primario de la vista.
-- **Pie.** Verde oscuro, texto blanco, kickers en gris medio. Lema en H2 400 con una expresión en 700. Boletín con `.thc-fila` (campo + botón compacto lima dentro). El lima solo en ese botón.
-
-## Campañas (Black Friday, lanzamientos)
-
-- El descuento va en el titular con el subrayado lima ("Un **35 % menos** en todos los programas"). Nunca en badges de ahorro.
-- La franja amarilla anuncia la campaña y la fecha de fin.
-- La cuenta atrás, si acompaña a una campaña, va en la banda lima: cifras grandes en 700 separadas por líneas de 2 px, con la etiqueta debajo. Si la cuenta atrás es la página entera, es un encargo del camino B y las cifras son lo que domina la pantalla.
-- El regalo o extra va en una caja verde claro con borde y sombra, con una pegatina recta.
-- Los packs se explican con una frase o con pasos numerados, nunca con cajitas unidas por flechas.
+- El descuento es la imagen de la portada (`portada-oferta`); a su lado, a qué se aplica, hasta cuándo y el botón. Los programas suben justo debajo, con su precio si lo dan.
+- La franja amarilla anuncia la campaña y la fecha de fin; ahí cabe la cuenta atrás.
+- Debajo, la página sigue como `inicio`: método, cifras, quién enseña, preguntas y contacto. Quien compra con descuento también quiere saber qué compra.
 
 ## Emails
 
 Una columna de 600 px y lo que dice "Emails" en `guia/11-elementos-web.md`: mismos colores, sin sombras ni bordes dibujados con CSS, un único botón lima con texto verde oscuro 700 de 48 px de alto hecho con tabla. Cabecera blanca con el logo, cuerpo blanco con texto negro de 16 px, pie verde oscuro con texto blanco y gris medio. Si no carga DM Sans, cae a Arial.
 
-## Errores que ya han salido (`referencias/no/`)
-
-- Texto oscuro sobre verde oscuro, o lima como color de texto sobre claro.
-- Solo el texto "THE HERO CAMP" en lugar del logo.
-- Tarjetas con borde fino gris y sin sombra sólida (parecen de cualquier SaaS).
-- Badges de ahorro, cajitas encadenadas con flechas, botones redondeados o sin borde.
-- Grises o verdes "parecidos" a los de la marca, pesos 900 o tracking muy apretado.
-- Pegatinas, etiquetas o manuscritos girados: en THC ningún texto se gira.
-- Una ilustración de línea (el sol) dentro de una caja verde claro con borde y sombra, ocupando el hueco de la foto del hero (`landing-ilustracion-en-caja.png`; el resto de esa landing es correcto, el error es solo el hero).
-
 ## Comprobación
 
 Pasa la lista de `DESIGN.md` y además:
 
-- [ ] Camino A: sigue una página de `referencias/` y se parece a ella al compararlas renderizadas. Camino B: cada sección responde a una idea del encargo, y lo que domina es lo que la página tiene que conseguir.
-- [ ] Ninguna sección rellena con contenido que no te han dado.
-- [ ] Cada sección tiene su recurso visual y no repite el de la anterior.
-- [ ] Ninguna ilustración de línea metida en una caja como imagen del hero.
-- [ ] Un solo primario lima por vista (más Contacto en la cabecera).
-- [ ] Foco visible sin contorno exterior (lo dan los componentes de la marca).
-- [ ] Ningún hex fuera de los tokens en el CSS de la página.
-- [ ] Mírala renderizada en escritorio y en móvil antes de entregar.
+- [ ] Al lado de la página real de la que parte, no se ve más pobre: secciones, componentes distintos, composiciones y fotos.
+- [ ] Cada sección responde a una pregunta de quien visita y ninguna repite a otra.
+- [ ] Dos secciones seguidas no usan el mismo componente.
+- [ ] Hay al menos un componente variado o creado para este encargo, si la página es larga.
+- [ ] Nada inventado, ningún texto de relleno («Nombre Apellido», «Cliente», «ejemplo.com») y ningún «por confirmar».
+- [ ] Cabecera, pie y movimiento funcionan; enlaces de la página, a secciones que existen.
+- [ ] Ningún hex en `pagina.css`; `web.css` sin tocar.
+- [ ] Mirada entera en escritorio y en móvil.
